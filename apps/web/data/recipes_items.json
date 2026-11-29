@@ -16208,17 +16208,17 @@
   "CROW;0": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §fCrow",
-    "nbttag": "{ExtraAttributes:{id:\"CROW;0\",petInfo:\"{\\\"type\\\":\\\"CROW\\\",\\\"tier\\\":\\\"COMMON\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e89856ca-6810-3a7d-acdb-3351773416ae\",Properties:{textures:[0:{Name:\"textures\",Signature:\"eTRbR+M7Ij+R3u5G7hUW/psh/0XLXmxVEwfR9qpEyNaoJKeCKxtG8Kp7OlUTclDvvS4n9EkkY1V4l8GNujlcWYhlzsVn80+kAgvIB2AJJ/ZblqZe/oC190wTg85hLGw4IM+fek2szRNU3fa62Jp+4cfMkAVEfXMqn0eH9bMLb7hk6DgymfSQxbsEH7YBmsecMd7G/uVii26dVgHyLpTPKNMjHS0kCYvVw1h3d4vWVqSOHjo5DZ153CCiqXTZF4XPTuuaCqkCYQ7iAiy0uNgt4IhyWR8xxlnysm2lmiYNFqddZq5WTOXtoZwHgT8guG/wXbpkB9+JssSvLQx08D/SiOIiU+AQWyJZKvnMULu2qYAiwQOwXNqZkbp55rCq+fZfma8KVtulcnqh+OSafkZHxXsbuWZ78PurVP+6e79PWHUjq2k4kqOUGevIeeQcpmYzVtVGcp9GXnTBbPjwbPu3X201F1XOui6b6GxNbt7nPwZetiVBQ53iC0/o3o50G3jtMPJawrp8JSPtTaGUoMtoXPEfXwfPrIHznWmc3DdtRlQ6xZthujytm2gpzERZNdbXcwRKtA+i6jc2mRNl82Tm1C+wB8fjeDtXkzSQ3wgPtIpHIo9C19CJMxJ1sjUKgJAUXe6JE21Xuks3kZf8OnYKDwbnx9Z1qNhnZthDkTJh/Es=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc2MjgwMjExODUxMCwKICAicHJvZmlsZUlkIiA6ICJmODJmNTQ1MDIzZDA0MTFkYmVlYzU4YWI4Y2JlMTNjNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZXNwb25kZW50cyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jMzFlN2UxYzYxNDYzOWJiYzk1YTBkODFmZjdlNWY3ZjYwNmQ5YjMzMTE1Y2YyYmYyYTQwY2RjYmJiNTMxMzI0IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combat Pet\",1:\"\",2:\"§7Intelligence: §b+{INTELLIGENCE}\",3:\"§7Ability Damage: §c+{ABILITY_DAMAGE}\",4:\"\",5:\"§6Quick Hands\",6:\"§7Lowers the cooldown of your §cWeapon\",7:\"§7abilities by §a{0}§7.\",8:\"\",9:\"§eRight-click to add this pet to your pet menu!\",10:\"\",11:\"§8Can be upgraded at Kat in The Hub!\",12:\"§f§lCOMMON PET\"],Name:\"§7[Lvl {LVL}] §fCrow\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CROW;0\",petInfo:\"{\\\"type\\\":\\\"CROW\\\",\\\"tier\\\":\\\"COMMON\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e89856ca-6810-3a7d-acdb-3351773416ae\",Properties:{textures:[0:{Name:\"textures\",Signature:\"eTRbR+M7Ij+R3u5G7hUW/psh/0XLXmxVEwfR9qpEyNaoJKeCKxtG8Kp7OlUTclDvvS4n9EkkY1V4l8GNujlcWYhlzsVn80+kAgvIB2AJJ/ZblqZe/oC190wTg85hLGw4IM+fek2szRNU3fa62Jp+4cfMkAVEfXMqn0eH9bMLb7hk6DgymfSQxbsEH7YBmsecMd7G/uVii26dVgHyLpTPKNMjHS0kCYvVw1h3d4vWVqSOHjo5DZ153CCiqXTZF4XPTuuaCqkCYQ7iAiy0uNgt4IhyWR8xxlnysm2lmiYNFqddZq5WTOXtoZwHgT8guG/wXbpkB9+JssSvLQx08D/SiOIiU+AQWyJZKvnMULu2qYAiwQOwXNqZkbp55rCq+fZfma8KVtulcnqh+OSafkZHxXsbuWZ78PurVP+6e79PWHUjq2k4kqOUGevIeeQcpmYzVtVGcp9GXnTBbPjwbPu3X201F1XOui6b6GxNbt7nPwZetiVBQ53iC0/o3o50G3jtMPJawrp8JSPtTaGUoMtoXPEfXwfPrIHznWmc3DdtRlQ6xZthujytm2gpzERZNdbXcwRKtA+i6jc2mRNl82Tm1C+wB8fjeDtXkzSQ3wgPtIpHIo9C19CJMxJ1sjUKgJAUXe6JE21Xuks3kZf8OnYKDwbnx9Z1qNhnZthDkTJh/Es=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc2MjgwMjExODUxMCwKICAicHJvZmlsZUlkIiA6ICJmODJmNTQ1MDIzZDA0MTFkYmVlYzU4YWI4Y2JlMTNjNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZXNwb25kZW50cyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jMzFlN2UxYzYxNDYzOWJiYzk1YTBkODFmZjdlNWY3ZjYwNmQ5YjMzMTE1Y2YyYmYyYTQwY2RjYmJiNTMxMzI0IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combat Pet\",1:\"\",2:\"§7Intelligence: §b+{INTELLIGENCE}\",3:\"§7Ability Damage: §c+{ABILITY_DAMAGE}%\",4:\"\",5:\"§6Quick Hands\",6:\"§7Lowers the cooldown of your §cWeapon\",7:\"§7abilities by §a{0}%§7.\",8:\"\",9:\"§eRight-click to add this pet to your pet menu!\",10:\"\",11:\"§8Can be upgraded at Kat in The Hub!\",12:\"§f§lCOMMON PET\"],Name:\"§7[Lvl {LVL}] §fCrow\"}}",
     "damage": 3,
     "lore": [
       "§8Combat Pet",
       "",
       "§7Intelligence: §b+{INTELLIGENCE}",
-      "§7Ability Damage: §c+{ABILITY_DAMAGE}",
+      "§7Ability Damage: §c+{ABILITY_DAMAGE}%",
       "",
       "§6Quick Hands",
       "§7Lowers the cooldown of your §cWeapon",
-      "§7abilities by §a{0}§7.",
+      "§7abilities by §a{0}%§7.",
       "",
       "§eRight-click to add this pet to your pet menu!",
       "",
@@ -81933,7 +81933,7 @@
   "SPIDER;0": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §fSpider",
-    "nbttag": "{ExtraAttributes:{id:\"SPIDER;0\",petInfo:\"{\\\"type\\\":\\\"SPIDER\\\",\\\"tier\\\":\\\"COMMON\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"a6f91137-ee70-314c-9ad1-ee9e31896d31\",Properties:{textures:[0:{Name:\"textures\",Signature:\"E/OtZ6hSa8bYbOo3O4PG4qXvuaj8/Yw5eU5yDuZxeWU+NQJkiDz0xUq7n1nh2a1jnijITOS3Oeo21/7C+djwZhnp4QBEZx2xgSF36M5kAjw7r/sXdfYK1gjWTfqQLrOiyOKpKE1ckk4+m4mrjuO7MkVdXg+Cu4dIWDCFgdnM6L/kmzZvL8SS3cG447W3yshbs3L8IBeCEDzCNCDAjpJolRDcIAggA7eXmk6GAIdLbdjByg3o/P+o6wyspdIYLa3m2h+F/ducIOobEYmGYSiNsThSQDV0lcBaCVOeS4ZSXCPVUphCo9x8Wn5u0YwPEdjOynDFNCE9szpQHYp+F5/nlJawCDUq1n+66fKWT5J0OlhieepP/oH4/gWxZ4vCJgw36HDKcl0dJA9WUYbS2/ytmodh/YjDZBra0bkSuPsrsH89HOzy2v9nIBvdjQDfLSslKGOTzr4kiTnEuz2Gv7k/Nq9mmqi25LEBbHS85arf8oj6ElpmbSKxCQvvWaEmwANOC5eXhSAxBSZPTjIB1yWKYlQU8lhnrWZ/2luoB9Ju85kTjuNCtaj5NH2FxcrtuCT6rOaOYcvPZQxoDK5AZi240M+uxWTrwq0UohqTFzEKwGCY8BpAmk/T29hcHVy5+9gFosvA6AyFG0xv+BS2T6Cqt/Ad8Qo+RlGZIH/JINcmxWg=\",Value:\"eyJ0aW1lc3RhbXAiOjE0OTg2OTA0NDk5MDIsInByb2ZpbGVJZCI6IjVhZDU1ZjM0NDFiNjRiZDI5YzMyMTg5ODNjNjM1OTM2IiwicHJvZmlsZU5hbWUiOiJNSEZfU3BpZGVyIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jZDU0MTU0MWRhYWZmNTA4OTZjZDI1OGJkYmRkNGNmODBjM2JhODE2NzM1NzI2MDc4YmZlMzkzOTI3ZTU3ZjEifX19\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combat Pet\",1:\"\",2:\"§7Strength: §c+{STRENGTH}\",3:\"§7Crit Chance: §9+{CRIT_CHANCE}%\",4:\"\",5:\"§6One With The Spider\",6:\"§7Applies §c+{0} Strength §7to all\",7:\"§4Arachnal  §7weapons, armor, and\",8:\"§7equipment you have equipped.\",9:\"\",10:\"§eRight-click to add this pet to your pet menu!\",11:\"\",12:\"§8Can be upgraded at Kat in The Hub!\",13:\"§f§lCOMMON PET\"],Name:\"§7[Lvl {LVL}] §fSpider\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SPIDER;0\",petInfo:\"{\\\"type\\\":\\\"SPIDER\\\",\\\"tier\\\":\\\"COMMON\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"a6f91137-ee70-314c-9ad1-ee9e31896d31\",Properties:{textures:[0:{Name:\"textures\",Signature:\"E/OtZ6hSa8bYbOo3O4PG4qXvuaj8/Yw5eU5yDuZxeWU+NQJkiDz0xUq7n1nh2a1jnijITOS3Oeo21/7C+djwZhnp4QBEZx2xgSF36M5kAjw7r/sXdfYK1gjWTfqQLrOiyOKpKE1ckk4+m4mrjuO7MkVdXg+Cu4dIWDCFgdnM6L/kmzZvL8SS3cG447W3yshbs3L8IBeCEDzCNCDAjpJolRDcIAggA7eXmk6GAIdLbdjByg3o/P+o6wyspdIYLa3m2h+F/ducIOobEYmGYSiNsThSQDV0lcBaCVOeS4ZSXCPVUphCo9x8Wn5u0YwPEdjOynDFNCE9szpQHYp+F5/nlJawCDUq1n+66fKWT5J0OlhieepP/oH4/gWxZ4vCJgw36HDKcl0dJA9WUYbS2/ytmodh/YjDZBra0bkSuPsrsH89HOzy2v9nIBvdjQDfLSslKGOTzr4kiTnEuz2Gv7k/Nq9mmqi25LEBbHS85arf8oj6ElpmbSKxCQvvWaEmwANOC5eXhSAxBSZPTjIB1yWKYlQU8lhnrWZ/2luoB9Ju85kTjuNCtaj5NH2FxcrtuCT6rOaOYcvPZQxoDK5AZi240M+uxWTrwq0UohqTFzEKwGCY8BpAmk/T29hcHVy5+9gFosvA6AyFG0xv+BS2T6Cqt/Ad8Qo+RlGZIH/JINcmxWg=\",Value:\"eyJ0aW1lc3RhbXAiOjE0OTg2OTA0NDk5MDIsInByb2ZpbGVJZCI6IjVhZDU1ZjM0NDFiNjRiZDI5YzMyMTg5ODNjNjM1OTM2IiwicHJvZmlsZU5hbWUiOiJNSEZfU3BpZGVyIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jZDU0MTU0MWRhYWZmNTA4OTZjZDI1OGJkYmRkNGNmODBjM2JhODE2NzM1NzI2MDc4YmZlMzkzOTI3ZTU3ZjEifX19\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combat Pet\",1:\"\",2:\"§7Strength: §c+{STRENGTH}\",3:\"§7Crit Chance: §9+{CRIT_CHANCE}%\",4:\"\",5:\"§6One With The Spider\",6:\"§7Deal §a+{0}% §7damage to §4 Arthropod\",7:\"§7mobs.\",8:\"\",9:\"§eRight-click to add this pet to your pet menu!\",10:\"\",11:\"§8Can be upgraded at Kat in The Hub!\",12:\"§f§lCOMMON PET\"],Name:\"§7[Lvl {LVL}] §fSpider\"}}",
     "damage": 3,
     "lore": [
       "§8Combat Pet",
@@ -81942,9 +81942,8 @@
       "§7Crit Chance: §9+{CRIT_CHANCE}%",
       "",
       "§6One With The Spider",
-      "§7Applies §c+{0} Strength §7to all",
-      "§4Arachnal  §7weapons, armor, and",
-      "§7equipment you have equipped.",
+      "§7Deal §a+{0}% §7damage to §4 Arthropod",
+      "§7mobs.",
       "",
       "§eRight-click to add this pet to your pet menu!",
       "",
@@ -81954,7 +81953,7 @@
     "internalname": "SPIDER;0",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires String III",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Spider_Pet"
@@ -82673,14 +82672,14 @@
   "SPINOSAURUS;4": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §6Spinosaurus",
-    "nbttag": "{ExtraAttributes:{id:\"SPINOSAURUS;4\",petInfo:\"{\\\"type\\\":\\\"SPINOSAURUS\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c93a1c6c-ec50-34a5-9349-bcf315613292\",Properties:{textures:[0:{Name:\"textures\",Signature:\"M/bs/UDU0nPxUIZ2xq83t9u/OIWi8bCQNUim9GWQXBiE8OZgNEt54y+aMCFwd110XUZwpprF5/c75kAFGM6L6Jr3697f1XJ29d9Z9hugHeZshnJ8J+St7Ztq/Sd2VB0i0/xAHE9SXL8tRiZGiStEYXJXwfSroB4YyxCWounp1yJJGoq0G2jYDAPjMGHK/OVcwS7cRJ73+f598xZl6rqq076XCFAmdf8lTCcQDDWNBiygtW8chsz5sO70dk9pqs2lBkpiE6WLK6cA8GxkNRur3+3NCKL8KysT6zUVgdFW6NlkQym0Kd1BoF4ROxxGArF4ySfdes3XtCvHrv1mZo28D2t8NBMx1XGnn/A+6LqR1s9l3bEmWn7CcWAF/tHLwjZwBpuE83yUy/M95xJKrHew7Jv6AzQlFFriojKdgt7549Dx+Uc08yQQtBw8F9lZh6gT8zixyDH5cHRw1F57BZQZwpIwXToYeOXsJM5fSf1wdoKmmq8AecZWx9ym8oP/JcU4a5XcazoLH554E1rjqV6YD6zwXha06fO9SMaA2ViDX19PXzyjPLLFr4oyOrvqqnFD20YQCcYIWJt55g4t/32riskz9vTXE3657PLqR+3BpHiezumIlltf4XXGD7VQ5+T9Oi4ZpAEALPARxHaWZd4tcAYsFvrrqe5tF0MUWAoGnF8=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwODYzMTQ0NTkwMywKICAicHJvZmlsZUlkIiA6ICJkNWQ5NzUxOTNjMTM0MzAyYTU5MjRmODQ0NWQ4YzAwNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJzYWludGVkbGl0dGxlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2QzYzlkNDc5NDcxYTJmMTNmMjI1NDgzMTUxNTk1OTE3MjA5OTJlNzBjOTIwZmVmODNhOTAxYjcxODY3MjBlM2MiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Fishing Pet\",1:\"\",2:\"§7Fishing Speed: §b+{FISHING_SPEED}\",3:\"§7Sea Creature Chance: §3+{SEA_CREATURE_CHANCE}\",4:\"§7Trophy Chance: §6+{TROPHY_CHANCE}\",5:\"\",6:\"§6Sharp Attitude\",7:\"§3Sea Creatures §7spawn with §a{0}% §7of\",8:\"§7their maximum health missing.\",9:\"\",10:\"§6Pursuit\",11:\"§7Increases the chance of catching\",12:\"§6§lGOLD §7and §b§lDIAMOND §7tier §6Trophy\",13:\"§6Fish §7by §a{1}%§7.\",14:\"\",15:\"§6Adaptive Predator\",16:\"§7Increases this pet's base stats by\",17:\"§a{2}%§7 during any §bWeather§7.\",18:\"\",19:\"§eRight-click to add this pet to your pet menu!\",20:\"\",21:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Spinosaurus\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SPINOSAURUS;4\",petInfo:\"{\\\"type\\\":\\\"SPINOSAURUS\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c93a1c6c-ec50-34a5-9349-bcf315613292\",Properties:{textures:[0:{Name:\"textures\",Signature:\"M/bs/UDU0nPxUIZ2xq83t9u/OIWi8bCQNUim9GWQXBiE8OZgNEt54y+aMCFwd110XUZwpprF5/c75kAFGM6L6Jr3697f1XJ29d9Z9hugHeZshnJ8J+St7Ztq/Sd2VB0i0/xAHE9SXL8tRiZGiStEYXJXwfSroB4YyxCWounp1yJJGoq0G2jYDAPjMGHK/OVcwS7cRJ73+f598xZl6rqq076XCFAmdf8lTCcQDDWNBiygtW8chsz5sO70dk9pqs2lBkpiE6WLK6cA8GxkNRur3+3NCKL8KysT6zUVgdFW6NlkQym0Kd1BoF4ROxxGArF4ySfdes3XtCvHrv1mZo28D2t8NBMx1XGnn/A+6LqR1s9l3bEmWn7CcWAF/tHLwjZwBpuE83yUy/M95xJKrHew7Jv6AzQlFFriojKdgt7549Dx+Uc08yQQtBw8F9lZh6gT8zixyDH5cHRw1F57BZQZwpIwXToYeOXsJM5fSf1wdoKmmq8AecZWx9ym8oP/JcU4a5XcazoLH554E1rjqV6YD6zwXha06fO9SMaA2ViDX19PXzyjPLLFr4oyOrvqqnFD20YQCcYIWJt55g4t/32riskz9vTXE3657PLqR+3BpHiezumIlltf4XXGD7VQ5+T9Oi4ZpAEALPARxHaWZd4tcAYsFvrrqe5tF0MUWAoGnF8=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwODYzMTQ0NTkwMywKICAicHJvZmlsZUlkIiA6ICJkNWQ5NzUxOTNjMTM0MzAyYTU5MjRmODQ0NWQ4YzAwNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJzYWludGVkbGl0dGxlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2QzYzlkNDc5NDcxYTJmMTNmMjI1NDgzMTUxNTk1OTE3MjA5OTJlNzBjOTIwZmVmODNhOTAxYjcxODY3MjBlM2MiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Fishing Pet\",1:\"\",2:\"§7Fishing Speed: §b+{FISHING_SPEED}\",3:\"§7Sea Creature Chance: §3+{SEA_CREATURE_CHANCE}%\",4:\"§7Trophy Chance: §6+{TROPHY_CHANCE}%\",5:\"\",6:\"§6Sharp Attitude\",7:\"§3Sea Creatures §7spawn with §a{0}% §7of\",8:\"§7their maximum health missing.\",9:\"\",10:\"§6Pursuit\",11:\"§7Increases the chance of catching\",12:\"§6§lGOLD §7and §b§lDIAMOND §7tier §6Trophy\",13:\"§6Fish §7by §a{1}%§7.\",14:\"\",15:\"§6Adaptive Predator\",16:\"§7Increases this pet's base stats by\",17:\"§a{2}%§7 during any §bWeather§7.\",18:\"\",19:\"§eRight-click to add this pet to your pet menu!\",20:\"\",21:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Spinosaurus\"}}",
     "damage": 3,
     "lore": [
       "§8Fishing Pet",
       "",
       "§7Fishing Speed: §b+{FISHING_SPEED}",
-      "§7Sea Creature Chance: §3+{SEA_CREATURE_CHANCE}",
-      "§7Trophy Chance: §6+{TROPHY_CHANCE}",
+      "§7Sea Creature Chance: §3+{SEA_CREATURE_CHANCE}%",
+      "§7Trophy Chance: §6+{TROPHY_CHANCE}%",
       "",
       "§6Sharp Attitude",
       "§3Sea Creatures §7spawn with §a{0}% §7of",
