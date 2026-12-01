@@ -69495,7 +69495,11 @@
     "x": -52,
     "y": 55,
     "z": -138,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Creed"
+    ]
   },
   "ELECTION_WORKER_DUST_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -69511,7 +69515,11 @@
     "x": -55,
     "y": 55,
     "z": -139,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Dust"
+    ]
   },
   "ELECTION_WORKER_FRANKIE_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -69527,7 +69535,11 @@
     "x": -45,
     "y": 55,
     "z": -147,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Frankie"
+    ]
   },
   "ELECTION_WORKER_HARRIETTE_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -69543,7 +69555,11 @@
     "x": -40,
     "y": 55,
     "z": -139,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Harriette"
+    ]
   },
   "ELECTION_WORKER_SOMA_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -69559,7 +69575,11 @@
     "x": -52,
     "y": 55,
     "z": -141,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Soma"
+    ]
   },
   "ELECTION_WORKER_STAIN_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -69575,7 +69595,11 @@
     "x": -58,
     "y": 55,
     "z": -147,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Stain"
+    ]
   },
   "ELECTION_WORKER_VIOLETTA_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -69591,7 +69615,11 @@
     "x": -52,
     "y": 55,
     "z": -148,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Violetta"
+    ]
   },
   "ELECTRON_TRANSMITTER": {
     "itemid": "minecraft:paper",
@@ -116869,10 +116897,10 @@
   "GUY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Guy (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"GUY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"3a6ed7c7-64f3-21ee-ad43-ed8052a34ff2\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTllMjNiZTdmMDQ1NTZmYTMzMzUxYTRjNzcxYTNmMDVmNGE2ZDI3ZGU0MTNhMzZkMDIzMGM2MWY3MTY5ODc5OSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzYTZlZDdjNzY0ZjMyMWVlYWQ0M2VkODA1MmEzNGZmMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk1ODMyMjQxMjQxfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Too busy working for a §dbigger client§7...\"],Name:\"§9Guy (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GUY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"3a6ed7c7-64f3-21ee-ad43-ed8052a34ff2\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTllMjNiZTdmMDQ1NTZmYTMzMzUxYTRjNzcxYTNmMDVmNGE2ZDI3ZGU0MTNhMzZkMDIzMGM2MWY3MTY5ODc5OSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzYTZlZDdjNzY0ZjMyMWVlYWQ0M2VkODA1MmEzNGZmMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk1ODMyMjQxMjQxfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8§oCurrently missing...\"],Name:\"§9Guy (NPC)\"}}",
     "damage": 3,
     "lore": [
-      "§7Too busy working for a §dbigger client§7..."
+      "§8§oCurrently missing..."
     ],
     "internalname": "GUY_NPC",
     "clickcommand": "",
@@ -116881,11 +116909,7 @@
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Guy"
-    ],
-    "x": 68,
-    "y": 75,
-    "z": 14,
-    "island": "hub"
+    ]
   },
   "GWENDOLYN_NPC": {
     "itemid": "minecraft:skull",
@@ -173042,8 +173066,10 @@
     "damage": 0,
     "nbttag": "{HideFlags:254,display:{Lore:[0:\"\"],Name:\"§dOld Election Box (Rift NPC)\"},ExtraAttributes:{id:\"OLD_ELECTION_BOX_RIFT_NPC\"}}",
     "modver": "2.1.1-PRE",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Old_Election_Box"
+    ],
     "lore": [
       ""
     ],
@@ -206796,7 +206822,11 @@
     "x": -16,
     "y": 74,
     "z": -112,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Protester_Creed"
+    ]
   },
   "PROTESTER_DUST_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -206812,7 +206842,11 @@
     "x": -12,
     "y": 72,
     "z": -101,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Protester_Dust"
+    ]
   },
   "PROTESTER_FRANKIE_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -206828,7 +206862,11 @@
     "x": -5,
     "y": 74,
     "z": -112,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Protester_Frankie"
+    ]
   },
   "PROTESTER_HARRIETTE_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -206844,7 +206882,11 @@
     "x": -2,
     "y": 75,
     "z": -109,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Protester_Harriette"
+    ]
   },
   "PROTESTER_SOMA_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -206860,7 +206902,11 @@
     "x": -17,
     "y": 75,
     "z": -108,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Protester_Soma"
+    ]
   },
   "PROTESTER_STAIN_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -206876,7 +206922,11 @@
     "x": -7,
     "y": 72,
     "z": -101,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Protester_Stain"
+    ]
   },
   "PROTESTER_VIOLETTA_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -206892,7 +206942,11 @@
     "x": -5,
     "y": 74,
     "z": -106,
-    "island": "rift"
+    "island": "rift",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Protester_Violetta"
+    ]
   },
   "PROTOCHICKEN": {
     "itemid": "minecraft:skull",
@@ -226864,37 +226918,52 @@
       }
     ]
   },
-  "SCORPIUS_SPECIAL_MAYOR_MONSTER": {
+  "SCORPIUS_LAWYER_NPC": {
     "itemid": "minecraft:skull",
-    "displayname": "§dScorpius (Mayor)",
-    "nbttag": "{ExtraAttributes:{id:\"SCORPIUS_SPECIAL_MAYOR_MONSTER\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"ba2cd37d-a0e4-4dc5-b15c-d79ee1051aae\",Properties:{textures:[0:{Name:\"textures\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTU5Nzc4MTc1NzIxOSwKICAicHJvZmlsZUlkIiA6ICI0MWQzYWJjMmQ3NDk0MDBjOTA5MGQ1NDM0ZDAzODMxYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWdha2xvb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGYyNmZhMGM0NzUzNmU3OGUzMzcyNTdkODk4YWY4YjFlYmM4N2MwODk0NTAzMzc1MjM0MDM1ZmYyYzdlZjhmMCIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Special Candidate\",1:\"\",2:\"§dBribe\",3:\"§7If Scorpius wins and you voted\",4:\"§7for him, Mayor Scorpius will\",5:\"§7offer you §650,000 - 1M coins\",6:\"§7as a token of gratitude.\",7:\"\",8:\"§dDarker Auctions\",9:\"§7Scorpius will intrude in Dark\",10:\"§7Auctions, increasing the\",11:\"§7amount of rounds to 8 and\",12:\"§7offering special items.\",13:\"\",14:\"§dThis is a SPECIAL candidate!\",15:\"§7It rarely appears!\"],Name:\"§dScorpius (Mayor)\"}}",
+    "displayname": "§9Scorpius' Lawyer (NPC)",
+    "nbttag": "{ExtraAttributes:{id:\"SCORPIUS_LAWYER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"24999279-807f-2a4e-9050-793f948db7f1\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk1Y2Q2NTllODI1ZmU4NzZjMjViMzAwMWQ3ZDA3MzQ4Njg5OTE5ODc5ODc3MjY4ZGIwODdlMzhiOGIwNTFkOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyNDk5OTI3OTgwN2YyYTRlOTA1MDc5M2Y5NDhkYjdmMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2MDgxNjIyODE0fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Scorpius' Lawyer (NPC)\"}}",
     "damage": 3,
     "lore": [
-      "§8Special Candidate",
-      "",
-      "§dBribe",
-      "§7If Scorpius wins and you voted",
-      "§7for him, Mayor Scorpius will",
-      "§7offer you §650,000 - 1M coins",
-      "§7as a token of gratitude.",
-      "",
-      "§dDarker Auctions",
-      "§7Scorpius will intrude in Dark",
-      "§7Auctions, increasing the",
-      "§7amount of rounds to 8 and",
-      "§7offering special items.",
-      "",
-      "§dThis is a SPECIAL candidate!",
-      "§7It rarely appears!"
+      ""
+    ],
+    "internalname": "SCORPIUS_LAWYER_NPC",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": [],
+    "island": "hub",
+    "x": -12,
+    "y": 45,
+    "z": -105
+  },
+  "SCORPIUS_SPECIAL_MAYOR_MONSTER": {
+    "itemid": "minecraft:skull",
+    "displayname": "§9Scorpius (Disgraced Special Mayor)",
+    "nbttag": "{ExtraAttributes:{id:\"SCORPIUS_SPECIAL_MAYOR_MONSTER\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e2957844-afc3-2d29-966c-2a7c5a1f9e86\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjM4NjczN2FmYWY4MDRmMTczZTA3NzUwYjc3NzkyZWMxNzY5YTAwN2EzYjYxNzBiN2Y3YzM4MjE0OWJmYzc4YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlMjk1Nzg0NGFmYzMyZDI5OTY2YzJhN2M1YTFmOWU4NiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2MDgxNjU2ODQ2fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Currently on trial for:\",1:\"§8- §7Bribery of §aPublic Officials\",2:\"§8- §7Bribery of §bPlayers\",3:\"§8- §7Bribery of §6Pets\",4:\"§8- §7Embezzlement of §bCommunity Center§7 Funds\",5:\"§8- §7Excessive Distribution of §bContact Details\",6:\"§8- §7Voter Fraud\",7:\"§8- §7Operation of §dIllegal Auctions\",8:\"§8- §7Unnecessary Withholding of §oVarious §7Assets\",9:\"§8- §7General Untidiness of the §bColosseum§7, now removed.\"],Name:\"§9Scorpius (Disgraced Special Mayor)\"}}",
+    "damage": 3,
+    "lore": [
+      "§7Currently on trial for:",
+      "§8- §7Bribery of §aPublic Officials",
+      "§8- §7Bribery of §bPlayers",
+      "§8- §7Bribery of §6Pets",
+      "§8- §7Embezzlement of §bCommunity Center§7 Funds",
+      "§8- §7Excessive Distribution of §bContact Details",
+      "§8- §7Voter Fraud",
+      "§8- §7Operation of §dIllegal Auctions",
+      "§8- §7Unnecessary Withholding of §oVarious §7Assets",
+      "§8- §7General Untidiness of the §bColosseum§7, now removed."
     ],
     "internalname": "SCORPIUS_SPECIAL_MAYOR_MONSTER",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.7.1-dev+mc1.21.5+g19c6b28",
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Scorpius"
-    ]
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": [],
+    "island": "hub",
+    "x": -8,
+    "y": 45,
+    "z": -115
   },
   "SCOTTS_CONTACT_BAKED_IN_BREAD": {
     "itemid": "minecraft:name_tag",
@@ -228832,6 +228901,25 @@
     "x": -23,
     "y": 46,
     "z": -120
+  },
+  "SECURITY_SLOTH_NPC": {
+    "itemid": "minecraft:skull",
+    "displayname": "§9Security Sloth (NPC)",
+    "nbttag": "{ExtraAttributes:{id:\"SECURITY_SLOTH_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"95ae8256-e0b5-2aa1-949e-727f96ad542b\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjYyOThkZWQ2YThjOWU2Y2RmYjVkYjBlNTRlYjM1MjlmOGIwOGZlMGIwNzA5YjEwNDcxZmY0NjdlZmY4NDY2MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI5NWFlODI1NmUwYjUyYWExOTQ5ZTcyN2Y5NmFkNTQyYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2MDgxNjExMTUyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Security Sloth (NPC)\"}}",
+    "damage": 3,
+    "lore": [
+      ""
+    ],
+    "internalname": "SECURITY_SLOTH_NPC",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": [],
+    "island": "hub",
+    "x": -12,
+    "y": 46,
+    "z": -121
   },
   "SEEDS": {
     "itemid": "minecraft:wheat_seeds",
