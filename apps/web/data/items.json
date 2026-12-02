@@ -226930,8 +226930,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Scorpius%27_Lawyer"
+    ],
     "island": "hub",
     "x": -12,
     "y": 45,
@@ -228914,8 +228916,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Security_Sloth"
+    ],
     "island": "hub",
     "x": -12,
     "y": 46,
