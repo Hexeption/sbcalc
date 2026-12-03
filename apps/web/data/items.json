@@ -356,10 +356,10 @@
     ]
   },
   "ABINGOPHONE": {
-    "itemid": "minecraft:skull",
+    "itemid": "minecraft:paper",
     "displayname": "§cAⒷiphone",
-    "nbttag": "{ExtraAttributes:{id:\"ABINGOPHONE\",soulbound:1B},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"2780c106-e8bf-3a97-8219-149fe4332133\",Properties:{textures:[0:{Name:\"textures\",Signature:\"cZWvWA04kiZUktlkQ3xGmgsrVtH2q8rCieHDEcByPVBpDTkHFU04k30owTcLFVo/5WY/wWL1GlnUNB8sim8HvOyFiFZHNs3NI5KUYWDZ4AAibOY6C9NNu+7Zq8Mwjrdr3XFk2Ub1n38+u6tSLqbFxnS4yFQU/m3kiqjfXPm8OhZ7LsBT8CbMY7n0SfCCo7EZ6VYhtdZFdJUwEPHmCjvFogdUazdU5OyIGDUF7tg1H+izf/rGpXO6/Dfuen7gHf2J3SCMF0M8fmQVxWQ8417H85s1waD61V4r/mC4dHBdJxDKZ8MT4AxTUJ3qlcmaBRqSlzD4XxXNmIdTEEBlS5bu5W01trpY87hlUJsF3LJTMslvJJQEzdhLtZn8QtRTcEJ7nrH8yM+jCxkNAtMHKZ2HcqouncHQi7tSFhMK8IU9bnYZWIjyohgoBoFdK4vams4QvUMt5XFmuEJLOGGOoHaJNWJoCnW+8goEd8NARiNTXDXlBA7YKvophRtGwSAP+LbVguwgQaWqCI6y4rqCz9keNdMpGzFUWuwMb4wez71tuhHdAHCQlFK/LmnQ7Uh1xTsDc4V4c8/wdxyCWzbDoUZZ2nkel1Rx6nNXDvEFYFntZYS0BKPE4TRA9+rPF04wxibyvoa7RglWPq9QsIDqP26UlP/gdx38JLOMV1H5G196hh4=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY4NjgyMDI5MTY3NiwKICAicHJvZmlsZUlkIiA6ICJkZjRiYzNkNTA2MWM0YThkODk4M2FlNzU1MTgxZDVhZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJEaWRpX0paIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzZjMzM3N2UwNGQ3YTI4ZTkzMDI1NzRhYjYwOWZiN2FjNGU3MmJkZWRhMTAxODlmM2U1NjBjZmE1ZjlmMTZlZmIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7A device that can be used to contact\",1:\"§7people! Click NPCs to add them to\",2:\"§7your contacts!\",3:\"\",4:\"§7Features:\",5:\" §7Maximum Contacts: §b20 \",6:\" §a§lContacts Directory\",7:\" §c§lDo Not Disturb Mode\",8:\"\",9:\"§eRight-click to open!\",10:\"\",11:\"§8§l* §8Soulbound §8§l*\",12:\"§c§lSPECIAL\"],Name:\"§cAⒷiphone\"}}",
-    "damage": 3,
+    "nbttag": "{ExtraAttributes:{id:\"ABINGOPHONE\",soulbound:1B},HideFlags:254,ItemModel:\"hypixel_skyblock:item/bingo/abingophone\",display:{Lore:[0:\"§7A device that can be used to contact\",1:\"§7people! Click NPCs to add them to\",2:\"§7your contacts!\",3:\"\",4:\"§7Features:\",5:\" §7Maximum Contacts: §b20 \",6:\" §a§lContacts Directory\",7:\" §c§lDo Not Disturb Mode\",8:\"\",9:\"§eRight-click to open!\",10:\"\",11:\"§8§l* §8Soulbound §8§l*\",12:\"§c§lSPECIAL\"],Name:\"§cAⒷiphone\"}}",
+    "damage": 0,
     "lore": [
       "§7A device that can be used to contact",
       "§7people! Click NPCs to add them to",
@@ -378,7 +378,7 @@
     "internalname": "ABINGOPHONE",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/A%E2%92%B7iphone"
@@ -44452,7 +44452,7 @@
   "CHALLENGER_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§5Challenger's Belt",
-    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/community_center/mayor/diana/challenger_belt\",display:{Lore:[0:\"§7Health: §c+20\",1:\"§7Defense: §a+10\",2:\"§7Strength: §c+5\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this equipment's stats\",6:\"§7while in §aThe Hub §7during Diana's\",7:\"§2Mythological Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Reduces damage taken from §2\",11:\"§2Mythological §7mobs by §a0%§7.\",12:\"\",13:\"§eRight-click to equip!\",14:\"\",15:\"§8This item can be reforged!\",16:\"§5§lEPIC BELT\"],Name:\"§5Challenger's Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/community_center/mayor/diana/challenger_belt\",display:{Lore:[0:\"§7Health: §c+20\",1:\"§7Defense: §a+10\",2:\"§7Strength: §c+5\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this equipment's stats\",6:\"§7while in §aThe Hub §7during Diana's\",7:\"§2Mythological Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Deal §a+0% §7damage to §2 Mythological\",11:\"§7mobs.\",12:\"\",13:\"§eRight-click to equip!\",14:\"\",15:\"§8This item can be reforged!\",16:\"§5§lEPIC BELT\"],Name:\"§5Challenger's Belt\"}}",
     "damage": 0,
     "lore": [
       "§7Health: §c+20",
@@ -44465,8 +44465,8 @@
       "§2Mythological Ritual§7.",
       "",
       "§8Tiered Bonus: Unearthed (0/8)",
-      "§7Reduces damage taken from §2",
-      "§2Mythological §7mobs by §a0%§7.",
+      "§7Deal §a+0% §7damage to §2 Mythological",
+      "§7mobs.",
       "",
       "§eRight-click to equip!",
       "",
@@ -44476,7 +44476,7 @@
     "internalname": "CHALLENGER_BELT",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Belt"
@@ -44501,7 +44501,7 @@
   "CHALLENGER_BOOTS": {
     "itemid": "minecraft:leather_boots",
     "displayname": "§5Challenger's Boots",
-    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_BOOTS\"},HideFlags:254,ItemModel:\"minecraft:leather_boots\",Unbreakable:1B,display:{Lore:[0:\"§7Health: §c+40\",1:\"§7Defense: §a+30\",2:\"§7Strength: §c+5\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this armor's stats while in\",6:\"§aThe Hub §7during Diana's §2Mythological\",7:\"§2Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Reduces damage taken from §2\",11:\"§2Mythological §7mobs by §a0%§7.\",12:\"\",13:\"§8This item can be reforged!\",14:\"§5§lEPIC BOOTS\"],Name:\"§5Challenger's Boots\",color:2775880}}",
+    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_BOOTS\"},HideFlags:254,ItemModel:\"minecraft:leather_boots\",Unbreakable:1B,display:{Lore:[0:\"§7Health: §c+40\",1:\"§7Defense: §a+30\",2:\"§7Strength: §c+5\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this armor's stats while in\",6:\"§aThe Hub §7during Diana's §2Mythological\",7:\"§2Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Deal §a+0% §7damage to §2 Mythological\",11:\"§7mobs.\",12:\"\",13:\"§8This item can be reforged!\",14:\"§5§lEPIC BOOTS\"],Name:\"§5Challenger's Boots\",color:2775880}}",
     "damage": 0,
     "lore": [
       "§7Health: §c+40",
@@ -44514,8 +44514,8 @@
       "§2Ritual§7.",
       "",
       "§8Tiered Bonus: Unearthed (0/8)",
-      "§7Reduces damage taken from §2",
-      "§2Mythological §7mobs by §a0%§7.",
+      "§7Deal §a+0% §7damage to §2 Mythological",
+      "§7mobs.",
       "",
       "§8This item can be reforged!",
       "§5§lEPIC BOOTS"
@@ -44523,7 +44523,7 @@
     "internalname": "CHALLENGER_BOOTS",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Boots"
@@ -44548,7 +44548,7 @@
   "CHALLENGER_BRACELET": {
     "itemid": "minecraft:paper",
     "displayname": "§5Challenger's Bracelet",
-    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_BRACELET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/community_center/mayor/diana/challenger_bracelet\",display:{Lore:[0:\"§7Health: §c+20\",1:\"§7Defense: §a+10\",2:\"§7Strength: §c+5\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this equipment's stats\",6:\"§7while in §aThe Hub §7during Diana's\",7:\"§2Mythological Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Reduces damage taken from §2\",11:\"§2Mythological §7mobs by §a0%§7.\",12:\"\",13:\"§eRight-click to equip!\",14:\"\",15:\"§8This item can be reforged!\",16:\"§5§lEPIC BRACELET\"],Name:\"§5Challenger's Bracelet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_BRACELET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/community_center/mayor/diana/challenger_bracelet\",display:{Lore:[0:\"§7Health: §c+20\",1:\"§7Defense: §a+10\",2:\"§7Strength: §c+5\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this equipment's stats\",6:\"§7while in §aThe Hub §7during Diana's\",7:\"§2Mythological Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Deal §a+0% §7damage to §2 Mythological\",11:\"§7mobs.\",12:\"\",13:\"§eRight-click to equip!\",14:\"\",15:\"§8This item can be reforged!\",16:\"§5§lEPIC BRACELET\"],Name:\"§5Challenger's Bracelet\"}}",
     "damage": 0,
     "lore": [
       "§7Health: §c+20",
@@ -44561,8 +44561,8 @@
       "§2Mythological Ritual§7.",
       "",
       "§8Tiered Bonus: Unearthed (0/8)",
-      "§7Reduces damage taken from §2",
-      "§2Mythological §7mobs by §a0%§7.",
+      "§7Deal §a+0% §7damage to §2 Mythological",
+      "§7mobs.",
       "",
       "§eRight-click to equip!",
       "",
@@ -44572,7 +44572,7 @@
     "internalname": "CHALLENGER_BRACELET",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Bracelet"
@@ -44597,7 +44597,7 @@
   "CHALLENGER_CHESTPLATE": {
     "itemid": "minecraft:golden_chestplate",
     "displayname": "§5Challenger's Chestplate",
-    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_CHESTPLATE\"},HideFlags:254,ItemModel:\"minecraft:golden_chestplate\",Unbreakable:1B,display:{Lore:[0:\"§7Health: §c+80\",1:\"§7Defense: §a+40\",2:\"§7Strength: §c+25\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this armor's stats while in\",6:\"§aThe Hub §7during Diana's §2Mythological\",7:\"§2Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Reduces damage taken from §2\",11:\"§2Mythological §7mobs by §a0%§7.\",12:\"\",13:\"§8This item can be reforged!\",14:\"§5§lEPIC CHESTPLATE\"],Name:\"§5Challenger's Chestplate\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_CHESTPLATE\"},HideFlags:254,ItemModel:\"minecraft:golden_chestplate\",Unbreakable:1B,display:{Lore:[0:\"§7Health: §c+80\",1:\"§7Defense: §a+40\",2:\"§7Strength: §c+25\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this armor's stats while in\",6:\"§aThe Hub §7during Diana's §2Mythological\",7:\"§2Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Deal §a+0% §7damage to §2 Mythological\",11:\"§7mobs.\",12:\"\",13:\"§8This item can be reforged!\",14:\"§5§lEPIC CHESTPLATE\"],Name:\"§5Challenger's Chestplate\"}}",
     "damage": 0,
     "lore": [
       "§7Health: §c+80",
@@ -44610,8 +44610,8 @@
       "§2Ritual§7.",
       "",
       "§8Tiered Bonus: Unearthed (0/8)",
-      "§7Reduces damage taken from §2",
-      "§2Mythological §7mobs by §a0%§7.",
+      "§7Deal §a+0% §7damage to §2 Mythological",
+      "§7mobs.",
       "",
       "§8This item can be reforged!",
       "§5§lEPIC CHESTPLATE"
@@ -44619,7 +44619,7 @@
     "internalname": "CHALLENGER_CHESTPLATE",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Chestplate"
@@ -44644,7 +44644,7 @@
   "CHALLENGER_CLOAK": {
     "itemid": "minecraft:paper",
     "displayname": "§5Challenger's Cloak",
-    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/community_center/mayor/diana/challenger_cloak\",display:{Lore:[0:\"§7Health: §c+20\",1:\"§7Defense: §a+10\",2:\"§7Strength: §c+5\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this equipment's stats\",6:\"§7while in §aThe Hub §7during Diana's\",7:\"§2Mythological Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Reduces damage taken from §2\",11:\"§2Mythological §7mobs by §a0%§7.\",12:\"\",13:\"§eRight-click to equip!\",14:\"\",15:\"§8This item can be reforged!\",16:\"§5§lEPIC CLOAK\"],Name:\"§5Challenger's Cloak\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/community_center/mayor/diana/challenger_cloak\",display:{Lore:[0:\"§7Health: §c+20\",1:\"§7Defense: §a+10\",2:\"§7Strength: §c+5\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this equipment's stats\",6:\"§7while in §aThe Hub §7during Diana's\",7:\"§2Mythological Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Deal §a+0% §7damage to §2 Mythological\",11:\"§7mobs.\",12:\"\",13:\"§eRight-click to equip!\",14:\"\",15:\"§8This item can be reforged!\",16:\"§5§lEPIC CLOAK\"],Name:\"§5Challenger's Cloak\"}}",
     "damage": 0,
     "lore": [
       "§7Health: §c+20",
@@ -44657,8 +44657,8 @@
       "§2Mythological Ritual§7.",
       "",
       "§8Tiered Bonus: Unearthed (0/8)",
-      "§7Reduces damage taken from §2",
-      "§2Mythological §7mobs by §a0%§7.",
+      "§7Deal §a+0% §7damage to §2 Mythological",
+      "§7mobs.",
       "",
       "§eRight-click to equip!",
       "",
@@ -44668,7 +44668,7 @@
     "internalname": "CHALLENGER_CLOAK",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Cloak"
@@ -44693,7 +44693,7 @@
   "CHALLENGER_HELMET": {
     "itemid": "minecraft:skull",
     "displayname": "§5Challenger's Helmet",
-    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_HELMET\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"07e96b4a-011e-398c-96a4-ad032899303b\",Properties:{textures:[0:{Name:\"textures\",Signature:\"OCqVkdgAJxE2g7yVLUAJiB9OyUoIijXDjelWxlxmf9leo+2u7QNlm/SqknhLxW7/AdzDuLPq3D4IFXZN7PleIQilS7MLWja+9hZMLLyOWXe6ddfHlnuGfKV+yHDLes2TPAm8oIfsZkKLipqLJb+erd0ueeqjAaJMHfLWJ9WNMypTnNQePo16RZvV/w2Rrx4S1ddOeXimiu7pZP5hgg0rhRwtdFubrpxB5BnQyWrQax3pKPXKYjGl6+hkBtOOKgOrSBCkm2D5e40WpxXkcQMEiXuVBLZ2ZsxgDrdnGKV3bupsLgXAg0LfomrMR5CXfh8Hf9ZNc5i1N0jQjjUYO9htXYAL9EccjwaKbKYTg0M5Eyj2scOLn8yiR2ObnqTT7kOT3mXI5hEYROgr58Bd7Cf7Aw/RA3ia8Uq5jA2kDTok5Vz2vz/GzP6qnd4wAr2sYPUMpDJV1sUcjLH6YfqcTIV8Di3wvKXnQf+OjYnr2/6KMQCwQx8HhQNpAWtnJ1ElcktjT1JM/siiaxB9SwUjOEcUBW5dgEC47XRsLEVmCWJOskNYtPvMbtLdRoSFvlxlMISOcRu29VEc2TjRP0oDHoshP4apscsJ/bGATdhhQ2n70JN6GrOwK+YXOw5HQlYj3+bNwVnOWvex/Bhq1NITMhM+mCm5v0G5c/+IuvKtlwnmWHw=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc1NTY0NDYxNjQxMywKICAicHJvZmlsZUlkIiA6ICI0YWU5MTM5MzZhOGU0MWU0YWNlMTYyYjI4YmM0MzMwMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ6ZXJ2YXRpb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWZjYTI4Njg5MDA3MjU3MGYxNTIyMzlmYWY2OGU4ZGQ4MmU3OTIyMzZiNDllM2UwMzM4ZDgyZDUwZjM3OWIxMyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Health: §c+50\",1:\"§7Defense: §a+25\",2:\"§7Strength: §c+10\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this armor's stats while in\",6:\"§aThe Hub §7during Diana's §2Mythological\",7:\"§2Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Reduces damage taken from §2\",11:\"§2Mythological §7mobs by §a0%§7.\",12:\"\",13:\"§8This item can be reforged!\",14:\"§5§lEPIC HELMET\"],Name:\"§5Challenger's Helmet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_HELMET\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"07e96b4a-011e-398c-96a4-ad032899303b\",Properties:{textures:[0:{Name:\"textures\",Signature:\"OCqVkdgAJxE2g7yVLUAJiB9OyUoIijXDjelWxlxmf9leo+2u7QNlm/SqknhLxW7/AdzDuLPq3D4IFXZN7PleIQilS7MLWja+9hZMLLyOWXe6ddfHlnuGfKV+yHDLes2TPAm8oIfsZkKLipqLJb+erd0ueeqjAaJMHfLWJ9WNMypTnNQePo16RZvV/w2Rrx4S1ddOeXimiu7pZP5hgg0rhRwtdFubrpxB5BnQyWrQax3pKPXKYjGl6+hkBtOOKgOrSBCkm2D5e40WpxXkcQMEiXuVBLZ2ZsxgDrdnGKV3bupsLgXAg0LfomrMR5CXfh8Hf9ZNc5i1N0jQjjUYO9htXYAL9EccjwaKbKYTg0M5Eyj2scOLn8yiR2ObnqTT7kOT3mXI5hEYROgr58Bd7Cf7Aw/RA3ia8Uq5jA2kDTok5Vz2vz/GzP6qnd4wAr2sYPUMpDJV1sUcjLH6YfqcTIV8Di3wvKXnQf+OjYnr2/6KMQCwQx8HhQNpAWtnJ1ElcktjT1JM/siiaxB9SwUjOEcUBW5dgEC47XRsLEVmCWJOskNYtPvMbtLdRoSFvlxlMISOcRu29VEc2TjRP0oDHoshP4apscsJ/bGATdhhQ2n70JN6GrOwK+YXOw5HQlYj3+bNwVnOWvex/Bhq1NITMhM+mCm5v0G5c/+IuvKtlwnmWHw=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc1NTY0NDYxNjQxMywKICAicHJvZmlsZUlkIiA6ICI0YWU5MTM5MzZhOGU0MWU0YWNlMTYyYjI4YmM0MzMwMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ6ZXJ2YXRpb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWZjYTI4Njg5MDA3MjU3MGYxNTIyMzlmYWY2OGU4ZGQ4MmU3OTIyMzZiNDllM2UwMzM4ZDgyZDUwZjM3OWIxMyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Health: §c+50\",1:\"§7Defense: §a+25\",2:\"§7Strength: §c+10\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this armor's stats while in\",6:\"§aThe Hub §7during Diana's §2Mythological\",7:\"§2Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Deal §a+0% §7damage to §2 Mythological\",11:\"§7mobs.\",12:\"\",13:\"§8This item can be reforged!\",14:\"§5§lEPIC HELMET\"],Name:\"§5Challenger's Helmet\"}}",
     "damage": 3,
     "lore": [
       "§7Health: §c+50",
@@ -44706,8 +44706,8 @@
       "§2Ritual§7.",
       "",
       "§8Tiered Bonus: Unearthed (0/8)",
-      "§7Reduces damage taken from §2",
-      "§2Mythological §7mobs by §a0%§7.",
+      "§7Deal §a+0% §7damage to §2 Mythological",
+      "§7mobs.",
       "",
       "§8This item can be reforged!",
       "§5§lEPIC HELMET"
@@ -44715,7 +44715,7 @@
     "internalname": "CHALLENGER_HELMET",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Helmet"
@@ -44740,7 +44740,7 @@
   "CHALLENGER_LEGGINGS": {
     "itemid": "minecraft:leather_leggings",
     "displayname": "§5Challenger's Leggings",
-    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:leather_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Health: §c+70\",1:\"§7Defense: §a+35\",2:\"§7Strength: §c+20\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this armor's stats while in\",6:\"§aThe Hub §7during Diana's §2Mythological\",7:\"§2Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Reduces damage taken from §2\",11:\"§2Mythological §7mobs by §a0%§7.\",12:\"\",13:\"§8This item can be reforged!\",14:\"§5§lEPIC LEGGINGS\"],Name:\"§5Challenger's Leggings\",color:2775880}}",
+    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:leather_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Health: §c+70\",1:\"§7Defense: §a+35\",2:\"§7Strength: §c+20\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this armor's stats while in\",6:\"§aThe Hub §7during Diana's §2Mythological\",7:\"§2Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Deal §a+0% §7damage to §2 Mythological\",11:\"§7mobs.\",12:\"\",13:\"§8This item can be reforged!\",14:\"§5§lEPIC LEGGINGS\"],Name:\"§5Challenger's Leggings\",color:2775880}}",
     "damage": 0,
     "lore": [
       "§7Health: §c+70",
@@ -44753,8 +44753,8 @@
       "§2Ritual§7.",
       "",
       "§8Tiered Bonus: Unearthed (0/8)",
-      "§7Reduces damage taken from §2",
-      "§2Mythological §7mobs by §a0%§7.",
+      "§7Deal §a+0% §7damage to §2 Mythological",
+      "§7mobs.",
       "",
       "§8This item can be reforged!",
       "§5§lEPIC LEGGINGS"
@@ -44762,7 +44762,7 @@
     "internalname": "CHALLENGER_LEGGINGS",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Leggings"
@@ -44787,7 +44787,7 @@
   "CHALLENGER_NECKLACE": {
     "itemid": "minecraft:paper",
     "displayname": "§5Challenger's Necklace",
-    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/community_center/mayor/diana/challenger_necklace\",display:{Lore:[0:\"§7Health: §c+20\",1:\"§7Defense: §a+10\",2:\"§7Strength: §c+5\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this equipment's stats\",6:\"§7while in §aThe Hub §7during Diana's\",7:\"§2Mythological Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Reduces damage taken from §2\",11:\"§2Mythological §7mobs by §a0%§7.\",12:\"\",13:\"§eRight-click to equip!\",14:\"\",15:\"§8This item can be reforged!\",16:\"§5§lEPIC NECKLACE\"],Name:\"§5Challenger's Necklace\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CHALLENGER_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/community_center/mayor/diana/challenger_necklace\",display:{Lore:[0:\"§7Health: §c+20\",1:\"§7Defense: §a+10\",2:\"§7Strength: §c+5\",3:\"\",4:\"§6Ability: Mythos' Might\",5:\"§7Grants §a2x §7this equipment's stats\",6:\"§7while in §aThe Hub §7during Diana's\",7:\"§2Mythological Ritual§7.\",8:\"\",9:\"§8Tiered Bonus: Unearthed (0/8)\",10:\"§7Deal §a+0% §7damage to §2 Mythological\",11:\"§7mobs.\",12:\"\",13:\"§eRight-click to equip!\",14:\"\",15:\"§8This item can be reforged!\",16:\"§5§lEPIC NECKLACE\"],Name:\"§5Challenger's Necklace\"}}",
     "damage": 0,
     "lore": [
       "§7Health: §c+20",
@@ -44800,8 +44800,8 @@
       "§2Mythological Ritual§7.",
       "",
       "§8Tiered Bonus: Unearthed (0/8)",
-      "§7Reduces damage taken from §2",
-      "§2Mythological §7mobs by §a0%§7.",
+      "§7Deal §a+0% §7damage to §2 Mythological",
+      "§7mobs.",
       "",
       "§eRight-click to equip!",
       "",
@@ -44811,7 +44811,7 @@
     "internalname": "CHALLENGER_NECKLACE",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Necklace"
