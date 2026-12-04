@@ -69621,6 +69621,33 @@
       "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Violetta"
     ]
   },
+  "ELECTRIC_SORROW": {
+    "itemid": "minecraft:skull",
+    "displayname": "§6Electric Sorrow Helmet Skin",
+    "nbttag": "{ExtraAttributes:{id:\"ELECTRIC_SORROW\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"8001329e-5438-3ba1-929f-ba22ba82af50\",Properties:{textures:[0:{Name:\"textures\",Signature:\"ycd2OQVSGW++Vp6SOAKFu0FeToGwt8zJ5nZZZTP5vvrnxbEslQXxYi8u6UfN9FgoO16xUZ8qpImiYD8n+P/rDj0agdE7eaik+JPHTRSLPPijvDHck0uITdQkJx1Jb6DS5KAkaY/hq1n7KDnh6s9sSOjgFrQXm3sGCk8M5gJQHK8vx3Y3DoY5nmdg+FMjaH7SxvZlp3gn9WfoXqppNBXzFtI6mAMehMCKBYG4B+A8x7t0Cv3w9daNE9ZpqsdKcyTPgt/bfLlyNgenATWR+DXhXKNZVyQQKquPzjFCufmqkoXYH3GuC1KY5M2TMq1NOaxlB4sWYCAwGEgIkZQufn4sanM5/6KnJcqz96xfg3sFvQxE/VjoIo2jVm+vRj/E4JnUvNdQ/HoISMH1TK50OYucqePtPGPONYDEKsuxZqxVOvpFwGHzbZyF7mV2bm3vYcvXA36zfwwj60BqZTphHw7G8fpWX0DDJo2ih4kr5WTIiCUobtaZr+acN7/Hq50G6iA8SYb5BKxlpuWRnqX/0E9euP9ZPGHWsHRnC6B26HWx7QSU3xWjye0F/TXB8PC7wWF7oEXr5+CZgdmmN3d1/MB2CNAZqCmH1B/hzcPqOlnJs3gDYYoOGJgKBm1I1KsnpPIK3Wqy1JTx9rTqyFEOC7l4iUFd23tNjZZdRmdfDH1jYmk=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NTAzMjU3MDEzNywKICAicHJvZmlsZUlkIiA6ICJjNTI3ZWI1ZTQ1MDE0NTRkYWQwMjhmM2Q0M2ZkZGViNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDYWxsQmFkIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Q2MWIzMGZjMjQxZTA2YjNlMmQ5ZGRlMWU4MmNkOTM0MmU3NmI2NzM2YzExYmJlYWQ5MjNhZDFlMDc5MWRjYjMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Sorrow\",7:\"§6Helmet§7.\",8:\"\",9:\"§aThis skin will allow you to swap\",10:\"§abetween 18 electrifying variants!\",11:\"\",12:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Electric Sorrow Helmet Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Combinable in Anvil",
+      "",
+      "§7Item skins give your gear a fresh",
+      "§7new look! Apply them just like an",
+      "§7enchant book using the anvil.",
+      "",
+      "§7This skin can be applied to §6Sorrow",
+      "§6Helmet§7.",
+      "",
+      "§aThis skin will allow you to swap",
+      "§abetween 18 electrifying variants!",
+      "",
+      "§6§lLEGENDARY COSMETIC"
+    ],
+    "internalname": "ELECTRIC_SORROW",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": []
+  },
   "ELECTRON_TRANSMITTER": {
     "itemid": "minecraft:paper",
     "displayname": "§9Electron Transmitter",
@@ -120359,6 +120386,38 @@
         "overrideOutputId": "HELIANTHUS_LEGGINGS"
       }
     ]
+  },
+  "HELIANTHUS_MUTATED": {
+    "itemid": "minecraft:skull",
+    "displayname": "§4Mutated Helianthus Helmet Skin",
+    "nbttag": "{ExtraAttributes:{id:\"HELIANTHUS_MUTATED\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"816e90db-9189-3077-89c5-1c712d4b0fca\",Properties:{textures:[0:{Name:\"textures\",Signature:\"HBdA6G5XSsCR9eDp02+sQqudJVezKExG4tBAVreZogrjLWg4eFAN7wtc7VVIl7eoIoXfHWXsI6zlbUyMycxS7w5OKBBAVAQxtWouH6GiKkFuSYzwjgDILennKoNtZt37tUVllSdcDpoqKf+Y19JdT6HH727OnUyMatSHpPtBefJXtiY4khKNPNHOpJVNfa0BDvd64y0j4FoQKiwoiR8gOvpJtdXskIovNHEnBb4WQt+IHd8JR1Sbt44mbS3E7PvMfU+VwhF/5kUShW206e8oGo88kkS5HqUEQP+ZM9ZLsJdSC7iiBMa2qFZ/Eu5l7chPvv4E8KCtQjy3ZyfAbcNTojKduaHzaV1cdkQK+p4uKk+UmByhsJ4Z8rwK+WrinPCLuRG8ambLzciHdCFsdRoWitDBzhwRD0VxIKfkcxpbbDOb5F/n/ShmJukcqPK4i/6bkFs7646iF+mCjlIkoyOPfUayRyLe4jiA/13VW5WGAWk0ePDdBx19tIRIwViqS9iI+2Xa2oNp33qDG0bF7vks3jtC8cZd1jyT7Xok/DDHp0A1GGHBKD0ESlWuIYCPzVslPS3O035+0igfGm/b349XSZlSU+W/Tm0FG1+TI5lDMCcCfTxs65sPChoY7jhogT8HU5SFd018dvQEbtr6aKBp/spMHMc7cEStv693+RG6Cso=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NTAzMTA1NDQyNSwKICAicHJvZmlsZUlkIiA6ICI1MGVlNDc2NGY0ODA0ZTAwYjQxM2I2MTA2MmU4YmFjNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJBbmRyZU1lc3NpIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4MTJiYTUzM2IzOTUyMTM4Mzg0OTg5YTFjOTI4NjE2OGU5ZWQ3NzgzM2UzNWE0MzlkODRmMjFiYWI1ZWRiNzIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This helmet skin can be applied to all\",7:\"§7tiers of the §6Helianthus Helmet\",8:\"§7upgrade line.\",9:\"\",10:\"§aFeatures!\",11:\"§8▶ §7This skin is swappable between\",12:\"§7221 greenhouse mutation themed\",13:\"§7variants!\",14:\"§8▶ §7Tracks your total §6§lRARE CROPS!\",15:\"§7found while wearing this skin.\",16:\"\",17:\"§4§lULTIMATE COSMETIC\"],Name:\"§4Mutated Helianthus Helmet Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Combinable in Anvil",
+      "",
+      "§7Item skins give your gear a fresh",
+      "§7new look! Apply them just like an",
+      "§7enchant book using the anvil.",
+      "",
+      "§7This helmet skin can be applied to all",
+      "§7tiers of the §6Helianthus Helmet",
+      "§7upgrade line.",
+      "",
+      "§aFeatures!",
+      "§8▶ §7This skin is swappable between",
+      "§7221 greenhouse mutation themed",
+      "§7variants!",
+      "§8▶ §7Tracks your total §6§lRARE CROPS!",
+      "§7found while wearing this skin.",
+      "",
+      "§4§lULTIMATE COSMETIC"
+    ],
+    "internalname": "HELIANTHUS_MUTATED",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
   },
   "HELIANTHUS_RELIC": {
     "itemid": "minecraft:skull",
@@ -177459,6 +177518,69 @@
       "https://hypixelskyblock.minecraft.wiki/w/Penguin_Backpack_Skin"
     ]
   },
+  "PENGUIN_BED": {
+    "itemid": "minecraft:skull",
+    "displayname": "§5Penguin Bed",
+    "nbttag": "{ExtraAttributes:{id:\"PENGUIN_BED\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"66facf4f-fb05-3c75-88eb-6a003c05cf54\",Properties:{textures:[0:{Name:\"textures\",Signature:\"lgbBft/VNQ1/abHvLE9rP/kirGsqG6X53mYgCnszXa1g3t6tvpBcna+E00/XgKV+1BFBtVV/iDCpfkkPHcxR6SezBhZR9mtnDZrwAG7ffekcrjLO6GW2SgZTCX+ncB0fmfg9T5lblJxKBLLBPxviqgT1vyQUUYvDZVFCgK+oRMbWF5FRA3IHhIzoYltsxIzcMmONUGUANc7xJeQKPzX1zfx6EHqsaL23/pRjmdHQDiJUfIYhctUmTn6tiRlgyhh57pC5Rk8PAYBDrgETYBIJpd9pmJia+fqq4+0iGU+ML2+zgTUqu1dnURqN3WtrT3aYE4Qs5Xz2bxueaJqX6OoG7jt1vmC/m2yYG6whSsty2Br9Zl5DZUXVFgs3OyoY9LDiE+CO8v9hMt6e8O0is8QDXJViJ6c9OglEVS5IuCz06HQDpY7DJhPg6mK9MuUdBovXo2RAq4CIiB1cJR1X8W8Y01M3hs5OIOSe2E8MoHxd1hW2Anwt+qE3X7p2DQE5LzJzjAW3EGzqfgAnGO5of1RruT6xxQi01LeWUeV/vQaIe8ymsuT0qySAP6iT7eV2KuDhNCxnBAPZ+iY6qoHO/QvqE949IdrdW3+28tkNKjLHTDGw1wrc9rlbxxq+ZvWN3L6wGJccd/+SmvUvUN/kH8mTVgkQ237UKcN0GlYP0eYd+Xo=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwMTI1Nzg1ODU3MCwKICAicHJvZmlsZUlkIiA6ICJhODJkZTliNjZhYjE0OGZhOTQ3OGY0OWJiZjg5OTk1YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJmdWhyM3JibDRiIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhjMjJlNjExYjVhMmU5MGJhMTM0YjA3ZTlhOTdmMDgyMjNmMGJiNDY5YWMxNzkyMjgyMzM2ZTNkYzZhZGE3OWMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Furniture\",1:\"§8Holiday Cosmetic\",2:\"\",3:\"§7This exclusive §cHoliday §7cosmetic can\",4:\"§7be placed on your island or traded.\",5:\"\",6:\"§5§lEPIC\"],Name:\"§5Penguin Bed\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Furniture",
+      "§8Holiday Cosmetic",
+      "",
+      "§7This exclusive §cHoliday §7cosmetic can",
+      "§7be placed on your island or traded.",
+      "",
+      "§5§lEPIC"
+    ],
+    "internalname": "PENGUIN_BED",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": []
+  },
+  "PENGUIN_CHAIR": {
+    "itemid": "minecraft:skull",
+    "displayname": "§5Penguin Chair",
+    "nbttag": "{ExtraAttributes:{id:\"PENGUIN_CHAIR\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"8806a9a9-23cd-3c27-9ba3-d34c7b1f6aef\",Properties:{textures:[0:{Name:\"textures\",Signature:\"S0Ugn/61fVJS9k15rtQqBnpDPNsl4bQux/zKewLG811LgXbkAN5qh7OCOVBqbIEwXLTqjQNFaJxI5XG97FXGogs0aDeMxW2mlYbN2pe6BvTRe0z9mLan5++jZdYnFS9SbL5K5tTz3tgeGBrU9/Q2huXBTjtNHWoruEZcxogQNC/ei+A2WltvIz8JSy5f8crDEJbTT+PbOV+9EK3Un53RfPWU/Q8VPoGhks12kze90fieHGT0Z6Cu778dWvWpO9M2emdHPBc+qEEmsDwM8k5GeIKwDX3o4f+KGsPQnjwHZBJmaCsZJQDota8Kip/rT8hNaFbu1Snz80Y060BxrzMAwX8UoVGTFOPlZSqxbDdvD2fCYLSHivzvYNoqD3J/t5fj907bkYADopqU7W4WUyejAlou2ZXt6kI2BAh4TJSF6ZlqI0BGZ1fLLhX4dXVRxe7e1+V6hN2wbQRaDV4uExsrp7oYdQe93UtOjh4QcpF1I0O+OcQo0C4F4JC7mMwE4g4+ua2TgcLqCFLbQ4dMUXTGt/bJvmB4sQxZQH9X5I5jwFBk/rM9Fh/FniUoG8T5UNjAFrfC/6gAh+akM9MOYQ3tvTZPELrrCUlHmHu8tELW3mFXN45kL8VH8npCLPofZNswJodThbzgoOpeUXY2Z9kniArvbYgNSWuiPWsz14UMN4Y=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTYzMTk4MjgzNTkyNiwKICAicHJvZmlsZUlkIiA6ICI5MWYwNGZlOTBmMzY0M2I1OGYyMGUzMzc1Zjg2ZDM5ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdG9ybVN0b3JteSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jZWUwZjI2NjU3MzEwNDBhMGYyNWE2MmM0OGFmZmQ5Mzc4YzlhMWYxNmZkMWFmMGQ4NmJmNTc0NDc5NjBhYzYyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Furniture\",1:\"§8Holiday Cosmetic\",2:\"\",3:\"§7This exclusive §cHoliday §7cosmetic can\",4:\"§7be placed on your island or traded.\",5:\"\",6:\"§5§lEPIC\"],Name:\"§5Penguin Chair\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Furniture",
+      "§8Holiday Cosmetic",
+      "",
+      "§7This exclusive §cHoliday §7cosmetic can",
+      "§7be placed on your island or traded.",
+      "",
+      "§5§lEPIC"
+    ],
+    "internalname": "PENGUIN_CHAIR",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": []
+  },
+  "PENGUIN_COFFEE_TABLE": {
+    "itemid": "minecraft:skull",
+    "displayname": "§5Penguin Coffee Table",
+    "nbttag": "{ExtraAttributes:{id:\"PENGUIN_COFFEE_TABLE\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"36fa95ec-c204-35e1-b8c7-714b63e29612\",Properties:{textures:[0:{Name:\"textures\",Signature:\"Gz3VzLMGu07cNZPXoulCIYVmd0JemMGCY49oY5VKMwH7V8YYUw93hsQceIUniAkKdixlgxbIrnNAEh3Zd14LXBVhwIpTB4jb+CO6VZ7q9MuCGcnU0sfSu6j2e0sC6I9gKXkVNjfy+MFYNyQAv2EAQPlxNqb734NiQfDPn92pWa1EmtTIvAR8YXsFxpHDGiD4gDZvRzWX+gt0dyp6VvCEKkOzdwOjyFXdPeRA6HCPSHYhDJ9pyGgERQ2i1gsLxm0KD66rAnssr6t+WddAutxxPH/ClQFfJLA/FxtN3wEu+lD123wLzUCroNP7ObPVz5pWzzDe0AvPvc7AHMhyp9yBcZfzl7Pzg2CgCLM9K7znnKUgrBf5KuKrbAhtaEKAXd6TlIbXUW+YIcSjeHb963UNzjmi+U9UejF062XJTUwBY50vzkQvYm76TdM2fsKPBIklZtOrHi7jdUypAo7sRtn15GnhvazDxjUVhnc/5i+U5310pBkhgmvqxlB7P5Y1wUEypf3/jOzjPubYGBN+p4TVZLf/UD6yuSOCTas1xXP73Miz1BSUkwqDqzR2RH4HBXgytLvazCMLpIyk4DjFUdwAo0ypMfi5eP5jRMB8LqPxw/Mu3RY/AIhZkj3icQoPl9Zl2ViWAxj9w6sWSAmXxVoyIwq7eQK7m8C3L4b+XB0pAX4=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc0MDk2MzY2OTU1MiwKICAicHJvZmlsZUlkIiA6ICJhZTg3MzEyNjBmMzY0ZWE2YjU3YTRkYjI5Mjk1YTA1OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJGdW50aW1lX0ZveHlfMTkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTc0NTQ2NDViNmE5NjVkOWMzNWY5MzM2OTRmMWVhZDM4MzY4MWM4Mjk4NDQwNjlhMjM4YjVkNDhkNmM2YmFjMCIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Furniture\",1:\"§8Holiday Cosmetic\",2:\"\",3:\"§7This exclusive §cHoliday §7cosmetic can\",4:\"§7be placed on your island or traded.\",5:\"\",6:\"§5§lEPIC\"],Name:\"§5Penguin Coffee Table\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Furniture",
+      "§8Holiday Cosmetic",
+      "",
+      "§7This exclusive §cHoliday §7cosmetic can",
+      "§7be placed on your island or traded.",
+      "",
+      "§5§lEPIC"
+    ],
+    "internalname": "PENGUIN_COFFEE_TABLE",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": []
+  },
   "PENGUIN_PERSONALITY": {
     "itemid": "minecraft:skull",
     "displayname": "§fPenguin Minion Skin",
@@ -181898,7 +182020,7 @@
   "PET_ITEM_FISHING_SKILL_BOOST_COMMON": {
     "itemid": "minecraft:fish",
     "displayname": "§fFishing Exp Boost",
-    "nbttag": "{ExtraAttributes:{id:\"PET_ITEM_FISHING_SKILL_BOOST_COMMON\"},HideFlags:254,ItemModel:\"minecraft:cod\",display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§aPet Items §7can boost pets in many\",3:\"§7powerful ways! A pet can only hold\",4:\"§7one §aPet Item§7, but you can §eswap §7it at\",5:\"§7any time!\",6:\"§8The pet must be visible to apply the item!\",7:\"\",8:\"§7Gives §a+20% §7pet exp for Fishing.\",9:\"\",10:\"§eRight-click on your summoned pet to\",11:\"§egive it this item!\",12:\"\",13:\"§f§lCOMMON PET ITEM\"],Name:\"§fFishing Exp Boost\"},ench:[]}",
+    "nbttag": "{ExtraAttributes:{id:\"PET_ITEM_FISHING_SKILL_BOOST_COMMON\"},HideFlags:254,ItemModel:\"minecraft:cod\",display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§aPet Items §7can boost pets in many\",3:\"§7powerful ways! A pet can only hold\",4:\"§7one §aPet Item§7, but you can §eswap §7it at\",5:\"§7any time!\",6:\"§8The pet must be visible to apply the item!\",7:\"\",8:\"§7Gives §a+20% §7pet exp for §aFishing§7.\",9:\"\",10:\"§eRight-click on your summoned pet to\",11:\"§egive it this item!\",12:\"\",13:\"§f§lCOMMON PET ITEM\"],Name:\"§fFishing Exp Boost\"},ench:[]}",
     "damage": 0,
     "lore": [
       "§8Consumed on use",
@@ -181909,7 +182031,7 @@
       "§7any time!",
       "§8The pet must be visible to apply the item!",
       "",
-      "§7Gives §a+20% §7pet exp for Fishing.",
+      "§7Gives §a+20% §7pet exp for §aFishing§7.",
       "",
       "§eRight-click on your summoned pet to",
       "§egive it this item!",
@@ -181919,7 +182041,7 @@
     "internalname": "PET_ITEM_FISHING_SKILL_BOOST_COMMON",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 42.0.0+mc1.21.10",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
@@ -185036,7 +185158,7 @@
   "PET_SKIN_EAGLE_PLUSH": {
     "itemid": "minecraft:skull",
     "displayname": "§6Plush Eagle Skin",
-    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_EAGLE_PLUSH\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"b2a05032-8ffc-32e7-ab15-e0e48e7519ec\",Properties:{textures:[0:{Name:\"textures\",Signature:\"EyageR+267GmEA1A+8UEYzfHBNsCgiwP8I3/gYQi0g/S41V4jbVSlfP/w7Xh+sD0vlvqIka6iDx6PNkVagOOA6l0UwhSlQxtEA6RBTAuX1Y3kqJY9fuX5Z2HJNjPgJdQ5ci/17DnvFf0ARi3L35POBNoTA2LT0sQrXMdUZEzlnY88FTYCwqj6uiCcYxwzk7+ISsGGk+bODCU6nIPbsEexCdUO8dn+7sGD1HBgy2iCNe3dWzPf2lo9rQS95xeLieUfcGbIvxlnTw4FNitCiVkQQr1noYtdEzRTsoaq1IfP4KCF7VY8c3GsCfZKyXKipA0H1+bSjDdWR8u936OUhVk1/wNntSLfHuqE+Luv3hdIxWb9nfe7hMJE0cIC6BYotVj4cnRikJrI8hTD4FqXGQmGYCNIL37uSpBcgaac6kIKYQeThHc3InKN5RXFv+8kTjc47KrcyP3JCq/I7NUXH0/Fa0soWgAZ8wCUWwXJcVYHNhKLtP/QXN3sKGIijhsEwM3x8NszYtdI2TejDv2a+GzzNjJjudGbelSm5+jpc26WIujHLWX3cxdLU35mq7dVpdVS1AAzxfg4F4rbg2L3HWuMuZbjo89a2EIVYGXQ4z0wCjSOjyPYDa1btvIerWYuaVXQvpHDljgXgugX2x3vEXyjK1R0T1qxQUb60MnpiFxyRA=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5Mzc4ODU4OTgwOCwKICAicHJvZmlsZUlkIiA6ICIwYmEyOTY4NDc3ZTc0NjYwODAzYThlOWIxMmQwNGU3NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJQbHNQdWxsTWUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTQyMjE3ODI2OWFhMjUxNGZiMjVlYzRlNzEzODllZjA1YWJiYjczZGNhOTU2NjI5ZWYwMGFjNzQ2MDlkMTFlMCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aEagle§7 pets.\",8:\"\",9:\"§aThis skin adapts to the day-night\",10:\"§acycle!\",11:\"\",12:\"§eRight-click on your summoned pet to\",13:\"§eapply this skin!\",14:\"\",15:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Plush Eagle Skin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_EAGLE_PLUSH\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"b2a05032-8ffc-32e7-ab15-e0e48e7519ec\",Properties:{textures:[0:{Name:\"textures\",Signature:\"EyageR+267GmEA1A+8UEYzfHBNsCgiwP8I3/gYQi0g/S41V4jbVSlfP/w7Xh+sD0vlvqIka6iDx6PNkVagOOA6l0UwhSlQxtEA6RBTAuX1Y3kqJY9fuX5Z2HJNjPgJdQ5ci/17DnvFf0ARi3L35POBNoTA2LT0sQrXMdUZEzlnY88FTYCwqj6uiCcYxwzk7+ISsGGk+bODCU6nIPbsEexCdUO8dn+7sGD1HBgy2iCNe3dWzPf2lo9rQS95xeLieUfcGbIvxlnTw4FNitCiVkQQr1noYtdEzRTsoaq1IfP4KCF7VY8c3GsCfZKyXKipA0H1+bSjDdWR8u936OUhVk1/wNntSLfHuqE+Luv3hdIxWb9nfe7hMJE0cIC6BYotVj4cnRikJrI8hTD4FqXGQmGYCNIL37uSpBcgaac6kIKYQeThHc3InKN5RXFv+8kTjc47KrcyP3JCq/I7NUXH0/Fa0soWgAZ8wCUWwXJcVYHNhKLtP/QXN3sKGIijhsEwM3x8NszYtdI2TejDv2a+GzzNjJjudGbelSm5+jpc26WIujHLWX3cxdLU35mq7dVpdVS1AAzxfg4F4rbg2L3HWuMuZbjo89a2EIVYGXQ4z0wCjSOjyPYDa1btvIerWYuaVXQvpHDljgXgugX2x3vEXyjK1R0T1qxQUb60MnpiFxyRA=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5Mzc4ODU4OTgwOCwKICAicHJvZmlsZUlkIiA6ICIwYmEyOTY4NDc3ZTc0NjYwODAzYThlOWIxMmQwNGU3NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJQbHNQdWxsTWUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTQyMjE3ODI2OWFhMjUxNGZiMjVlYzRlNzEzODllZjA1YWJiYjczZGNhOTU2NjI5ZWYwMGFjNzQ2MDlkMTFlMCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aEagle§7 pets.\",8:\"\",9:\"§aThis skin adapts to the day-haunted\",10:\"§abiome cycle!\",11:\"\",12:\"§eRight-click the Safari Manager to\",13:\"§eapply this to the Eagle Pet in the\",14:\"§eSafari!\",15:\"\",16:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Plush Eagle Skin\"}}",
     "damage": 3,
     "lore": [
       "§8Consumed on use",
@@ -185048,11 +185170,12 @@
       "§7This skin can only be applied to",
       "§aEagle§7 pets.",
       "",
-      "§aThis skin adapts to the day-night",
-      "§acycle!",
+      "§aThis skin adapts to the day-haunted",
+      "§abiome cycle!",
       "",
-      "§eRight-click on your summoned pet to",
-      "§eapply this skin!",
+      "§eRight-click the Safari Manager to",
+      "§eapply this to the Eagle Pet in the",
+      "§eSafari!",
       "",
       "§6§lLEGENDARY COSMETIC"
     ],
@@ -187320,6 +187443,36 @@
       "https://hypixelskyblock.minecraft.wiki/w/Burning_Hedgehog_Skin"
     ]
   },
+  "PET_SKIN_HEDGEHOG_FAIRY": {
+    "itemid": "minecraft:skull",
+    "displayname": "§dFairy Hedgehog Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_HEDGEHOG_FAIRY\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"8d5c5a0a-f47c-3376-825e-c7af1f8b9cce\",Properties:{textures:[0:{Name:\"textures\",Signature:\"RJDt8md6QTNZsG2zToPSpYVq7x87Lf8FxKyE8MHeiKGPw0DaCDruWU7r0nzqPppOcemVufQWG+FSyrw/QIvUIqqsaOCHKaXh6LstswoopwjYCQ4epT7XnhFUynRI6F9CwzhfkNOnK11/wdTEsdMdL7rtpXsPEc2c5SRvvZfRS7HjSCFoYr05SfgL9nhCfc7IDwO3ELD/5lEYFeMKY5gimxoquACumXN4TWnjtoPXW5v6FIPPf59L0WdMnXjhKhm9Zo61Qu21lE+NEBmTMiFVvrAfVk4QhiTM9dJwgB8w2R8y7spPtAB4isfaL1ZtjAq2tzpiSxEhPlZnj/xLEcbHJ8Yxf1dAYy90c/TArKlbeYJAnjNufUn0WheQPzdF+hFKUnNIl7TNEViMNPE0ozweC4b+mC6KGhidPxJU468DY8g9u57MEye3KcpOcK60czgJq35tVJFe6XCJ/L4WhDxgjMDHgT4S+uiOBmTArS4klLhh9+cePhxiohVgVt+kmRuFWL5sNNRrh97EZyLCHBQQcpyxLpIVDGsf3nmGOZqLtem8ZgUWfdwOoodbh+0Iue00RaczT1XPGmBu3Fv1Lw2x4OcEM6caCxR7fDbQ5QkPqwY5ExdE+Uoy0QvU+pkvbLzRIMjnqaJzO4IEQPKcpxs2E45C5Soo0+5Ztyt964AjqbE=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NTAyOTI4NjYxMywKICAicHJvZmlsZUlkIiA6ICJiM2RmN2VlNDRhNjc0MDUzYWVjOTliOTFkMGZhNjRmNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJHZWxkRXplbCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lMjk5MTI4MjZmYzU4ODEyZjdiZGYxYWQ2YWUzZTAwOWFiNGEzMmU0MzUxODg3MDI0ZmNjMzE1MDBlZjMyODgyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aHedgehog§7 pets.\",8:\"\",9:\"§aThis skin will allow you to swap\",10:\"§abetween 20 faried variants!\",11:\"\",12:\"§eRight-click on your summoned pet to\",13:\"§eapply this skin!\",14:\"\",15:\"§d§lMYTHIC COSMETIC\"],Name:\"§dFairy Hedgehog Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Consumed on use",
+      "",
+      "§7Pet skins change the look and",
+      "§7particle trail of your pet but only",
+      "§7one skin can be active at a time!",
+      "",
+      "§7This skin can only be applied to",
+      "§aHedgehog§7 pets.",
+      "",
+      "§aThis skin will allow you to swap",
+      "§abetween 20 faried variants!",
+      "",
+      "§eRight-click on your summoned pet to",
+      "§eapply this skin!",
+      "",
+      "§d§lMYTHIC COSMETIC"
+    ],
+    "internalname": "PET_SKIN_HEDGEHOG_FAIRY",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": []
+  },
   "PET_SKIN_HEDGEHOG_GLACIAL": {
     "itemid": "minecraft:skull",
     "displayname": "§5Glacial Hedgehog Skin",
@@ -189076,6 +189229,36 @@
       "https://hypixelskyblock.minecraft.wiki/w/Myceliyum_Burger_Mooshroom_Cow_Skin"
     ]
   },
+  "PET_SKIN_MOOSHROOM_COW_TUNDRA": {
+    "itemid": "minecraft:skull",
+    "displayname": "§6Tundra Mooshroom Cow Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_MOOSHROOM_COW_TUNDRA\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"a4a960b2-084a-33f0-95ca-340d2157e074\",Properties:{textures:[0:{Name:\"textures\",Signature:\"oHPCmIyt0oSqDuKvHaHKFubTbu5UG4P8wPXG6N+Sm/4NhYwAdLY2rGUM5zpoqlks4762bJyTd4T2JbDHhwHilem0RXWRb7mSqt5rWhQHeaWNbKj+HsHZFNfONY6W6GJzCTTo6JRKmZQyjCDvmLE2YNt4EEM4mssoTYAPpWDEhl4lsB8xJGGvOJhaB2+jFfBAqoHfuvIAXpdnt4jlsO9Mrxcy9+VqHX6HzrnUQh20Eb5BSkxo0IUIFcsa0xHXMS6HpYclChDypdVOKY39To4gfHyKDOEnl9w8oSJC9kDveUEpwfTwJo8S6A0tKZZiWfJzY4+f0rIWIkTaZPAKwXwR2bFpZswm+U+Mw3Lw2yXwCn630prRGZ4msu7LaCRJEO+Kmd+xX/NjsoqpFKBV5nYou/VaVsGAUNOjikidwdtnYFlOrKf7r+0mXfeV/elQzGI0Ue2QuSrHvBfLUVbD89bNz1CS1CGFdHsXugxt36AMi79rgXM212ERk/QAhEqmH/zEZcXG7TcPtl3d0bprrIIY5OK8v+r82vhqPkIXuZs1IvjKWgrUqMv6ZjCVOQBrUvnYorpefN8ujFU3CmNSXgvRomosSF8T1IseLbfH+VEImIoxQQxbzD/gfrDr01MGX0IZ9xlrz1QFHUT8ixU7bP5sVBKplmJxJyWB05mMXV4HgYQ=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NTAyOTA5NjExNSwKICAicHJvZmlsZUlkIiA6ICI0MWNlOThmMDllMzU0NGVjYjE4ZTYwYThlODEyOGEyOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNb25zdGVySGl0IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2QxMjg1NGY3MTg3NjNlNWE5NGIwZTRiNTllNWE4ODFjM2I3YWFkY2EwYzI3OGJjNDA3ZTY3MmEzZmYwNWYwYTMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aMooshroom Cow§7 pets.\",8:\"\",9:\"§aThis skin adapts to the day-night\",10:\"§acycle!\",11:\"\",12:\"§eRight-click on your summoned pet to\",13:\"§eapply this skin!\",14:\"\",15:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Tundra Mooshroom Cow Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Consumed on use",
+      "",
+      "§7Pet skins change the look and",
+      "§7particle trail of your pet but only",
+      "§7one skin can be active at a time!",
+      "",
+      "§7This skin can only be applied to",
+      "§aMooshroom Cow§7 pets.",
+      "",
+      "§aThis skin adapts to the day-night",
+      "§acycle!",
+      "",
+      "§eRight-click on your summoned pet to",
+      "§eapply this skin!",
+      "",
+      "§6§lLEGENDARY COSMETIC"
+    ],
+    "internalname": "PET_SKIN_MOOSHROOM_COW_TUNDRA",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": []
+  },
   "PET_SKIN_MOOSHROOM_ZODIAC_OX": {
     "itemid": "minecraft:skull",
     "displayname": "§5Zodiac Ox Mooshroom Cow Skin",
@@ -189281,6 +189464,36 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Sparkling_Ocelot_Skin"
     ]
+  },
+  "PET_SKIN_ORCHID_MANTIS_PETAL": {
+    "itemid": "minecraft:skull",
+    "displayname": "§6Petal Orchid Mantis Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_ORCHID_MANTIS_PETAL\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"884299c9-46fc-36e8-8674-3000212aae57\",Properties:{textures:[0:{Name:\"textures\",Signature:\"goGGDqAgbzZw45CHXesNOS1eufHSooxR8quD3SPWuH6I4A6Pf5h3RWYTaJklKgTWKcbpYfitmiNnpOZJaqM+SSHho9K8z++NSEzggrH0PcCHdDvkY+8MFLzgL0zv0cHAsVr+VX8bN8cz72l/TmSa1KkYe2ii2VPmmART9aqLlg5JNEUmg52W+UhlxWrxN8nuVUgVfMTaCb88nJX38XAh8YLF0n6P2sv4gzx1Im6r856pnKObVAmC0B0mEIqxVY7S8bISWq9tR7qkvJ4BKfUOVxMIfrNGqWdY1j9nIXM0RXl9V/bx/ov2Ynw4IoiMjoo3ChwqHRD5hH6Z5Zfxs4/YvR97256o0TvQZUm/UWK0KKP72K4Fv7qxVb97x28PVj16oJTFfY8fW6tdSKSbCWnneO04CO+APg9estWSKR0nNjyQcbhSog74x820HCg9IpwECsCI1Psl//H6g56WI4l9gu/pZZvPSm8ak3pDl19/V9/FKofhaAA3NIn577C7CQ/S4k1dcpw3G9d6xF6DO4dZy8872xVNC22oLiMOo8usf147rR5fpuJHGNILGrCxQ6+bFWehMGnNoqH0HSEhBG4I26MVOctO6HGb79WvN49zDP6ejCqKf32x0WUYF+j4D9P9G/JX/0DNmyJMreejEqCNcj7pxQ8AzhMvgXzupOufBKo=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjI2NTQ1MzkzNywKICAicHJvZmlsZUlkIiA6ICI1ZTI1YzI0ZmIxMGI0MTlmOWIzYTQzMWIyOTYzYjQ2YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ2NHIxbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iMzVkMWQ1ODdiZTc4MDA1M2RlNjYwMDdjZmE4MWIzNGVlNWY2ZDJiNmYyZjQzMTVmNWEyNWJlOTg3MDVjODZmIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aOrchid Mantis§7 pets.\",8:\"\",9:\"§aThis skin will allow you to swap\",10:\"§abetween 21 petal orchid mantises!\",11:\"\",12:\"§eRight-click on your summoned pet to\",13:\"§eapply this skin!\",14:\"\",15:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Petal Orchid Mantis Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Consumed on use",
+      "",
+      "§7Pet skins change the look and",
+      "§7particle trail of your pet but only",
+      "§7one skin can be active at a time!",
+      "",
+      "§7This skin can only be applied to",
+      "§aOrchid Mantis§7 pets.",
+      "",
+      "§aThis skin will allow you to swap",
+      "§abetween 21 petal orchid mantises!",
+      "",
+      "§eRight-click on your summoned pet to",
+      "§eapply this skin!",
+      "",
+      "§6§lLEGENDARY COSMETIC"
+    ],
+    "internalname": "PET_SKIN_ORCHID_MANTIS_PETAL",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
   },
   "PET_SKIN_PARROT_BUCCANEER": {
     "itemid": "minecraft:skull",
@@ -190395,6 +190608,36 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Aurora_Reindeer_Skin"
     ]
+  },
+  "PET_SKIN_REINDEER_ELEMENTAL": {
+    "itemid": "minecraft:skull",
+    "displayname": "§dElemental Reindeer Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_REINDEER_ELEMENTAL\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"ad526cf2-e8e7-3114-817f-756a9dc798fa\",Properties:{textures:[0:{Name:\"textures\",Signature:\"QBpRSAVOTzx0f6D9YfrIqJjD3niNFDjfmcJ4BXm6e+brAMAXvp/cmcpPlfEK74aE1gr3xELNqy8RrtkLjepwa75XcA5krbnhhuzPZLqtwFz6ugjDwwbMsOIp/rFZBGGbwBnB3Zrn+mFK2+1MYXsHm27KKN2jZBjDfUuzMgroL82SlmiXRPFyFC2pXUlnbQ0A5Z2w+85xNvSSohSrhVeAEq7crAuqeDqyCO96UncziNyrU3c3PcgXT2dn69IwFz97TB4Dccpu9F5OF89UEi8xY5zuGgNEjngvuvWHZLBjPW9/IFF65jvWERsP/+QtAeG1IPiIygU/WyHNDlDslZCHVroobuu61nw12pPgVEGliud4UKtuTgn9VSWY7hSDAHq/4Dz65S2jEjjs4Xc9sBPWvyMkTFJ1xWUvjSLE2EomAwRKWAX1YyNKoPOPo7/0TGM5mfJO18PPanGm1KdycZ70Fj008UHkOqlO3DiDEut1OYqLMTBs861JyyUqf4/e7vzxOTmeo40zyOCUGA+TpyoZZ6Db/FpJzN3b5QrbqmVRArywbi56nG8T8mhKgSVqSpc22O2ooo6JcuogMl7zWgF+uiOPQSAjYD7aWFNn+GZKLmo/qgnc9cqZDTRERBkfVzIeqQCL2YT5/N2tOPQByKoIZSRhusoF1aExT8B/axAss1A=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NTAzMjIwNTUyMCwKICAicHJvZmlsZUlkIiA6ICJlNzVjZTk1MTc1OWI0MmVlYmY4ZmVjZDhhYjM0YjM2MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJfS0tYRF8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTAxNDJmM2QwYzZhZWFmMTMyYzlhZDNhYTM0ZWJmODI3N2FjYTE4ZTJkMmFmZjYxOTMxYTc1YWU0ZDU4OWFjNCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aReindeer§7 pets.\",8:\"\",9:\"§aThis skin will allow you to swap\",10:\"§abetween 16 elemental variants!\",11:\"\",12:\"§eRight-click on your summoned pet to\",13:\"§eapply this skin!\",14:\"\",15:\"§d§lMYTHIC COSMETIC\"],Name:\"§dElemental Reindeer Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Consumed on use",
+      "",
+      "§7Pet skins change the look and",
+      "§7particle trail of your pet but only",
+      "§7one skin can be active at a time!",
+      "",
+      "§7This skin can only be applied to",
+      "§aReindeer§7 pets.",
+      "",
+      "§aThis skin will allow you to swap",
+      "§abetween 16 elemental variants!",
+      "",
+      "§eRight-click on your summoned pet to",
+      "§eapply this skin!",
+      "",
+      "§d§lMYTHIC COSMETIC"
+    ],
+    "internalname": "PET_SKIN_REINDEER_ELEMENTAL",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": []
   },
   "PET_SKIN_REINDEER_PLUSHIE": {
     "itemid": "minecraft:skull",
@@ -197577,14 +197820,14 @@
     "displayname": "§cBasket of Hope from the Great Potato War",
     "clickcommand": "",
     "damage": 3,
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"2d325605-66a1-342d-9fba-ea0601b6996b\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjhlNjBlYmQ4MGI2MDYzYTk2ZTlhYWY4NGYwMzgyNTcwNThlNzYyZjFiZWMzYmY1YzBmNjI1MWU2NWQ1YzVlZSJ9fX0=\"}]}},display:{Lore:[0:\"§7Leaderboard Position: §e#§k169\",1:\"§7Awarded to: §kIRONM00N\",2:\"\",3:\"§7§d§oThe greatest victory is that\",4:\"§d§owhich requires no battle.\",5:\"§8- Sun Tzu, The Art of War\",6:\"\",7:\"§c§lSPECIAL MEMENTO\"],Name:\"§cBasket of Hope from the Great Potato War\"},ExtraAttributes:{basket_edition:169,id:\"POTATO_BASKET\",basket_player_name:\"§b[MVP§9+§b] Shifty76\"}}",
+    "nbttag": "{ExtraAttributes:{basket_edition:169,id:\"POTATO_BASKET\"},HideFlags:254,SkullOwner:{Id:\"2d325605-66a1-342d-9fba-ea0601b6996b\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjhlNjBlYmQ4MGI2MDYzYTk2ZTlhYWY4NGYwMzgyNTcwNThlNzYyZjFiZWMzYmY1YzBmNjI1MWU2NWQ1YzVlZSJ9fX0=\"}]}},display:{Lore:[0:\"§7Leaderboard Position: §e#§k169\",1:\"§7Awarded to: §kIRONM00N\",2:\"\",3:\"§7§d§oThe greatest victory is that which\",4:\"§d§orequires no battle.\",5:\"§8- Sun Tzu, The Art of War\",6:\"\",7:\"§c§lSPECIAL MEMENTO\"],Name:\"§cBasket of Hope from the Great Potato War\"}}",
     "modver": "2.3.0",
     "lore": [
       "§7Leaderboard Position: §e#§k169",
       "§7Awarded to: §kIRONM00N",
       "",
-      "§7§d§oThe greatest victory is that",
-      "§d§owhich requires no battle.",
+      "§7§d§oThe greatest victory is that which",
+      "§d§orequires no battle.",
       "§8- Sun Tzu, The Art of War",
       "",
       "§c§lSPECIAL MEMENTO"
@@ -294073,6 +294316,38 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Eclipsed_Spectre_Wither_Goggles_Skin"
     ]
+  },
+  "WITHER_GOGGLES_KAUSON": {
+    "itemid": "minecraft:skull",
+    "displayname": "§4Kauson Wither Goggles Skin",
+    "nbttag": "{ExtraAttributes:{id:\"WITHER_GOGGLES_KAUSON\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"822c3ca5-dfea-30ea-96fd-33c33afb090b\",Properties:{textures:[0:{Name:\"textures\",Signature:\"CAjXNHWEcQr810BR5lcO+eqEdnNqOWAjj+2Prfn0RX1qh3vcZwVWJQlYp+YmBFyNo/OudqxgQXlYM/kPOpk9fg67fnmj2SPqmFyLMecAZ0AKkzmi766FD5m8WJGr+EX16lazNWOJFi9LGEG5CeC5kn4bWyYvjJklxVkzB9Jpkqp0ke1eaHmBgW3n5hh/VacVB3JBy7fx6De2vnWsk7/8J2f5Q9AxU273hZmKj7yYrro/15gfAOy908x2wJrZT8X1fEaShz92MpKK6DSCkoAP83fcIboqMzvG39COTkQ5hf0WdZZI5VEYk8Q9glBo3z/aUoxO6QgPO210Zi6VvqDsN8fnKh8meOskPpy2CfNdTvIkAfS7ZsSGLSXQSK6RAbrHQl+VSOt0FmmhuNhxO3hb2xdXnJjFexGCVHhLJryUzXGV22dklOY/2cRwPSN8xtTNSFIXoMpXkBshjsBa+ITatv0+4HIBJY/7H6QecS9dU1FuGib2NyWMoy9ZMHbNAaI/JRPNm/4WnEh7VySjkC4oPVGTHgDv1qdDnknkLz6F0Qid5YL8KjV2BNtPVtjYeCBKBCxxvlEJKXGlEiiKi420Jp2wujZdfan6lXSF8l5QQmdftcdYmReRP0ZoxEBEUjRWCzKKpQVq6RSTFjhKAT13TEA8lR8P7jKSCB8YBn+RzIc=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NTEzNzMwMDQwMiwKICAicHJvZmlsZUlkIiA6ICJjN2Y2Nzk3ZmE4ZGM0NTdiYTkxNTU0NWIwMGU3M2UzMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJlZGd5c3BlbmNlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVlZmI0MWU1ZjZhYjAyYThjZjgwMWE4MmQyYjJhOWQ5NzliNmViMTM2OThhYzhkM2NjNWIyNDRlM2Y2ODI1MzEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §9Dark\",7:\"§9Goggles§7, §5Shadow Goggles§7, and §5Wither\",8:\"§5Goggles§7.\",9:\"\",10:\"§aFeatures!\",11:\"§8▶ §7This skin is swappable between\",12:\"§a192 §7burning variants and §a12 §cd§6i§es§ac§bo\",13:\"§7variants!\",14:\"§8▶ §7Tracks your total Catacombs §b§lS+\",15:\"§7Ranks obtained while wearing this skin.\",16:\"\",17:\"§4§lULTIMATE COSMETIC\"],Name:\"§4Kauson Wither Goggles Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Combinable in Anvil",
+      "",
+      "§7Item skins give your gear a fresh",
+      "§7new look! Apply them just like an",
+      "§7enchant book using the anvil.",
+      "",
+      "§7This skin can be applied to §9Dark",
+      "§9Goggles§7, §5Shadow Goggles§7, and §5Wither",
+      "§5Goggles§7.",
+      "",
+      "§aFeatures!",
+      "§8▶ §7This skin is swappable between",
+      "§a192 §7burning variants and §a12 §cd§6i§es§ac§bo",
+      "§7variants!",
+      "§8▶ §7Tracks your total Catacombs §b§lS+",
+      "§7Ranks obtained while wearing this skin.",
+      "",
+      "§4§lULTIMATE COSMETIC"
+    ],
+    "internalname": "WITHER_GOGGLES_KAUSON",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+    "infoType": "",
+    "info": []
   },
   "WITHER_GOGGLES_LAGOON_SPECTRE": {
     "itemid": "minecraft:skull",
