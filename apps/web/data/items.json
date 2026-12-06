@@ -40684,6 +40684,30 @@
       "https://hypixelskyblock.minecraft.wiki/w/Candy_Cane_Bench"
     ]
   },
+  "CANDY_CANE_SUPERIOR_DRAGON": {
+    "itemid": "minecraft:skull",
+    "displayname": "§5Candy Cane Superior Dragon Skin",
+    "nbttag": "{ExtraAttributes:{id:\"CANDY_CANE_SUPERIOR_DRAGON\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"f634de57-62e2-384f-b32e-dfef349e2ec5\",Properties:{textures:[0:{Name:\"textures\",Signature:\"aNRpEeUxWrCBaILF/CCOWX51iSn4XGgjkHP/T7BmlsFib9gEfP07AQHkxX+72e9L41ulZeNlTPGaKOVmDIJhG+kRk/tHLojR05sxCIi2poT7CfbsFmVc8qykyYyhuUmXNTYXm1CY348AK8LkF2IYbz5/9b/MmNpITBImul+ucQXmQfB1Da1mhXgF+SCcXA8p9rOCJ4rQaPtgDFgvWQVvtIvwFQLjM+g1NiBeNUHG7cYd/djxseDa7tP+8/Y+7qvvII6o5Yzzm6Tv2vT2WRPw5SrAG48JeHBMp20zmu/b2QpEufWBH9kpFZU7pSrSjjMf4Y/JL2iOKV1jVFQsdCvOHBG3KEgHVLW9OikL8er6YZzSmLeWNcCN3O+SeDOcf2AQJ0PlWHTsx+og5UReq9a3Z8n2xJ1BT4avBm6Y7NhmWaReyDH2nhnTuI2NduAO0Eb0qBg/vamfV08UJlmksmyI1lU8AOtzT+7vpV90TG+xlicx0nkHM+HcYYiOdvOTz9SlXlZEVvV5COOsHJpeCt1ViKuqZNdWxD63DZouA6XxGU2jz/0DOLvfbtsPKLde06N6gFapTFpWUvADHG8lC+QJsIhm59Z3jiDkODKFJHmeA4HiZFRL/oTCcOSNixCfvzu6nNE/o+itepto257//yYTz0r055fMV+Aoei52phAZO2I=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NTUzNDMzMzA2OCwKICAicHJvZmlsZUlkIiA6ICJlYzU4NzQxMjM2M2E0ZTQ0OTEwNzJjMWU5M2RkOGMzOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJ3aXJlZGZyYW1lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI1YzI4MTc2MDYwNzFmMzkwNWFhMTQ4ZGYzNzIwMDVkNzBhMmI3OGI2OTU3MjU4ZjQyNjMyNDRlMWVkY2ZkNGYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Superior\",7:\"§6Dragon Helmet§7.\",8:\"\",9:\"§5§lEPIC COSMETIC\"],Name:\"§5Candy Cane Superior Dragon Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Combinable in Anvil",
+      "",
+      "§7Item skins give your gear a fresh",
+      "§7new look! Apply them just like an",
+      "§7enchant book using the anvil.",
+      "",
+      "§7This skin can be applied to §6Superior",
+      "§6Dragon Helmet§7.",
+      "",
+      "§5§lEPIC COSMETIC"
+    ],
+    "internalname": "CANDY_CANE_SUPERIOR_DRAGON",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": []
+  },
   "CANDY_CANE_TABLE": {
     "itemid": "minecraft:skull",
     "displayname": "§5Candy Cane Table",
@@ -125873,6 +125897,35 @@
       "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Dark_Auction"
     ]
   },
+  "HUB_FISHING_CHALLENGE_FLYER": {
+    "itemid": "minecraft:filled_map",
+    "displayname": "§cHub Fishing Challenge Flyer",
+    "nbttag": "{ExtraAttributes:{date:1796434884358L,id:\"HUB_FISHING_CHALLENGE_FLYER\",recipient_id:\"349a4555-4223-4532-b706-635179b7a0d1\",recipient_name:\"§b[MVP§f+§b] Alex33856§f\"},HideFlags:254,ItemModel:\"minecraft:filled_map\",display:{Lore:[0:\"§7Commemorates your participation in\",1:\"§7the §bBits and Baits §7city project.\",2:\"\",3:\"§7Earned by: §b[MVP§f+§b] Alex33856\",4:\"§7Total Contributions: §a20\",5:\"§8December 4, 2026\",6:\"\",7:\"§8Memento acquirer name becomes\",8:\"§8hidden if traded.\",9:\"\",10:\"§8§oA poster that was stuck up by the\",11:\"§8§oFishing Outpost. The paper is\",12:\"§8§ocrinkled from the sea spray.\",13:\"\",14:\"§c§lSPECIAL MEMENTO\"],Name:\"§cHub Fishing Challenge Flyer\"}}",
+    "damage": 0,
+    "lore": [
+      "§7Commemorates your participation in",
+      "§7the §bBits and Baits §7city project.",
+      "",
+      "§7Earned by: §b[MVP§f+§b] Alex33856",
+      "§7Total Contributions: §a20",
+      "§8December 4, 2026",
+      "",
+      "§8Memento acquirer name becomes",
+      "§8hidden if traded.",
+      "",
+      "§8§oA poster that was stuck up by the",
+      "§8§oFishing Outpost. The paper is",
+      "§8§ocrinkled from the sea spray.",
+      "",
+      "§c§lSPECIAL MEMENTO"
+    ],
+    "internalname": "HUB_FISHING_CHALLENGE_FLYER",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": []
+  },
   "HUB_PORTAL": {
     "itemid": "minecraft:skull",
     "displayname": "§fPortal to the Hub",
@@ -127995,6 +128048,29 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Hunk_of_Ice"
     ]
+  },
+  "ICE_KNIGHT_PERSONALITY": {
+    "itemid": "minecraft:skull",
+    "displayname": "§5Ice Knight Minion Skin",
+    "nbttag": "{ExtraAttributes:{id:\"ICE_KNIGHT_PERSONALITY\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"d7719a92-3f2a-390c-8ad4-79aa109c21bf\",Properties:{textures:[0:{Name:\"textures\",Signature:\"Axjdz8Wc8JABbz7lO3GYYy4pz36yhKjEQ6q1ZLZJpvOErlxDe3kOn/TylV2UOm9qN4p1oz6f8AjOBx9A5Cx7m4S+yHkpn5/2dgJYLlSK6S0YrknMvqvlYy/6lWxtz0V+eXy9ZoxHSHZRxN2benNl25ANdYnLJFQM3Dxm6Gn1PP/jniDEKy/o6lunBGDWZUaRUtxU2JqYwr4bch8mzc62VAkWzJ78KpJM+o1rzciC0uBRVpnZniGjIQ57RGOehM1wMr+hFuLsuV0ervwFnWNZZAJcGGkJCzuA6cRms2vrdDquHJmCuPJMATAVEAu9In2bwP/o6po9dD90EhifMz+uoz/XqW9ceG5Y33eSx1HvInXzpYJsrCTXt3TSq1/R2Dgr9Hu2MpTW5b3fEqX6jxOrgZkr/khkCdb2qkyfhhVl6jFbwiZW9/2JUaH3LIGAFYv2gp1zPukufEcVSAxVVuCVWHxLyhk6ORtX5l0NAh+EYUyHg7PLyjW6NJXwxcQztel0FcSX6Wi/RjViiUL+Uq6qvQBNkrCqfM+rA2SvH++yBM+yDbJ0bvsBEtVtxgJNOVdZRl47/xG8UzqLIPisV1B5QotkdElGcq+LVB6M+3o83+yEboecDtxRm8k2LgDq23HlmYRV2ZqmbofHGIRBjRIqI7iqoL7dNBpyPt4LXwHW6dk=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NTUzNDMzMDIxNSwKICAicHJvZmlsZUlkIiA6ICI4ZGQ5OWEzMDEwMDA0NTRiYmYwNGU5Mjk3NGIzYWNmMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJQeXIwdGVjaG5payIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83NWIzZTBjOTEzODFmMmIyNTc4NmYxODMxOGNmMGJjOTkyNGE0OGY3YjljYjQ1MzdjYjViM2Q4NDYzODQwNDM1IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Minion Skin\",1:\"\",2:\"§7This Minion skin changes your\",3:\"§7minion's appearance to an §eIce Knight§7.\",4:\"\",5:\"§7You can place this item in any minion\",6:\"§7of your choice!\",7:\"\",8:\"§5§lEPIC COSMETIC\"],Name:\"§5Ice Knight Minion Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Minion Skin",
+      "",
+      "§7This Minion skin changes your",
+      "§7minion's appearance to an §eIce Knight§7.",
+      "",
+      "§7You can place this item in any minion",
+      "§7of your choice!",
+      "",
+      "§5§lEPIC COSMETIC"
+    ],
+    "internalname": "ICE_KNIGHT_PERSONALITY",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": []
   },
   "ICE_KNIGHT_STATUE": {
     "itemid": "minecraft:skull",
@@ -177581,6 +177657,27 @@
     "infoType": "",
     "info": []
   },
+  "PENGUIN_DRESSER": {
+    "itemid": "minecraft:skull",
+    "displayname": "§5Penguin Dresser",
+    "nbttag": "{ExtraAttributes:{id:\"PENGUIN_DRESSER\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"90cf67b1-3625-3c4e-bb45-af8a10905fb8\",Properties:{textures:[0:{Name:\"textures\",Signature:\"K01r2bsn4M9PYfVp3xQ5exon4VHIZFUB+3yqzIfIIiKBY8jE5hYLy5AQIHlVnTugW07QuRUCO2HEMRDdmaWH6ZfP+lAsBs2v79fXoalPSAiqJiRqByd1cZ1MbtXxgT/Ii1fnhAOWHvNe3ngUkbzN17LIm44jEvm/Uyt8sxgoILKSnEu4zzFnhTIC41kxqPTxNaNx+oMy+d5D/g9U5Z1g249Qckrz7N7UGwbD/0wAwLgjQC5UMW0nJBnMBonl53DoQOLbuTnLpTSpkk/u8/alB8M536+IgOkniloqlSwf5bt4PsQoDbfPv9sTJfNtlfjOhsAhr425VgHPulO8BYWG4VsOHHsxNo4ZxOIKwne6HRT3Bm7+5FwIqyc7wIDyOn+ELayEpPnOEERwh0XYd4e0ijrpaf7ZciFigojWg00naY4oqYNjVcjujBwOwvMQwPmWpkRpkZHqzLYMqKTJRByGi5ZChU8mRXh+H+HpiaDi3CjbgCfIQti69XuP0Pi6JxyhDyTwNFPRXWtXve6KyEHBxYZr3v5OD0wFr9Fmt0XXpgPEX4OAINIDi0ZiIdQVbrrskaOU+BetX5pozt3qD0hQ8PXwU55Fva3XmTJN3FsRGaeYe1VBrHrycB50kMhgi3Y+vROQGJMLA7kpsv2LCklSEdAYsLCLEwEu65zrPbYRVZA=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY3NzA1NzYzMzI0MSwKICAicHJvZmlsZUlkIiA6ICIwNDNkZWIzOGIyNjE0MTg1YTIzYzU4ZmI2YTc5ZWZkYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJWaXRhbFNpZ256MiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iNDg5ZTJkOTAxZTQ2YTM2MDJjMWRlZTc4ZWRmMTQ1ZTc3NTA0YzMxODYxN2JlOTY1NjhmZGRjODIzMTNlYWMiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Furniture\",1:\"§8Holiday Cosmetic\",2:\"\",3:\"§7This exclusive §cHoliday §7cosmetic can\",4:\"§7be placed on your island or traded.\",5:\"\",6:\"§5§lEPIC\"],Name:\"§5Penguin Dresser\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Furniture",
+      "§8Holiday Cosmetic",
+      "",
+      "§7This exclusive §cHoliday §7cosmetic can",
+      "§7be placed on your island or traded.",
+      "",
+      "§5§lEPIC"
+    ],
+    "internalname": "PENGUIN_DRESSER",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": []
+  },
   "PENGUIN_PERSONALITY": {
     "itemid": "minecraft:skull",
     "displayname": "§fPenguin Minion Skin",
@@ -177605,6 +177702,27 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Penguin_Minion_Skin"
     ]
+  },
+  "PENGUIN_PLUSHIE": {
+    "itemid": "minecraft:skull",
+    "displayname": "§5Penguin Plushie",
+    "nbttag": "{ExtraAttributes:{id:\"PENGUIN_PLUSHIE\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"f3eb58c8-8c94-39fb-a11e-f46d7fe50eed\",Properties:{textures:[0:{Name:\"textures\",Signature:\"ucWx4g0HuaUIKiBk5H7jHrIDbnjyoxOhp15eusJxrOH/EQJb/g4y0xciKKEaCTExanidbjxAvhpWCaMdyMBZGpeNgQo0WVYBvS1PLZuoikvyzFcdxyw4ZsscSHppgtkZVLIGf9gKw6b5FD+1aKfgX9EuVNHbXsrfDZMjzXlix+nyLUOVsBvFn4NMgiVO8M1ISCM7YKZBJ1ODCK2uufc14pWgWp8VyX+d3w0YU9fcj0NsHus8GR5BRMYJ19PtVqp15sx57njkYlAZtWrno1exS7a4hP1uxEqios3Wy6teJWv4LM5l6COi9pNCNKNxthEBB4z046IcWEMvh3YiN4T18vnHPz9YM6Cl13km3LFEKsNpz1RjIcoyqHutB9B+EW8cRiHYVAkcTjDbHtvog/CvLAZG1V+z0UJhpB1uVe/c/In13hLIk3h9K1RUR4FhhS/Kax11JKl34UjQVVKmytr9xlhY97doYtFMtxA2i6KPGai4jpvtqbqkrCAj42cYUhQjGv3W7NzlxQnZWjeWBxDezeSLIE9Yg4r9b7+VZQTnu5sQ5Z/DJ9Ye+7sMAdCiM6rHi53KkspbB9e8OwV1iq3HqDgnI2GrHXlxLNHh1vBv7uZAvJ90kvo8RcN+UwUCx8Q4wKc4jX4peN9zc5neG20uefAJGT8Uae1LXYFrMViWEEU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTYyNzc0MjYyMjQ5MCwKICAicHJvZmlsZUlkIiA6ICJmZDQ3Y2I4YjgzNjQ0YmY3YWIyYmUxODZkYjI1ZmMwZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJDVUNGTDEyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NiNWZhYTIxOGFlMTQzMDhhNWYwMDk5NzMzNjhlOWJmYmY0NGJjMzAwOTI5MzNiNGQ1ODg0MjA5Y2VkN2YwNmEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Furniture\",1:\"§8Holiday Cosmetic\",2:\"\",3:\"§7This exclusive §cHoliday §7cosmetic can\",4:\"§7be placed on your island or traded.\",5:\"\",6:\"§5§lEPIC\"],Name:\"§5Penguin Plushie\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Furniture",
+      "§8Holiday Cosmetic",
+      "",
+      "§7This exclusive §cHoliday §7cosmetic can",
+      "§7be placed on your island or traded.",
+      "",
+      "§5§lEPIC"
+    ],
+    "internalname": "PENGUIN_PLUSHIE",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": []
   },
   "PERFECTLY_CUT_DIAMOND": {
     "itemid": "minecraft:skull",
@@ -192618,6 +192736,33 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Cake_Snail_Skin"
     ]
+  },
+  "PET_SKIN_SNAIL_DECORATED_SHELL": {
+    "itemid": "minecraft:skull",
+    "displayname": "§5Decorated Shell Snail Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_SNAIL_DECORATED_SHELL\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"0ed3105b-9a66-3d09-acf6-c54f9f27e346\",Properties:{textures:[0:{Name:\"textures\",Signature:\"RAExAy4U35QfDgHTxlPDzgjIqmmTESVURgENRhpdoJwpnYPU8xDSjE2X68tX8C/WxwQEHq3GbBYbxZZWoYh9PlRY//Sl5FG7kGZmr5jbsM/wSm1qmkhpfQEOhEKEm56sscKacqL2SqAzNT8u61oXi/vl14wAy5V8ZJf1Y7d5NoRzxr1D7OfoUl1G5xnY0WRNRlaKpdXCoVAtkGmaJNB3uMsqteBo4SW17yRLUo9i6TOQ1oVYqWslZZHdkiCzusAJQD+i6stoIt/bC6v6PRV4fGV5VJtc6sNMowPVKLoHohV5x0t6dRQMwxpOrF33f+/UpMI9FbSy3D6VqnAvwBG6wweDZa7L6X0B03PB1S6QKpY08O0OSCca9OOf6s4Qzg7x2macuIG8Tt4H20J7QNP0xIvXhxh3rZ19Qy9AEfR8CWx5Z+FM0mh6G/O1qkYNyGxtVqPm+wAh2Bb06kEQd40y9Hqe8b4RTySKWu7ezFkZuUWHBIYfAQ41Rd1srRvIxZbAVDZfecWjfu6KAUh545ooTHrmQPo0zx+PNGEvb4VAaZ4/pYNbWOZr+xFiX8E720/pqRnhxCAgI/x4J3SOmslfZ/jdZHIGMDfVFcKSR4g/E7GLSniAkQujIeM60E13HQBAtiEJgKqIcHj9lzQ9cKv+fEhtRVJx2kyD4D5MkSnsSFc=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NTUzNDMyODI5OCwKICAicHJvZmlsZUlkIiA6ICJiODU0NWMxMDlhZjE0ZGRjYmY4ZjhmZjg4ZTU2NzI4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJQdGFrb3B5c2tDWiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zOGY2YjJiODgzZGMyYWFjYzU4NzQyZTU0MjczOGM3MGRmYjIyZDFiZmIzNzk2OTQzZTQ4YTJhNWQzYzI2YTAxIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to §aSnail\",7:\"§7pets.\",8:\"\",9:\"§eRight-click on your summoned pet to\",10:\"§eapply this skin!\",11:\"\",12:\"§5§lEPIC COSMETIC\"],Name:\"§5Decorated Shell Snail Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Consumed on use",
+      "",
+      "§7Pet skins change the look and",
+      "§7particle trail of your pet but only",
+      "§7one skin can be active at a time!",
+      "",
+      "§7This skin can only be applied to §aSnail",
+      "§7pets.",
+      "",
+      "§eRight-click on your summoned pet to",
+      "§eapply this skin!",
+      "",
+      "§5§lEPIC COSMETIC"
+    ],
+    "internalname": "PET_SKIN_SNAIL_DECORATED_SHELL",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": []
   },
   "PET_SKIN_SNAIL_RAINBOW": {
     "itemid": "minecraft:skull",
