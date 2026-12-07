@@ -1029,7 +1029,7 @@
     ],
     "internalname": "ABYSMAL_LASSO",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Vinesap I",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -1079,7 +1079,7 @@
     ],
     "internalname": "ABYSSAL_BOOTS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies VIII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -1129,7 +1129,7 @@
     ],
     "internalname": "ABYSSAL_CHESTPLATE",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies VIII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -1179,7 +1179,7 @@
     ],
     "internalname": "ABYSSAL_HELMET",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies VIII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -1229,7 +1229,7 @@
     ],
     "internalname": "ABYSSAL_LEGGINGS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies VIII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -4665,7 +4665,7 @@
     ],
     "internalname": "ANCIENT_CLOAK",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Red Sand V",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -6216,7 +6216,7 @@
     ],
     "internalname": "APEX_PRAEDATOR",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Vinesap VII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -15753,7 +15753,7 @@
     ],
     "internalname": "ATTRIBUTE_SHARD_MANGROVE_COLLECTOR;1",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Mangrove Log VII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -23253,7 +23253,7 @@
     ],
     "internalname": "BASIC_FISHING_NET",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies I",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -30236,7 +30236,7 @@
     ],
     "internalname": "BLAZE_BELT",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Blaze Rod IV",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -30279,7 +30279,7 @@
     ],
     "internalname": "BLAZE_BOOTS",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Blaze Rod VIII",
+    "crafttext": "Requires: Blaze Rod VII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -30322,7 +30322,7 @@
     ],
     "internalname": "BLAZE_CHESTPLATE",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Blaze Rod VIII",
+    "crafttext": "Requires: Blaze Rod VII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -30818,7 +30818,7 @@
     ],
     "internalname": "BLAZE_HELMET",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Blaze Rod VIII",
+    "crafttext": "Requires: Blaze Rod VII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -30861,7 +30861,7 @@
     ],
     "internalname": "BLAZE_LEGGINGS",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Blaze Rod VIII",
+    "crafttext": "Requires: Blaze Rod VII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -32471,7 +32471,7 @@
     ],
     "internalname": "BLUETOOTH_RING",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Living Metal Heart III",
+    "crafttext": "Requires: Living Metal Heart IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -35626,7 +35626,7 @@
     ],
     "internalname": "BUBBLES_OF_AIR",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies III",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -41037,7 +41037,7 @@
     ],
     "internalname": "CAPSAICIN_EYEDROPS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Chili Pepper III",
     "modver": "Firmament 44.0.1+mc1.21.11",
     "infoType": "WIKI_URL",
     "info": [
@@ -41960,7 +41960,7 @@
     ],
     "internalname": "CARROT_BAIT",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Carrot III",
     "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
     "infoType": "WIKI_URL",
     "info": [
@@ -51261,7 +51261,7 @@
     ],
     "internalname": "COMPACTED_WILD_ROSE",
     "clickcommand": "",
-    "crafttext": "Requires: Wild Rose III",
+    "crafttext": "Requires: Wild Rose IV",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -51540,7 +51540,7 @@
     ],
     "internalname": "CONDENSED_WATER_LILY",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Lily Pad X",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -56937,7 +56937,7 @@
     ],
     "internalname": "CURSUS_FERAE",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Vinesap V",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -58695,6 +58695,22 @@
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Dayswitch"
+    ],
+    "recipes": [
+      {
+        "A1": "ENCHANTED_SAND:4",
+        "A2": "ENCHANTED_SUNFLOWER:4",
+        "A3": "ENCHANTED_SAND:4",
+        "B1": "ENCHANTED_SUNFLOWER:4",
+        "B2": "LEVER:1",
+        "B3": "ENCHANTED_SUNFLOWER:4",
+        "C1": "ENCHANTED_SAND:4",
+        "C2": "ENCHANTED_SUNFLOWER:4",
+        "C3": "ENCHANTED_SAND:4",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "DAYSWITCH"
+      }
     ]
   },
   "DAY_CRYSTAL": {
@@ -63040,7 +63056,7 @@
     ],
     "internalname": "DIVER_BOOTS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies VI",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -63090,7 +63106,7 @@
     ],
     "internalname": "DIVER_CHESTPLATE",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies VI",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -63185,7 +63201,7 @@
     ],
     "internalname": "DIVER_HELMET",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies VI",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -63235,7 +63251,7 @@
     ],
     "internalname": "DIVER_LEGGINGS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies VI",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -72333,7 +72349,7 @@
     ],
     "internalname": "ENCHANTED_ACACIA_LOG",
     "clickcommand": "",
-    "crafttext": "Requires: Acacia Log VI",
+    "crafttext": "Requires: Acacia Log III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -72468,7 +72484,7 @@
     ],
     "internalname": "ENCHANTED_BLAZE_POWDER",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Blaze Rod IV",
+    "crafttext": "Requires: Blaze Rod III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -72499,7 +72515,7 @@
     ],
     "internalname": "ENCHANTED_BLAZE_ROD",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Blaze Rod VII",
+    "crafttext": "Requires: Blaze Rod VI",
     "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
     "infoType": "WIKI_URL",
     "info": [
@@ -73367,7 +73383,7 @@
     ],
     "internalname": "ENCHANTED_CLOWNFISH",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Tropical Fish IV",
     "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
     "infoType": "WIKI_URL",
     "info": [
@@ -73479,7 +73495,7 @@
     ],
     "internalname": "ENCHANTED_COBBLESTONE",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Cobblestone IV",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -73764,7 +73780,7 @@
     ],
     "internalname": "ENCHANTED_DARK_OAK_LOG",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Dark Oak Log III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -74236,7 +74252,7 @@
     ],
     "internalname": "ENCHANTED_GHAST_TEAR",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Ghast Tear IV",
+    "crafttext": "Requires: Ghast Tear III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -74328,7 +74344,7 @@
     ],
     "internalname": "ENCHANTED_GLOWSTONE",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Glowstone Dust VI",
+    "crafttext": "Requires: Glowstone Dust V",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -74359,7 +74375,7 @@
     ],
     "internalname": "ENCHANTED_GLOWSTONE_DUST",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Glowstone Dust IV",
+    "crafttext": "Requires: Glowstone Dust III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -74390,7 +74406,7 @@
     ],
     "internalname": "ENCHANTED_GOLD",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Gold Ingot IV",
+    "crafttext": "Requires: Gold Ingot V",
     "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
     "infoType": "WIKI_URL",
     "info": [
@@ -74634,12 +74650,12 @@
     ],
     "internalname": "ENCHANTED_HAY_BLOCK",
     "clickcommand": "",
+    "crafttext": "",
     "modver": "2.5.0",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Hay_Bale"
-    ],
-    "crafttext": ""
+    ]
   },
   "ENCHANTED_HELIX_LOG": {
     "itemid": "minecraft:paper",
@@ -75063,7 +75079,7 @@
     ],
     "internalname": "ENCHANTED_JUNGLE_LOG",
     "clickcommand": "",
-    "crafttext": "Requires: Jungle Log VI",
+    "crafttext": "Requires: Jungle Log III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -75277,7 +75293,7 @@
     ],
     "internalname": "ENCHANTED_MAGMA_CREAM",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Magma Cream V",
+    "crafttext": "Requires: Magma Cream III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -75309,7 +75325,7 @@
     ],
     "internalname": "ENCHANTED_MANGROVE_LOG",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Mangrove Log II",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -75405,7 +75421,7 @@
     ],
     "internalname": "ENCHANTED_MITHRIL",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Mithril III",
+    "crafttext": "Requires: Mithril II",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -75501,7 +75517,7 @@
     ],
     "internalname": "ENCHANTED_MYCELIUM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Mycelium III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -75644,7 +75660,7 @@
     ],
     "internalname": "ENCHANTED_OAK_LOG",
     "clickcommand": "",
-    "crafttext": "Requires: Oak Log VI",
+    "crafttext": "Requires: Oak Log III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -75739,7 +75755,7 @@
     ],
     "internalname": "ENCHANTED_PAPER",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Sugar Cane V",
+    "crafttext": "Requires: Sugar Cane VI",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -75831,7 +75847,7 @@
     ],
     "internalname": "ENCHANTED_PORK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Raw Porkchop IV",
+    "crafttext": "Requires: Raw Porkchop III",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -76371,7 +76387,7 @@
     ],
     "internalname": "ENCHANTED_REDSTONE_LAMP",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Glowstone Dust VII",
+    "crafttext": "Requires: Glowstone Dust VI",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -76431,7 +76447,7 @@
     ],
     "internalname": "ENCHANTED_RED_SAND",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Red Sand II",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -76461,7 +76477,7 @@
     ],
     "internalname": "ENCHANTED_RED_SAND_CUBE",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Red Sand IV",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -76596,7 +76612,7 @@
     ],
     "internalname": "ENCHANTED_SEA_LUMIES",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies II",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -76822,7 +76838,7 @@
     ],
     "internalname": "ENCHANTED_SPIDER_EYE",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Spider Eye IV",
+    "crafttext": "Requires: Spider Eye III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -76852,7 +76868,7 @@
     ],
     "internalname": "ENCHANTED_SPONGE",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Sponge III",
+    "crafttext": "Requires: Sponge IV",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -76882,7 +76898,7 @@
     ],
     "internalname": "ENCHANTED_SPRUCE_LOG",
     "clickcommand": "",
-    "crafttext": "Requires: Spruce Log VI",
+    "crafttext": "Requires: Spruce Log III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -76948,7 +76964,7 @@
     ],
     "internalname": "ENCHANTED_SUGAR",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Sugar Cane IV",
+    "crafttext": "Requires: Sugar Cane III",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -77106,7 +77122,7 @@
     ],
     "internalname": "ENCHANTED_TENDER_WOOD",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Tender Wood IV",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -77340,7 +77356,7 @@
     ],
     "internalname": "ENCHANTED_VINESAP",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Vinesap IV",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -77440,7 +77456,7 @@
     ],
     "internalname": "ENCHANTED_WHEAT",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wheat V",
+    "crafttext": "Requires: Wheat IV",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -80818,7 +80834,7 @@
     ],
     "internalname": "ENTANGLER_LASSO",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Vinesap IV",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -82155,7 +82171,7 @@
     ],
     "internalname": "EVERSTRETCH_LASSO",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Vinesap VI",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -82195,7 +82211,7 @@
     ],
     "internalname": "EXALTED_LUSHLILAC_BONBON",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Lushlilac V",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -91031,7 +91047,7 @@
     ],
     "internalname": "FINE_AQUAMARINE_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone V",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -91069,7 +91085,7 @@
     ],
     "internalname": "FINE_CITRINE_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone V",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -91203,7 +91219,7 @@
     ],
     "internalname": "FINE_ONYX_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone V",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -91240,7 +91256,7 @@
     ],
     "internalname": "FINE_OPAL_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone V",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -91278,7 +91294,7 @@
     ],
     "internalname": "FINE_PERIDOT_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone V",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -94739,7 +94755,7 @@
     ],
     "internalname": "FLAWED_AQUAMARINE_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone II",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -94777,7 +94793,7 @@
     ],
     "internalname": "FLAWED_CITRINE_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone II",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -94889,7 +94905,7 @@
     ],
     "internalname": "FLAWED_ONYX_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone II",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -94926,7 +94942,7 @@
     ],
     "internalname": "FLAWED_OPAL_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone II",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -94964,7 +94980,7 @@
     ],
     "internalname": "FLAWED_PERIDOT_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone II",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -95186,7 +95202,7 @@
     ],
     "internalname": "FLAWLESS_AQUAMARINE_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone IX",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -95223,7 +95239,7 @@
     ],
     "internalname": "FLAWLESS_CITRINE_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone IX",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -95332,7 +95348,7 @@
     ],
     "internalname": "FLAWLESS_ONYX_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone IX",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -95368,7 +95384,7 @@
     ],
     "internalname": "FLAWLESS_OPAL_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone IX",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -95405,7 +95421,7 @@
     ],
     "internalname": "FLAWLESS_PERIDOT_GEM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gemstone IX",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -100324,7 +100340,7 @@
     ],
     "internalname": "FROZEN_BLAZE_CHESTPLATE",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Ice IX",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -103167,7 +103183,7 @@
     ],
     "internalname": "GHAST_CLOAK",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Ghast Tear IV",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -105180,7 +105196,7 @@
     ],
     "internalname": "GIGANTIC_FISHING_NET",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies X",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -112204,23 +112220,28 @@
     ],
     "internalname": "GOLEM_HAT",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Iron Ingot II",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Golem_Hat"
     ],
-    "recipe": {
-      "A1": "IRON_BLOCK:1",
-      "A2": "IRON_BLOCK:1",
-      "A3": "IRON_BLOCK:1",
-      "B1": "IRON_BLOCK:1",
-      "B2": "",
-      "B3": "IRON_BLOCK:1",
-      "C1": "IRON_BLOCK:1",
-      "C2": "IRON_BLOCK:1",
-      "C3": "IRON_BLOCK:1"
-    }
+    "recipes": [
+      {
+        "A1": "IRON_BLOCK:1",
+        "A2": "IRON_BLOCK:1",
+        "A3": "IRON_BLOCK:1",
+        "B1": "IRON_BLOCK:1",
+        "B2": "",
+        "B3": "IRON_BLOCK:1",
+        "C1": "IRON_BLOCK:1",
+        "C2": "IRON_BLOCK:1",
+        "C3": "IRON_BLOCK:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "GOLEM_HAT"
+      }
+    ]
   },
   "GOLEM_MONSTER": {
     "itemid": "minecraft:skull",
@@ -119034,7 +119055,7 @@
     ],
     "internalname": "HASTE_ARTIFACT",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Cobblestone IX",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -119101,7 +119122,7 @@
     ],
     "internalname": "HASTE_RING",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Cobblestone IX",
+    "crafttext": "Requires: Cobblestone VII",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -125923,8 +125944,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Hub_Fishing_Challenge_Flyer"
+    ]
   },
   "HUB_PORTAL": {
     "itemid": "minecraft:skull",
@@ -135984,7 +136007,7 @@
     ],
     "internalname": "JUICY_NOZZLE",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Melon Slice IX",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -136330,7 +136353,7 @@
     ],
     "internalname": "JUNGLE_AXE",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Spruce Log II",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -141012,7 +141035,7 @@
     ],
     "internalname": "LAPIS_PICKAXE",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Lapis Lazuli III",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -141204,7 +141227,7 @@
     ],
     "internalname": "LARGE_BAIT_SACK",
     "clickcommand": "",
-    "crafttext": "Requires: Raw Fish VII",
+    "crafttext": "Requires: Raw Cod VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -141341,7 +141364,7 @@
     ],
     "internalname": "LARGE_DRAGON_SACK",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Ender Pearl IX",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -141566,7 +141589,7 @@
     ],
     "internalname": "LARGE_ENCHANTED_FORAGING_SACK",
     "clickcommand": "",
-    "crafttext": "Requires: Birch Log X",
+    "crafttext": "Requires: Birch Log IX",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -141773,7 +141796,7 @@
     ],
     "internalname": "LARGE_FISH_BOWL",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Tender Wood VI",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
     "infoType": "WIKI_URL",
     "info": [
@@ -143189,7 +143212,7 @@
     ],
     "internalname": "LAVA_TALISMAN",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Magma Cream VII",
+    "crafttext": "Requires: Magma Cream VI",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -147764,7 +147787,7 @@
     ],
     "internalname": "LOTUS_SINKER",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Lotus V",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -149480,7 +149503,7 @@
     ],
     "internalname": "LUSHLILAC_BONBON",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Lushlilac I",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -150624,11 +150647,27 @@
     ],
     "internalname": "MAGIC_FOR_PETS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sugar Cane VII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magic_For_Pets_In_A_Hurry"
+    ],
+    "recipes": [
+      {
+        "A1": "",
+        "A2": "",
+        "A3": "",
+        "B1": "",
+        "B2": "ENCHANTED_PAPER:1",
+        "B3": "ENCHANTED_PAPER:1",
+        "C1": "",
+        "C2": "ENCHANTED_PAPER:1",
+        "C3": "ENCHANTED_RABBIT_HIDE:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGIC_FOR_PETS"
+      }
     ]
   },
   "MAGIC_JELLYBEAN": {
@@ -152561,7 +152600,7 @@
     ],
     "internalname": "MAGMA_NECKLACE",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Magma Cream IV",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -153917,7 +153956,7 @@
     ],
     "internalname": "MANGCORE",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Mangrove Log VI",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -153964,7 +154003,7 @@
     ],
     "internalname": "MANGROVE_GEM",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Mangrove Log V",
     "modver": "Firmament 44.2.0-dev+mc26.2+gd594e7fb",
     "infoType": "WIKI_URL",
     "info": [
@@ -154004,7 +154043,7 @@
     ],
     "internalname": "MANGROVE_GRIPPERS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Mangrove Log VIII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -154044,7 +154083,7 @@
     ],
     "internalname": "MANGROVE_LOCKET",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Mangrove Log III",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -154111,7 +154150,7 @@
     ],
     "internalname": "MANGROVE_VINE",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Mangrove Log IV",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -155960,7 +155999,7 @@
     ],
     "internalname": "MEDIUM_BAIT_SACK",
     "clickcommand": "",
-    "crafttext": "Requires: Raw Fish V",
+    "crafttext": "Requires: Raw Cod V",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -156075,7 +156114,7 @@
     ],
     "internalname": "MEDIUM_ENCHANTED_CHEST",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Oak Log VII",
+    "crafttext": "Requires: Oak Log VI",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -156118,7 +156157,7 @@
     ],
     "internalname": "MEDIUM_FISHING_NET",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies V",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -156201,7 +156240,7 @@
     ],
     "internalname": "MEDIUM_FISH_BOWL",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Tender Wood IV",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
     "infoType": "WIKI_URL",
     "info": [
@@ -158343,7 +158382,7 @@
     ],
     "internalname": "METEOR_SHARD",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Ghast Tear VI",
     "modver": "Firmament 44.2.0-dev+mc26.2+gd594e7fb",
     "infoType": "WIKI_URL",
     "info": [
@@ -159527,7 +159566,7 @@
     ],
     "internalname": "MINING_1_PORTAL",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Gold Ingot IV",
     "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
     "infoType": "WIKI_URL",
     "info": [
@@ -164977,7 +165016,7 @@
     ],
     "internalname": "MURKWATER_TRAVEL_SCROLL",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Mangrove Log I",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -165140,7 +165179,7 @@
     ],
     "internalname": "MUSHROOM_BIOME_STICK",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Mycelium IV",
     "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
     "infoType": "WIKI_URL",
     "info": [
@@ -165176,7 +165215,7 @@
     ],
     "internalname": "MUSHROOM_BOOTS",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Mushroom III",
+    "crafttext": "Requires: Mushroom II",
     "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
     "infoType": "WIKI_URL",
     "info": [
@@ -165281,7 +165320,7 @@
     ],
     "internalname": "MUSHROOM_CHESTPLATE",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Mushroom III",
+    "crafttext": "Requires: Mushroom II",
     "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
     "infoType": "WIKI_URL",
     "info": [
@@ -166093,7 +166132,7 @@
     ],
     "internalname": "MUSHROOM_HELMET",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Mushroom III",
+    "crafttext": "Requires: Mushroom II",
     "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
     "infoType": "WIKI_URL",
     "info": [
@@ -166130,7 +166169,7 @@
     ],
     "internalname": "MUSHROOM_LEGGINGS",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Mushroom III",
+    "crafttext": "Requires: Mushroom II",
     "modver": "Firmament 43.0.0+mc1.21.10",
     "infoType": "WIKI_URL",
     "info": [
@@ -168652,7 +168691,7 @@
     ],
     "internalname": "NETHER_BIOME_STICK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Magma Cream IV",
+    "crafttext": "Requires: Magma Cream III",
     "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
     "infoType": "WIKI_URL",
     "info": [
@@ -169502,7 +169541,7 @@
     ],
     "internalname": "NEX_TITANUM",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Vinesap IX",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -172246,7 +172285,7 @@
     ],
     "internalname": "OCEANDY",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Lushlilac II",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -180275,7 +180314,7 @@
     ],
     "internalname": "PERSONAL_COMPACTOR_COMBAT_4000",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Spider Eye IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -180318,7 +180357,7 @@
     ],
     "internalname": "PERSONAL_COMPACTOR_FARMING_4000",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Carrot IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -180361,7 +180400,7 @@
     ],
     "internalname": "PERSONAL_COMPACTOR_FISHING_4000",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Clay Ball IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -180405,7 +180444,7 @@
     ],
     "internalname": "PERSONAL_COMPACTOR_FORAGING_4000",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Spruce Log IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -180449,7 +180488,7 @@
     ],
     "internalname": "PERSONAL_COMPACTOR_HUSBANDRY_4000",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Leather IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -180492,7 +180531,7 @@
     ],
     "internalname": "PERSONAL_COMPACTOR_MINING_4000",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Redstone Dust IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -182696,7 +182735,7 @@
     ],
     "internalname": "PET_ITEM_SADDLE",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Leather VII",
+    "crafttext": "Requires: Leather VIII",
     "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
     "infoType": "WIKI_URL",
     "info": [
@@ -196808,7 +196847,7 @@
     ],
     "internalname": "PLOT_ERASER",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wild Rose III",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -204390,7 +204429,7 @@
     ],
     "internalname": "PRESSURE_ARTIFACT",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies IX",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -204429,7 +204468,7 @@
     ],
     "internalname": "PRESSURE_RING",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies VII",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -204468,7 +204507,7 @@
     ],
     "internalname": "PRESSURE_TALISMAN",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies V",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -204765,7 +204804,7 @@
     ],
     "internalname": "PRIME_LUSHLILAC_BONBON",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Lushlilac III",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -207670,17 +207709,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Hat"
     ],
-    "recipe": {
-      "A1": "RAW_FISH-3:1",
-      "A2": "RAW_FISH-3:1",
-      "A3": "RAW_FISH-3:1",
-      "B1": "RAW_FISH-3:1",
-      "B2": "",
-      "B3": "RAW_FISH-3:1",
-      "C1": "RAW_FISH-3:1",
-      "C2": "RAW_FISH-3:1",
-      "C3": "RAW_FISH-3:1"
-    }
+    "recipes": [
+      {
+        "A1": "RAW_FISH-3:1",
+        "A2": "RAW_FISH-3:1",
+        "A3": "RAW_FISH-3:1",
+        "B1": "RAW_FISH-3:1",
+        "B2": "",
+        "B3": "RAW_FISH-3:1",
+        "C1": "RAW_FISH-3:1",
+        "C2": "RAW_FISH-3:1",
+        "C3": "RAW_FISH-3:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "PUFFERFISH_HAT"
+      }
+    ]
   },
   "PUFFERFISH_HAT_CELEBRATION": {
     "itemid": "minecraft:skull",
@@ -207705,7 +207749,7 @@
     ],
     "internalname": "PUFFERFISH_HAT_CELEBRATION",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Pufferfish III",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -209260,7 +209304,7 @@
       "§a§lUNCOMMON"
     ],
     "internalname": "PURPLE_SMALL_BACKPACK",
-    "crafttext": "",
+    "crafttext": "Requires: Leather III",
     "clickcommand": "",
     "modver": "2.1.0-REL",
     "infoType": "WIKI_URL",
@@ -217474,7 +217518,7 @@
     ],
     "internalname": "REPELLING_CANDLE",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Acacia Log VI",
+    "crafttext": "Requires: Acacia Log VII",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -218292,7 +218336,7 @@
     ],
     "internalname": "RETIA_BASICA",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Tender Wood I",
     "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
     "infoType": "WIKI_URL",
     "info": [
@@ -218339,7 +218383,7 @@
     ],
     "internalname": "RETIA_FORTA",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Tender Wood VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
     "infoType": "WIKI_URL",
     "info": [
@@ -218386,7 +218430,7 @@
     ],
     "internalname": "RETIA_MELIORA",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Tender Wood III",
     "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
     "infoType": "WIKI_URL",
     "info": [
@@ -218433,7 +218477,7 @@
     ],
     "internalname": "RETIA_ROBUSTA",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Tender Wood V",
     "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
     "infoType": "WIKI_URL",
     "info": [
@@ -218481,7 +218525,7 @@
     ],
     "internalname": "RETIA_SUPREMA",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Tender Wood IX",
     "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
     "infoType": "WIKI_URL",
     "info": [
@@ -221667,7 +221711,7 @@
     ],
     "internalname": "ROOFED_FOREST_BIOME_STICK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Dark Oak Log IV",
+    "crafttext": "Requires: Dark Oak Log V",
     "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
     "infoType": "WIKI_URL",
     "info": [
@@ -221698,7 +221742,7 @@
     ],
     "internalname": "ROOFED_FOREST_ISLAND",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Dark Oak Log VI",
+    "crafttext": "Requires: Dark Oak Log IV",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -223894,7 +223938,7 @@
     ],
     "internalname": "SADDLE",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Leather VIII",
     "modver": "Firmament 44.2.0-dev+mc1.21.11+g6ee9ec8a",
     "infoType": "WIKI_URL",
     "info": [],
@@ -224411,7 +224455,7 @@
     ],
     "internalname": "SALMON_HAT_CELEBRATION",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Raw Salmon I",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -225890,7 +225934,7 @@
     ],
     "internalname": "SAVANA_BOW",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Acacia Log VII",
+    "crafttext": "Requires: Acacia Log IV",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -228468,7 +228512,7 @@
     ],
     "internalname": "SEARING_STONE",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Magma Cream VI",
     "modver": "Firmament 44.2.0-dev+mc26.2+gd594e7fb",
     "infoType": "WIKI_URL",
     "info": [
@@ -228715,7 +228759,7 @@
     ],
     "internalname": "SEA_CREATURE_TALISMAN",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Sponge IV",
+    "crafttext": "Requires: Sponge III",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -228868,7 +228912,7 @@
     ],
     "internalname": "SEA_LANTERN_HAT",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Prismarine Crystals I",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -232818,7 +232862,7 @@
     ],
     "internalname": "SHINY_PRISM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Glowstone Dust VI",
     "modver": "Firmament 44.2.0-dev+mc26.2+gd594e7fb",
     "infoType": "WIKI_URL",
     "info": [
@@ -233551,7 +233595,7 @@
     ],
     "internalname": "SILENT_PEARL",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Ender Pearl I",
     "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
     "infoType": "WIKI_URL",
     "info": [
@@ -233872,7 +233916,7 @@
     ],
     "internalname": "SILVA_DOMINUS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Vinesap III",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -240814,7 +240858,7 @@
     ],
     "internalname": "SMALL_AGRONOMY_SACK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wheat VII",
+    "crafttext": "Requires: Wheat V",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -240851,7 +240895,7 @@
     ],
     "internalname": "SMALL_BACKPACK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Leather II",
+    "crafttext": "Requires: Leather III",
     "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
     "infoType": "WIKI_URL",
     "info": [
@@ -240893,7 +240937,7 @@
     ],
     "internalname": "SMALL_BAIT_SACK",
     "clickcommand": "",
-    "crafttext": "Requires: Raw Fish III",
+    "crafttext": "Requires: Raw Cod III",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -241085,7 +241129,7 @@
     ],
     "internalname": "SMALL_DRAGON_SACK",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Ender Pearl IV",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -241207,7 +241251,7 @@
     ],
     "internalname": "SMALL_FISH_BOWL",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Tender Wood II",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -247296,7 +247340,7 @@
     ],
     "internalname": "SPEEDSTER_BOOTS",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Sugar Cane IV",
+    "crafttext": "Requires: Sugar Cane III",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -247336,7 +247380,7 @@
     ],
     "internalname": "SPEEDSTER_CHESTPLATE",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Sugar Cane IV",
+    "crafttext": "Requires: Sugar Cane III",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -247376,7 +247420,7 @@
     ],
     "internalname": "SPEEDSTER_HELMET",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Sugar Cane IV",
+    "crafttext": "Requires: Sugar Cane III",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -247416,7 +247460,7 @@
     ],
     "internalname": "SPEEDSTER_LEGGINGS",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Sugar Cane IV",
+    "crafttext": "Requires: Sugar Cane III",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
     "infoType": "WIKI_URL",
     "info": [
@@ -247506,7 +247550,7 @@
     ],
     "internalname": "SPEED_ARTIFACT",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Sugar Cane VIII",
+    "crafttext": "Requires: Sugar Cane IX",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
@@ -250616,7 +250660,7 @@
     ],
     "internalname": "SPOOKY_BAIT",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Pumpkin IV",
     "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
     "infoType": "WIKI_URL",
     "info": [
@@ -259268,7 +259312,7 @@
     ],
     "internalname": "SULPHURIC_COAL",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Chili Pepper II",
     "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
     "infoType": "WIKI_URL",
     "info": [
@@ -260441,7 +260485,7 @@
     ],
     "internalname": "SUPERB_CARROT_CANDY",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Carrot VIII",
+    "crafttext": "Requires: Carrot IX",
     "modver": "Firmament 44.3.0-dev+mc26.1.2+gc49a27a6",
     "infoType": "WIKI_URL",
     "info": [
@@ -261645,7 +261689,7 @@
     ],
     "internalname": "SUSPICIOUS_STEW",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Mycelium II",
     "modver": "Firmament 44.0.1+mc1.21.11",
     "infoType": "WIKI_URL",
     "info": [
@@ -263003,7 +263047,7 @@
     ],
     "internalname": "TAIGA_BIOME_STICK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Spruce Log IV",
+    "crafttext": "Requires: Spruce Log V",
     "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
     "infoType": "WIKI_URL",
     "info": [
@@ -272193,7 +272237,7 @@
     ],
     "internalname": "TORRHUS_CANYON_PORTAL",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Helix Log IV",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -275331,7 +275375,7 @@
     ],
     "internalname": "TURBO_FISHING_NET",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Sea Lumies IX",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -285109,7 +285153,7 @@
     ],
     "internalname": "VANQUISHED_BLAZE_BELT",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Blaze Rod VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -285153,7 +285197,7 @@
     ],
     "internalname": "VANQUISHED_GHAST_CLOAK",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Ghast Tear VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -285194,7 +285238,7 @@
     ],
     "internalname": "VANQUISHED_GLOWSTONE_GAUNTLET",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Glowstone Dust VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -285238,7 +285282,7 @@
     ],
     "internalname": "VANQUISHED_MAGMA_NECKLACE",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Magma Cream VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
     "infoType": "WIKI_URL",
     "info": [
@@ -285543,7 +285587,7 @@
     ],
     "internalname": "VENATOR_GENESIS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Vinesap I",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -286519,7 +286563,7 @@
     ],
     "internalname": "VINERIP_LASSO",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Vinesap II",
     "modver": "Firmament nogitversion+mc26.2",
     "infoType": "WIKI_URL",
     "info": [
@@ -291425,7 +291469,6 @@
     ],
     "recipes": [
       {
-        "type": "crafting",
         "A1": "",
         "A2": "",
         "A3": "",
@@ -291435,10 +291478,11 @@
         "C1": "",
         "C2": "",
         "C3": "",
-        "count": 1
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "WHALE_BAIT"
       },
       {
-        "type": "crafting",
         "A1": "",
         "A2": "",
         "A3": "RAW_FISH:4",
@@ -291448,7 +291492,9 @@
         "C1": "",
         "C2": "PRISMARINE_CRYSTALS:2",
         "C3": "",
-        "count": 1
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "WHALE_BAIT"
       }
     ]
   },
@@ -291986,7 +292032,7 @@
     ],
     "internalname": "WHIPPED_MAGMA_CREAM",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Magma Cream VIII",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -296167,7 +296213,7 @@
     ],
     "internalname": "WOODCUTTING_CRYSTAL",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Birch Log VII",
+    "crafttext": "Requires: Spruce Log VII",
     "modver": "Firmament 44.1.0-dev+mc1.21.11+g19f28a05",
     "infoType": "WIKI_URL",
     "info": [
@@ -296766,7 +296812,7 @@
     ],
     "internalname": "WOOD_TALISMAN",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Oak Log VIII",
+    "crafttext": "Requires: Oak Log VII",
     "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
     "infoType": "WIKI_URL",
     "info": [
