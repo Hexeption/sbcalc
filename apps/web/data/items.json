@@ -69685,8 +69685,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Electric_Sorrow_Helmet_Skin"
+    ]
   },
   "ELECTRON_TRANSMITTER": {
     "itemid": "minecraft:paper",
@@ -74908,17 +74910,36 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Ice"
     ],
-    "recipe": {
-      "A1": "",
-      "A2": "ICE:32",
-      "A3": "",
-      "B1": "ICE:32",
-      "B2": "ICE:32",
-      "B3": "ICE:32",
-      "C1": "",
-      "C2": "ICE:32",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "",
+        "A2": "PACKED_ICE:32",
+        "A3": "",
+        "B1": "PACKED_ICE:32",
+        "B2": "PACKED_ICE:32",
+        "B3": "PACKED_ICE:32",
+        "C1": "",
+        "C2": "PACKED_ICE:32",
+        "C3": "",
+        "type": "crafting",
+        "count": 9,
+        "overrideOutputId": "ENCHANTED_ICE"
+      },
+      {
+        "A1": "",
+        "A2": "ICE:32",
+        "A3": "",
+        "B1": "ICE:32",
+        "B2": "ICE:32",
+        "B3": "ICE:32",
+        "C1": "",
+        "C2": "ICE:32",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "ENCHANTED_ICE"
+      }
+    ]
   },
   "ENCHANTED_INK_SACK": {
     "itemid": "minecraft:dye",
@@ -116949,22 +116970,23 @@
   "GUSTAVE_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Gustave (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"697a1de2-fc47-2e14-8823-ebac53ee20d1\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NmYWZlNmY1MDE0YzUyYzBlOTczNTkyOTg0OTA2YWUxZDE5ZTgxMDVlMmRjZmQ3ZWFjYmUwMWVmODdjZTMyMGMifX19\"}]},Name:\"697a1de2-fc47-2e14-8823-ebac53ee20d1\"},display:{Lore:[0:\"\"],Name:\"§9Gustave (NPC)\"},ExtraAttributes:{id:\"GUSTAVE_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GUSTAVE_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7206aff7-6fb9-2aca-bb4e-e44584c28316\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2ZhZmU2ZjUwMTRjNTJjMGU5NzM1OTI5ODQ5MDZhZTFkMTllODEwNWUyZGNmZDdlYWNiZTAxZWY4N2NlMzIwYyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3MjA2YWZmNzZmYjkyYWNhYmI0ZWU0NDU4NGMyODMxNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MjQzODA2fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Gustave (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "GUSTAVE_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -385,
-    "y": 90,
-    "z": 56,
-    "island": "foraging_1",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Gustave"
-    ]
+    ],
+    "x": -364,
+    "y": 89,
+    "z": 44,
+    "island": "foraging_1"
   },
   "GUY_NPC": {
     "itemid": "minecraft:skull",
@@ -120461,8 +120483,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Mutated_Helianthus_Helmet_Skin"
+    ]
   },
   "HELIANTHUS_RELIC": {
     "itemid": "minecraft:skull",
@@ -128092,8 +128116,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Ice_Knight_Minion_Skin"
+    ]
   },
   "ICE_KNIGHT_STATUE": {
     "itemid": "minecraft:skull",
@@ -135893,21 +135919,22 @@
   "JOYFUL_VIKING_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Joyful Viking (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"b59bb6c9-a2fd-5d19-adb9-f3909a7e8e2f\",Properties:{textures:[0:{Value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDk2N2IyNzRkZGNmZGQyYWNmNmQ2ZmZkNGZkMjMyYjgyMGY3YmEyMzQzNjNiODk0NjBjMmMxNDExMjU2MjcifX19\"}]}},display:{Lore:[0:\"\"],Name:\"§9Joyful Viking (NPC)\"},ExtraAttributes:{id:\"JOYFUL_VIKING_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"JOYFUL_VIKING_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"234d8fb4-d46b-22a4-88b5-0ff721791dfd\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1MTA0M2Q2YTE4ZmMwMTRmMjY0YjFlN2Q3ZmMxODMzYWZhOGNmNmNhMjlmMmI4ZjY5MWZkZjU0ZGFmZWZkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyMzRkOGZiNGQ0NmIyMmE0ODhiNTBmZjcyMTc5MWRmZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MjI4OTI2fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Joyful Viking (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "JOYFUL_VIKING_NPC",
     "clickcommand": "viewrecipe",
-    "modver": "2.1.0-REL",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Joyful_Viking"
     ],
-    "x": -359,
-    "y": 93,
-    "z": 76,
+    "x": -336,
+    "y": 92,
+    "z": 73,
     "island": "foraging_1",
     "recipes": [
       {
@@ -135938,8 +135965,7 @@
         ],
         "result": "EXPERIENCE;4"
       }
-    ],
-    "crafttext": ""
+    ]
   },
   "JUDGEMENT_CORE": {
     "itemid": "minecraft:skull",
@@ -155018,7 +155044,7 @@
   "MASTER_TACTICIAN_FUNK_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Master Tactician Funk (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"MASTER_TACTICIAN_FUNK_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"43bee7d0-0635-2094-be3b-8d3336e4b335\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJiN2FjYmZhOTMwOGEyMmU3NTA2YTM2YmNjYWZkMDE2MGFmYTBkNTAwODE4ZWZlZTlmYTk4MzUyMTRjMTRmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0M2JlZTdkMDA2MzUyMDk0YmUzYjhkMzMzNmU0YjMzNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MjcxOTM5fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Master Tactician Funk (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MASTER_TACTICIAN_FUNK_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"44bf8227-e9a0-2a92-bcf1-798cc365d723\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJiN2FjYmZhOTMwOGEyMmU3NTA2YTM2YmNjYWZkMDE2MGFmYTBkNTAwODE4ZWZlZTlmYTk4MzUyMTRjMTRmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0NGJmODIyN2U5YTAyYTkyYmNmMTc5OGNjMzY1ZDcyMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MzE4OTczfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Master Tactician Funk (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -155026,7 +155052,7 @@
     "internalname": "MASTER_TACTICIAN_FUNK_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+gd7b3f89",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Master_Tactician_Funk"
@@ -155034,27 +155060,7 @@
     "island": "foraging_1",
     "x": -453,
     "y": 110,
-    "z": 29
-  },
-  "MASTER_TACTICIAN_NPC": {
-    "itemid": "minecraft:skull",
-    "displayname": "§9Master Tactician (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"8419e7f3-043a-58c8-8ed6-52649a53fe77\",Properties:{textures:[0:{Value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJiN2FjYmZhOTMwOGEyMmU3NTA2YTM2YmNjYWZkMDE2MGFmYTBkNTAwODE4ZWZlZTlmYTk4MzUyMTRjMTRmYSJ9fX0=\"}]}},display:{Lore:[0:\"\"],Name:\"§9Master Tactician (NPC)\"},ExtraAttributes:{id:\"MASTER_TACTICIAN_NPC\"}}",
-    "damage": 3,
-    "lore": [
-      ""
-    ],
-    "internalname": "MASTER_TACTICIAN_NPC",
-    "clickcommand": "viewrecipe",
-    "modver": "2.1.0-REL",
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Master_Tactician"
-    ],
-    "x": -463,
-    "y": 112,
-    "z": -16,
-    "island": "foraging_1",
+    "z": 29,
     "recipes": [
       {
         "type": "npc_shop",
@@ -155076,8 +155082,7 @@
         ],
         "result": "WOOD_SINGULARITY"
       }
-    ],
-    "crafttext": ""
+    ]
   },
   "MASTER_TAO_NPC": {
     "itemid": "minecraft:skull",
@@ -156878,7 +156883,7 @@
   "MELANCHOLIC_VIKING_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Melancholic Viking (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"MELANCHOLIC_VIKING_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c4e3a296-d624-2951-995f-fb099bccf71b\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1MTA0M2Q2YTE4ZmMwMTRmMjY0YjFlN2Q3ZmMxODMzYWZhOGNmNmNhMjlmMmI4ZjY5MWZkZjU0ZGFmZWZkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjNGUzYTI5NmQ2MjQyOTUxOTk1ZmZiMDk5YmNjZjcxYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MjMwMjUyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Melancholic Viking (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MELANCHOLIC_VIKING_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e6168884-8de2-22d7-8378-f427b5425e80\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1MTA0M2Q2YTE4ZmMwMTRmMjY0YjFlN2Q3ZmMxODMzYWZhOGNmNmNhMjlmMmI4ZjY5MWZkZjU0ZGFmZWZkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlNjE2ODg4NDhkZTIyMmQ3ODM3OGY0MjdiNTQyNWU4MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0NjMxNDg4fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Melancholic Viking (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -156886,7 +156891,7 @@
     "internalname": "MELANCHOLIC_VIKING_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+gd7b3f89",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Melancholic_Viking"
@@ -162814,6 +162819,25 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Moil_Log"
     ]
+  },
+  "MOLBERT_NPC": {
+    "itemid": "minecraft:skull",
+    "displayname": "§9Molbert (NPC)",
+    "nbttag": "{ExtraAttributes:{id:\"MOLBERT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"5e1c519d-f3ef-2bd8-9cd9-4c0fc16f754f\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjIwNzgzZTI3NDNiODk3NmIwMGY4MjdlZTI4MzY3NWQ3OTExMTQwYzk4Mjg0MjM5ZjZiYzFjOGRkMWQyN2M4MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1ZTFjNTE5ZGYzZWYyYmQ4OWNkOTRjMGZjMTZmNzU0ZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MzgwMzgzfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Molbert (NPC)\"}}",
+    "damage": 3,
+    "lore": [
+      ""
+    ],
+    "internalname": "MOLBERT_NPC",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": [],
+    "island": "foraging_1",
+    "x": -448,
+    "y": 120,
+    "z": -64
   },
   "MOLDFIN_BRONZE": {
     "itemid": "minecraft:paper",
@@ -177651,8 +177675,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Penguin_Bed"
+    ]
   },
   "PENGUIN_CHAIR": {
     "itemid": "minecraft:skull",
@@ -177672,8 +177698,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Penguin_Chair"
+    ]
   },
   "PENGUIN_COFFEE_TABLE": {
     "itemid": "minecraft:skull",
@@ -177693,8 +177721,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Penguin_Coffee_Table"
+    ]
   },
   "PENGUIN_DRESSER": {
     "itemid": "minecraft:skull",
@@ -177714,8 +177744,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Penguin_Dresser"
+    ]
   },
   "PENGUIN_PERSONALITY": {
     "itemid": "minecraft:skull",
@@ -177760,8 +177792,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Penguin_Plushie"
+    ]
   },
   "PERFECTLY_CUT_DIAMOND": {
     "itemid": "minecraft:skull",
@@ -187627,8 +187661,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Fairy_Hedgehog_Skin"
+    ]
   },
   "PET_SKIN_HEDGEHOG_GLACIAL": {
     "itemid": "minecraft:skull",
@@ -189413,8 +189449,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tundra_Mooshroom_Cow_Skin"
+    ]
   },
   "PET_SKIN_MOOSHROOM_ZODIAC_OX": {
     "itemid": "minecraft:skull",
@@ -190793,8 +190831,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Elemental_Reindeer_Skin"
+    ]
   },
   "PET_SKIN_REINDEER_PLUSHIE": {
     "itemid": "minecraft:skull",
@@ -285014,22 +285054,23 @@
   "VANESSA_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Vanessa (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"2d79bfb7-c227-2443-8572-dc3657f4bd3f\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQ5ZTI5NzljOGUyYzU4ODk4YzI3NzRiMzY2OWVhNGExYjI5NzY3ZmNkYzJkZDU5MzdlYzBjZjBkYTNhOGZiNjcifX19\"}]},Name:\"2d79bfb7-c227-2443-8572-dc3657f4bd3f\"},display:{Lore:[0:\"\"],Name:\"§9Vanessa (NPC)\"},ExtraAttributes:{id:\"VANESSA_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"VANESSA_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"f93fdc8b-d138-2077-b3b3-e233bcd6813c\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDllMjk3OWM4ZTJjNTg4OThjMjc3NGIzNjY5ZWE0YTFiMjk3NjdmY2RjMmRkNTkzN2VjMGNmMGRhM2E4ZmI2NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmOTNmZGM4YmQxMzgyMDc3YjNiM2UyMzNiY2Q2ODEzYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MjU4NTMwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Vanessa (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "VANESSA_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -312,
-    "y": 84,
-    "z": -70,
-    "island": "foraging_1",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Vanessa"
-    ]
+    ],
+    "x": -305,
+    "y": 76,
+    "z": -80,
+    "island": "foraging_1"
   },
   "VANILLE_BRONZE": {
     "itemid": "minecraft:paper",
@@ -294537,8 +294578,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Kauson_Wither_Goggles_Skin"
+    ]
   },
   "WITHER_GOGGLES_LAGOON_SPECTRE": {
     "itemid": "minecraft:skull",
