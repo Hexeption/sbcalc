@@ -2079,7 +2079,7 @@
   "ANOMALY_DETECTOR": {
     "itemid": "minecraft:compass",
     "displayname": "§aAnomaly Detector",
-    "nbttag": "{ExtraAttributes:{id:\"ANOMALY_DETECTOR\"},HideFlags:254,ItemModel:\"minecraft:recovery_compass\",display:{Lore:[0:\"§7While in  §6Mining Zones§7, detects\",1:\"§7anomalies every few minutes and\",2:\"§7points towards them.\",3:\"\",4:\"§7Mining the anomalized block will drop\",5:\"§7lots of resources.\",6:\"\",7:\"§a§lUNCOMMON\"],Name:\"§aAnomaly Detector\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANOMALY_DETECTOR\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/anomaly_detector\",display:{Lore:[0:\"§7While in  §6Mining Zones§7, detects\",1:\"§7anomalies every few minutes and\",2:\"§7points towards them.\",3:\"\",4:\"§7Mining the anomalized block will drop\",5:\"§7lots of resources.\",6:\"\",7:\"§a§lUNCOMMON\"],Name:\"§aAnomaly Detector\"}}",
     "damage": 0,
     "lore": [
       "§7While in  §6Mining Zones§7, detects",
@@ -2094,9 +2094,11 @@
     "internalname": "ANOMALY_DETECTOR",
     "clickcommand": "",
     "crafttext": "Requires: Iron Ingot VI",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Anomaly_Detector"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_IRON:8",
@@ -3323,8 +3325,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Copper Ingot IV",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Autostep_Talisman"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -3489,8 +3493,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Raw Cod IX",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Bait_Artifact"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -3569,8 +3575,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Raw Cod VI",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Bait_Talisman"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:8",
@@ -7473,10 +7481,12 @@
     ],
     "internalname": "BLOOD_INJECTOR",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 7",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Blood_Injector"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_LEATHER:32",
@@ -8001,7 +8011,7 @@
     ],
     "internalname": "BOOTS_OF_THE_PACK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 6",
+    "crafttext": "Requires: Wolf Slayer 3",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
@@ -8151,8 +8161,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Raw Cod IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Basic_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8193,8 +8205,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Carrot IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Carrot_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8234,8 +8248,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Common_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8275,8 +8291,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Epic_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8316,8 +8334,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Raw Salmon VII",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Fish_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8357,8 +8377,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Ice IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Ice_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8398,8 +8420,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Legendary_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8440,8 +8464,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Mythic_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8481,8 +8507,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Rare_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8523,8 +8551,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Pumpkin IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Spooky_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8565,8 +8595,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Uncommon_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -8605,8 +8637,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Whale_Bait"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -12458,7 +12492,7 @@
     ],
     "internalname": "CHESTPLATE_OF_THE_PACK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 6",
+    "crafttext": "Requires: Wolf Slayer 3",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
@@ -13544,43 +13578,6 @@
       "C1": "ENCHANTED_CLAY_BALL:16",
       "C2": "ENCHANTED_CLAY_BALL:16",
       "C3": "ENCHANTED_CLAY_BALL:16"
-    }
-  },
-  "CLEAVER": {
-    "itemid": "minecraft:golden_sword",
-    "displayname": "§aCleaver",
-    "nbttag": "{ExtraAttributes:{id:\"CLEAVER\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/cleaver\",Unbreakable:1B,display:{Lore:[0:\"§7Damage: §c+60\",1:\"§7Strength: §c+10\",2:\"\",3:\"§6Ability: Cleave\",4:\"§7When hitting an entity, monsters in a §a3§7 block\",5:\"§7range will be hit for a portion of that damage\",6:\"§7too.\",7:\"\",8:\"§8This item can be reforged!\",9:\"§a§lUNCOMMON SWORD\"],Name:\"§aCleaver\"}}",
-    "damage": 0,
-    "lore": [
-      "§7Damage: §c+60",
-      "§7Strength: §c+10",
-      "",
-      "§6Ability: Cleave",
-      "§7When hitting an entity, monsters in a §a3§7 block",
-      "§7range will be hit for a portion of that damage",
-      "§7too.",
-      "",
-      "§8This item can be reforged!",
-      "§a§lUNCOMMON SWORD"
-    ],
-    "internalname": "CLEAVER",
-    "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Gold Ingot II",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Cleaver"
-    ],
-    "recipe": {
-      "A1": "GOLD_INGOT:1",
-      "A2": "GOLD_INGOT:1",
-      "A3": "GOLD_INGOT:1",
-      "B1": "",
-      "B2": "STICK:1",
-      "B3": "GOLD_INGOT:1",
-      "C1": "",
-      "C2": "STICK:1",
-      "C3": ""
     }
   },
   "CLOWNFISH_CLOAK": {
@@ -15194,8 +15191,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Raw Cod I",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH:8",
@@ -15234,8 +15233,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:64",
@@ -15274,8 +15275,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COOKED_FISH:1",
@@ -15314,8 +15317,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -15354,8 +15359,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH:16",
@@ -15394,8 +15401,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH:32",
@@ -15434,8 +15443,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH:64",
@@ -15474,8 +15485,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:1",
@@ -15514,8 +15527,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:3",
@@ -15554,8 +15569,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:8",
@@ -15594,8 +15611,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:16",
@@ -15634,8 +15653,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:32",
@@ -15674,8 +15695,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Raw Cod V",
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Sinker"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -16212,8 +16235,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Axe"
+    ],
     "recipes": [
       {
         "A1": "COPPER_INGOT:1",
@@ -16243,8 +16268,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Block_of_Copper"
+    ],
     "recipes": [
       {
         "A1": "COPPER_INGOT:1",
@@ -16277,8 +16304,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Chestplate"
+    ],
     "recipes": [
       {
         "A1": "COPPER_INGOT:1",
@@ -16317,8 +16346,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Copper Ingot I",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "COPPER_INGOT:10",
@@ -16357,8 +16388,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COPPER_INGOT:64",
@@ -16397,8 +16430,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COPPER_BLOCK:1",
@@ -16437,8 +16472,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "COPPER_INGOT:20",
@@ -16477,8 +16514,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "COPPER_INGOT:40",
@@ -16517,8 +16556,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "COPPER_INGOT:64",
@@ -16557,8 +16598,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COPPER_INGOT:1",
@@ -16597,8 +16640,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COPPER_INGOT:3",
@@ -16637,8 +16682,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COPPER_INGOT:8",
@@ -16677,8 +16724,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COPPER_INGOT:16",
@@ -16717,8 +16766,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COPPER_INGOT:32",
@@ -16751,8 +16802,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Helmet"
+    ],
     "recipes": [
       {
         "A1": "COPPER_INGOT:1",
@@ -16783,8 +16836,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Hoe"
+    ],
     "recipes": [
       {
         "A1": "COPPER_INGOT:1",
@@ -16816,8 +16871,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Ingot"
+    ],
     "recipes": [
       {
         "A1": "COPPER_BLOCK:1",
@@ -16850,8 +16907,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Leggings"
+    ],
     "recipes": [
       {
         "A1": "COPPER_INGOT:1",
@@ -16883,8 +16942,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Shovel"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -16917,8 +16978,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Sword"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -18261,8 +18324,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Diamond VI",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Crossguard_Polish"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_DIAMOND:4",
@@ -20631,8 +20696,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Diamond VIII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Diamond_Flesh"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -22856,7 +22923,7 @@
     ],
     "internalname": "EDIBLE_MACE",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 5",
+    "crafttext": "Requires: Wolf Slayer 2",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
@@ -23503,17 +23570,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Emerald_Blade"
     ],
-    "recipe": {
-      "A1": "",
-      "A2": "ENCHANTED_EMERALD_BLOCK:1",
-      "A3": "",
-      "B1": "",
-      "B2": "ENCHANTED_EMERALD_BLOCK:1",
-      "B3": "",
-      "C1": "",
-      "C2": "STICK:1",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "",
+        "A2": "ENCHANTED_EMERALD_BLOCK:1",
+        "A3": "",
+        "B1": "",
+        "B2": "ENCHANTED_EMERALD_BLOCK:1",
+        "B3": "",
+        "C1": "",
+        "C2": "FANCY_SWORD:1",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "EMERALD_BLADE"
+      }
+    ]
   },
   "EMERALD_BLOCK": {
     "itemid": "minecraft:emerald_block",
@@ -24019,8 +24091,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Emerald V",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Talisman"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_EMERALD:2",
@@ -24727,7 +24801,7 @@
     ],
     "internalname": "ENCHANTED_CHARCOAL",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Coal V",
+    "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
     "infoType": "WIKI_URL",
     "info": [
@@ -24736,83 +24810,13 @@
     "recipes": [
       {
         "A1": "",
-        "A2": "COAL:32",
+        "A2": "COAL-1:32",
         "A3": "",
-        "B1": "COAL:32",
-        "B2": "LOG:32",
-        "B3": "COAL:32",
+        "B1": "COAL-1:32",
+        "B2": "COAL-1:32",
+        "B3": "COAL-1:32",
         "C1": "",
-        "C2": "COAL:32",
-        "C3": "",
-        "type": "crafting",
-        "count": 1,
-        "overrideOutputId": "ENCHANTED_CHARCOAL"
-      },
-      {
-        "A1": "",
-        "A2": "COAL:32",
-        "A3": "",
-        "B1": "COAL:32",
-        "B2": "LOG-1:32",
-        "B3": "COAL:32",
-        "C1": "",
-        "C2": "COAL:32",
-        "C3": "",
-        "type": "crafting",
-        "count": 1,
-        "overrideOutputId": "ENCHANTED_CHARCOAL"
-      },
-      {
-        "A1": "",
-        "A2": "COAL:32",
-        "A3": "",
-        "B1": "COAL:32",
-        "B2": "LOG-2:32",
-        "B3": "COAL:32",
-        "C1": "",
-        "C2": "COAL:32",
-        "C3": "",
-        "type": "crafting",
-        "count": 1,
-        "overrideOutputId": "ENCHANTED_CHARCOAL"
-      },
-      {
-        "A1": "",
-        "A2": "COAL:32",
-        "A3": "",
-        "B1": "COAL:32",
-        "B2": "LOG-3:32",
-        "B3": "COAL:32",
-        "C1": "",
-        "C2": "COAL:32",
-        "C3": "",
-        "type": "crafting",
-        "count": 1,
-        "overrideOutputId": "ENCHANTED_CHARCOAL"
-      },
-      {
-        "A1": "",
-        "A2": "COAL:32",
-        "A3": "",
-        "B1": "COAL:32",
-        "B2": "LOG_2:32",
-        "B3": "COAL:32",
-        "C1": "",
-        "C2": "COAL:32",
-        "C3": "",
-        "type": "crafting",
-        "count": 1,
-        "overrideOutputId": "ENCHANTED_CHARCOAL"
-      },
-      {
-        "A1": "",
-        "A2": "COAL:32",
-        "A3": "",
-        "B1": "COAL:32",
-        "B2": "LOG_2-1:32",
-        "B3": "COAL:32",
-        "C1": "",
-        "C2": "COAL:32",
+        "C2": "COAL-1:32",
         "C3": "",
         "type": "crafting",
         "count": 1,
@@ -25180,8 +25184,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Pufferfish VII",
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Cooked_Pufferfish"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -25354,8 +25360,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Copper Ingot VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Copper_Block"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -25387,8 +25395,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Copper Ingot III",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Copper_Ingot"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -25997,8 +26007,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Sand VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Glass"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -26647,8 +26659,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Ink Sac VII",
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Ink_Puddle"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -28907,7 +28921,7 @@
   "ENCHANTED_TIME_CLOCK": {
     "itemid": "minecraft:clock",
     "displayname": "§6Enchanted Clock",
-    "nbttag": "{ExtraAttributes:{id:\"ENCHANTED_TIME_CLOCK\"},HideFlags:254,ItemModel:\"minecraft:clock\",display:{Lore:[0:\"§6Ability: Time Warp §e§lRIGHT CLICK\",1:\"§7Advance Time by §d1 hour§7!\",2:\"§8Cooldown: §a48 hours\",3:\"\",4:\"§7Impacts your Minions, Chocolate\",5:\"§7Factory, Aging Items, Kat, Fann,\",6:\"§7Greenhouse, and The Forge.\",7:\"\",8:\"§4❣ §cRequires §aGold Ingot Collection X§c.\",9:\"§6§lLEGENDARY\"],Name:\"§6Enchanted Clock\"},ench:[]}",
+    "nbttag": "{ExtraAttributes:{id:\"ENCHANTED_TIME_CLOCK\"},HideFlags:254,ItemModel:\"minecraft:clock\",display:{Lore:[0:\"§6Ability: Time Warp §e§lRIGHT CLICK\",1:\"§7Advance Time by §d1 hour§7!\",2:\"§8Cooldown: §a48 hours\",3:\"\",4:\"§7Impacts your Minions, Chocolate\",5:\"§7Factory, Aging Items, Kat, Fann,\",6:\"§7Greenhouse, and The Forge.\",7:\"\",8:\"§4❣ §cRequires §aGold Ingot Collection IX§c.\",9:\"§6§lLEGENDARY\"],Name:\"§6Enchanted Clock\"},ench:[]}",
     "damage": 0,
     "lore": [
       "§6Ability: Time Warp §e§lRIGHT CLICK",
@@ -28918,7 +28932,7 @@
       "§7Factory, Aging Items, Kat, Fann,",
       "§7Greenhouse, and The Forge.",
       "",
-      "§4❣ §cRequires §aGold Ingot Collection X§c.",
+      "§4❣ §cRequires §aGold Ingot Collection IX§c.",
       "§6§lLEGENDARY"
     ],
     "internalname": "ENCHANTED_TIME_CLOCK",
@@ -29745,13 +29759,13 @@
   "ENDERMITE;0": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §fEndermite",
-    "nbttag": "{ExtraAttributes:{id:\"ENDERMITE;0\",petInfo:\"{\\\"type\\\":\\\"ENDERMITE\\\",\\\"tier\\\":\\\"COMMON\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"062442f5-ec5a-328c-87b8-a5dc9939dcdd\",Properties:{textures:[0:{Name:\"textures\",Signature:\"olT2Ki3PEZyt+/Q86pCYYFF15Iqt7tkeeZiKRoYlkXXZy8ifyzV0OQQc8ldDndjU+BoSgIHKi7LgHOwzwj0lVGgzUGN9Q9g+JDI9s2fmXmMwyomkB9dJtOtLRsSKWO1R3/L4DQmhECxSX7TaxR62TuRRq1fGlow0cynFCjCq35ppf3io2ppQQG8kIPuHUKpaUHBYgVRjSkuAwDRbXdxJScLL5Sxl5udNet3OtYhpmFxNhPrElyNN7qFzvOdGMIWQcwyx6sTHZ2sOBekeQvZJSDvcDdfyXODFgxir4NuvQtfL3jkh6LwCt7PcXU47g2aUPYEvpqvveVdMUzid/BJDgDvEO6wLD9+s48qyUELA1/mndecBf9G8+yg/dHbboOJKVh3ZloKEmAkWKXhc1T3ZaBBk9aJ+5DR11Uo3yJrc8ZRs2KQKPcmKznwyacOwCq2WwPqsD+ddi0sFIc741WuvSLFa2wgF42FXk5ZZ0lQzAJipBwPkyPg2C6MhF86SOCTfBC1SKIM8s5mYHsXjE9lRFrjO0NEzu3QKBOj09mah5G09aQwOJvUNik4rsfLzaWx16sg7MQ+ve+RVGDJoEvVxi272/BPpt9YGIFkgx2gtp5NPlB03LoZeaCzP+hX0M9LV4zqexrT1chGc+xYR7RBhctYBrZTSQE7ehjlXD82eKgI=\",Value:\"eyJ0aW1lc3RhbXAiOjE1ODQzODU5MzM1MTIsInByb2ZpbGVJZCI6IjRkNzA0ODZmNTA5MjRkMzM4NmJiZmM5YzEyYmFiNGFlIiwicHJvZmlsZU5hbWUiOiJzaXJGYWJpb3pzY2hlIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xOGFlNzA0NmRhOThkY2IzM2YzZWQ0MmYxZGM0MWQwOGFjOGRmYTVkYjNhMzg2MGRlNWIxYjVjMDU2ODA0MTg3In19fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Mining Pet\",1:\"\",2:\"§7Intelligence: §b+{INTELLIGENCE}\",3:\"§7Mining Fortune: §d+{MINING_FORTUNE}\",4:\"\",5:\"§6More Stonks\",6:\"§7Gain more exp orbs for breaking end\",7:\"§7stone and gain a +§a{0}% §7chance to get\",8:\"§7an extra block dropped\",9:\"\",10:\"§eRight-click to add this pet to your pet menu!\",11:\"\",12:\"§8Can be upgraded at Kat in The Hub!\",13:\"§f§lCOMMON PET\"],Name:\"§7[Lvl {LVL}] §fEndermite\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ENDERMITE;0\",petInfo:\"{\\\"type\\\":\\\"ENDERMITE\\\",\\\"tier\\\":\\\"COMMON\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"062442f5-ec5a-328c-87b8-a5dc9939dcdd\",Properties:{textures:[0:{Name:\"textures\",Signature:\"olT2Ki3PEZyt+/Q86pCYYFF15Iqt7tkeeZiKRoYlkXXZy8ifyzV0OQQc8ldDndjU+BoSgIHKi7LgHOwzwj0lVGgzUGN9Q9g+JDI9s2fmXmMwyomkB9dJtOtLRsSKWO1R3/L4DQmhECxSX7TaxR62TuRRq1fGlow0cynFCjCq35ppf3io2ppQQG8kIPuHUKpaUHBYgVRjSkuAwDRbXdxJScLL5Sxl5udNet3OtYhpmFxNhPrElyNN7qFzvOdGMIWQcwyx6sTHZ2sOBekeQvZJSDvcDdfyXODFgxir4NuvQtfL3jkh6LwCt7PcXU47g2aUPYEvpqvveVdMUzid/BJDgDvEO6wLD9+s48qyUELA1/mndecBf9G8+yg/dHbboOJKVh3ZloKEmAkWKXhc1T3ZaBBk9aJ+5DR11Uo3yJrc8ZRs2KQKPcmKznwyacOwCq2WwPqsD+ddi0sFIc741WuvSLFa2wgF42FXk5ZZ0lQzAJipBwPkyPg2C6MhF86SOCTfBC1SKIM8s5mYHsXjE9lRFrjO0NEzu3QKBOj09mah5G09aQwOJvUNik4rsfLzaWx16sg7MQ+ve+RVGDJoEvVxi272/BPpt9YGIFkgx2gtp5NPlB03LoZeaCzP+hX0M9LV4zqexrT1chGc+xYR7RBhctYBrZTSQE7ehjlXD82eKgI=\",Value:\"eyJ0aW1lc3RhbXAiOjE1ODQzODU5MzM1MTIsInByb2ZpbGVJZCI6IjRkNzA0ODZmNTA5MjRkMzM4NmJiZmM5YzEyYmFiNGFlIiwicHJvZmlsZU5hbWUiOiJzaXJGYWJpb3pzY2hlIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xOGFlNzA0NmRhOThkY2IzM2YzZWQ0MmYxZGM0MWQwOGFjOGRmYTVkYjNhMzg2MGRlNWIxYjVjMDU2ODA0MTg3In19fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Mining Pet\",1:\"\",2:\"§7Intelligence: §b+{INTELLIGENCE}\",3:\"§7Mining Fortune: §6+{MINING_FORTUNE}\",4:\"\",5:\"§6More Stonks\",6:\"§7Gain more exp orbs for breaking end\",7:\"§7stone and gain a +§a{0}% §7chance to get\",8:\"§7an extra block dropped\",9:\"\",10:\"§eRight-click to add this pet to your pet menu!\",11:\"\",12:\"§8Can be upgraded at Kat in The Hub!\",13:\"§f§lCOMMON PET\"],Name:\"§7[Lvl {LVL}] §fEndermite\"}}",
     "damage": 3,
     "lore": [
       "§8Mining Pet",
       "",
       "§7Intelligence: §b+{INTELLIGENCE}",
-      "§7Mining Fortune: §d+{MINING_FORTUNE}",
+      "§7Mining Fortune: §6+{MINING_FORTUNE}",
       "",
       "§6More Stonks",
       "§7Gain more exp orbs for breaking end",
@@ -30333,8 +30347,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Gold Ingot VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Endless_Bushel"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -30626,8 +30642,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Lily Pad IX",
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Epic_Hook"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -30730,10 +30748,12 @@
     ],
     "internalname": "ETHOLOGIST_ARTIFACT",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 8",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Ethologist_Artifact"
+    ],
     "recipes": [
       {
         "A1": "GOLDEN_TOOTH:64",
@@ -30935,8 +30955,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Lapis Lazuli V",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Experience_Ring"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_LAPIS_LAZULI:8",
@@ -31127,8 +31149,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Copper Ingot VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Exposed_Pocket_Lightning_Rod"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -34441,8 +34465,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Artifact"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:4",
@@ -34476,8 +34502,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Heirloom"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:16",
@@ -34513,8 +34541,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Relic"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:8",
@@ -34550,8 +34580,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Ring"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_FISH:2",
@@ -36387,6 +36419,44 @@
       "C3": "TARANTULA_SILK:17"
     },
     "slayer_req": "SPIDER_6"
+  },
+  "FOOLS_BLUEPRINT_SCRAP": {
+    "itemid": "minecraft:paper",
+    "displayname": "§cFool's Blueprint Scrap",
+    "nbttag": "{ExtraAttributes:{id:\"FOOLS_BLUEPRINT_SCRAP\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/golemforge_blueprint_9\",display:{Lore:[0:\"§7It contains the bottom right section\",1:\"§7of plans for the construction of a\",2:\"§cGold Golem Pet§7.\",3:\"\",4:\"§8§l* §8Co-op Soulbound §8§l*\",5:\"§c§lSPECIAL\"],Name:\"§cFool's Blueprint Scrap\"}}",
+    "damage": 0,
+    "lore": [
+      "§7It contains the bottom right section",
+      "§7of plans for the construction of a",
+      "§cGold Golem Pet§7.",
+      "",
+      "§8§l* §8Co-op Soulbound §8§l*",
+      "§c§lSPECIAL"
+    ],
+    "internalname": "FOOLS_BLUEPRINT_SCRAP",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Fool%27s_Blueprint_Scrap"
+    ],
+    "recipes": [
+      {
+        "A1": "GOLD_INGOT:8",
+        "A2": "GOLD_INGOT:8",
+        "A3": "GOLD_INGOT:8",
+        "B1": "GOLD_INGOT:81",
+        "B2": "GOLEMHEART:1",
+        "B3": "GOLD_INGOT:8",
+        "C1": "GOLD_INGOT:8",
+        "C2": "GOLD_INGOT:8",
+        "C3": "GOLD_INGOT:8",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "FOOLS_BLUEPRINT_SCRAP"
+      }
+    ]
   },
   "FORAGING_1_PORTAL": {
     "itemid": "minecraft:skull",
@@ -40347,7 +40417,7 @@
     ],
     "internalname": "GOLDEN_TOOTH",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 2",
     "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
     "infoType": "WIKI_URL",
     "info": [
@@ -40942,6 +41012,52 @@
       "C3": "ENCHANTED_GOLD:32"
     }
   },
+  "GOLD_GOLEM_PET_BLUEPRINT": {
+    "itemid": "minecraft:paper",
+    "displayname": "§cGold Golem Pet Blueprint",
+    "nbttag": "{ExtraAttributes:{date:1796798560096L,edition:1756,id:\"GOLD_GOLEM_PET_BLUEPRINT\",recipient_id:\"209aadbc-c0f2-48fc-9294-1dccaf1bf0f4\",recipient_name:\"§b[MVP§9+§b] Bentcheesee§f\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/golemforge_blueprint_full\",display:{Lore:[0:\"§7A completed blueprint containing\",1:\"§7plans for the construction of a §cGold\",2:\"§cGolem Pet§7.\",3:\"\",4:\"§eGolemsmith Gertrude §7should know\",5:\"§7what to do with this.\",6:\"\",7:\"§7Discoverer: §b[MVP§9+§b] Bentcheesee\",8:\"\",9:\"§8Edition #1,756\",10:\"§8December 9, 2026\",11:\"\",12:\"§8§l* §8Co-op Soulbound §8§l*\",13:\"§c§lSPECIAL MEMENTO\"],Name:\"§cGold Golem Pet Blueprint\"}}",
+    "damage": 0,
+    "lore": [
+      "§7A completed blueprint containing",
+      "§7plans for the construction of a §cGold",
+      "§cGolem Pet§7.",
+      "",
+      "§eGolemsmith Gertrude §7should know",
+      "§7what to do with this.",
+      "",
+      "§7Discoverer: §b[MVP§9+§b] Bentcheesee",
+      "",
+      "§8Edition #1,756",
+      "§8December 9, 2026",
+      "",
+      "§8§l* §8Co-op Soulbound §8§l*",
+      "§c§lSPECIAL MEMENTO"
+    ],
+    "internalname": "GOLD_GOLEM_PET_BLUEPRINT",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Gold_Golem_Pet_Blueprint"
+    ],
+    "recipes": [
+      {
+        "A1": "HIDDEN_BLUEPRINT_SCRAP",
+        "A2": "FELINE_BLUEPRINT_SCRAP",
+        "A3": "HEARTY_BLUEPRINT_SCRAP",
+        "B1": "LEAFY_BLUEPRINT_SCRAP",
+        "B2": "TIMED_BLUEPRINT_SCRAP",
+        "B3": "RIPPED_BLUEPRINT_SCRAP",
+        "C1": "RESONATING_BLUEPRINT_SCRAP",
+        "C2": "VOIDED_BLUEPRINT_SCRAP",
+        "C3": "FOOLS_BLUEPRINT_SCRAP",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "GOLD_GOLEM_PET_BLUEPRINT"
+      }
+    ]
+  },
   "GOLD_HELMET": {
     "itemid": "minecraft:golden_helmet",
     "displayname": "§fGolden Helmet",
@@ -41096,13 +41212,13 @@
   "GOLD_PICKAXE": {
     "itemid": "minecraft:golden_pickaxe",
     "displayname": "§fGolden Pickaxe",
-    "nbttag": "{ExtraAttributes:{id:\"GOLD_PICKAXE\"},HideFlags:254,ItemModel:\"minecraft:golden_pickaxe\",Unbreakable:1B,display:{Lore:[0:\"§8Breaking Power 1\",1:\"\",2:\"§7Damage: §c+15\",3:\"§7Mining Speed: §6+250\",4:\"\",5:\"§8This item can be reforged!\",6:\"§f§lCOMMON PICKAXE\"],Name:\"§fGolden Pickaxe\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GOLD_PICKAXE\"},HideFlags:254,ItemModel:\"minecraft:golden_pickaxe\",Unbreakable:1B,display:{Lore:[0:\"§8Breaking Power 1\",1:\"\",2:\"§7Damage: §c+15\",3:\"§7Mining Speed: §6+150\",4:\"\",5:\"§8This item can be reforged!\",6:\"§f§lCOMMON PICKAXE\"],Name:\"§fGolden Pickaxe\"}}",
     "damage": 0,
     "lore": [
       "§8Breaking Power 1",
       "",
       "§7Damage: §c+15",
-      "§7Mining Speed: §6+250",
+      "§7Mining Speed: §6+150",
       "",
       "§8This item can be reforged!",
       "§f§lCOMMON PICKAXE"
@@ -41233,8 +41349,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Reassembled_Golemheart"
+    ],
     "recipes": [
       {
         "A1": "GOLEMHEART_CHAMBER:1",
@@ -42406,12 +42524,12 @@
       "https://hypixelskyblock.minecraft.wiki/w/Boots_of_Growth"
     ],
     "recipe": {
-      "A1": "ENCHANTED_DARK_OAK_LOG:64",
+      "A1": "ENCHANTED_DARK_OAK_LOG:16",
       "A2": "",
-      "A3": "ENCHANTED_DARK_OAK_LOG:64",
-      "B1": "ENCHANTED_DARK_OAK_LOG:64",
+      "A3": "ENCHANTED_DARK_OAK_LOG:16",
+      "B1": "ENCHANTED_DARK_OAK_LOG:16",
       "B2": "",
-      "B3": "ENCHANTED_DARK_OAK_LOG:64",
+      "B3": "ENCHANTED_DARK_OAK_LOG:16",
       "C1": "",
       "C2": "",
       "C3": ""
@@ -42446,15 +42564,15 @@
       "https://hypixelskyblock.minecraft.wiki/w/Chestplate_of_Growth"
     ],
     "recipe": {
-      "A1": "ENCHANTED_DARK_OAK_LOG:64",
+      "A1": "ENCHANTED_DARK_OAK_LOG:16",
       "A2": "",
-      "A3": "ENCHANTED_DARK_OAK_LOG:64",
-      "B1": "ENCHANTED_DARK_OAK_LOG:64",
-      "B2": "ENCHANTED_DARK_OAK_LOG:64",
-      "B3": "ENCHANTED_DARK_OAK_LOG:64",
-      "C1": "ENCHANTED_DARK_OAK_LOG:64",
-      "C2": "ENCHANTED_DARK_OAK_LOG:64",
-      "C3": "ENCHANTED_DARK_OAK_LOG:64"
+      "A3": "ENCHANTED_DARK_OAK_LOG:16",
+      "B1": "ENCHANTED_DARK_OAK_LOG:16",
+      "B2": "ENCHANTED_DARK_OAK_LOG:16",
+      "B3": "ENCHANTED_DARK_OAK_LOG:16",
+      "C1": "ENCHANTED_DARK_OAK_LOG:16",
+      "C2": "ENCHANTED_DARK_OAK_LOG:16",
+      "C3": "ENCHANTED_DARK_OAK_LOG:16"
     }
   },
   "GROWTH_HELMET": {
@@ -42486,12 +42604,12 @@
       "https://hypixelskyblock.minecraft.wiki/w/Helmet_of_Growth"
     ],
     "recipe": {
-      "A1": "ENCHANTED_DARK_OAK_LOG:64",
-      "A2": "ENCHANTED_DARK_OAK_LOG:64",
-      "A3": "ENCHANTED_DARK_OAK_LOG:64",
-      "B1": "ENCHANTED_DARK_OAK_LOG:64",
+      "A1": "ENCHANTED_DARK_OAK_LOG:16",
+      "A2": "ENCHANTED_DARK_OAK_LOG:16",
+      "A3": "ENCHANTED_DARK_OAK_LOG:16",
+      "B1": "ENCHANTED_DARK_OAK_LOG:16",
       "B2": "",
-      "B3": "ENCHANTED_DARK_OAK_LOG:64",
+      "B3": "ENCHANTED_DARK_OAK_LOG:16",
       "C1": "",
       "C2": "",
       "C3": ""
@@ -42526,15 +42644,15 @@
       "https://hypixelskyblock.minecraft.wiki/w/Leggings_of_Growth"
     ],
     "recipe": {
-      "A1": "ENCHANTED_DARK_OAK_LOG:64",
-      "A2": "ENCHANTED_DARK_OAK_LOG:64",
-      "A3": "ENCHANTED_DARK_OAK_LOG:64",
-      "B1": "ENCHANTED_DARK_OAK_LOG:64",
+      "A1": "ENCHANTED_DARK_OAK_LOG:16",
+      "A2": "ENCHANTED_DARK_OAK_LOG:16",
+      "A3": "ENCHANTED_DARK_OAK_LOG:16",
+      "B1": "ENCHANTED_DARK_OAK_LOG:16",
       "B2": "",
-      "B3": "ENCHANTED_DARK_OAK_LOG:64",
-      "C1": "ENCHANTED_DARK_OAK_LOG:64",
+      "B3": "ENCHANTED_DARK_OAK_LOG:16",
+      "C1": "ENCHANTED_DARK_OAK_LOG:16",
       "C2": "",
-      "C3": "ENCHANTED_DARK_OAK_LOG:64"
+      "C3": "ENCHANTED_DARK_OAK_LOG:16"
     }
   },
   "GUARDIAN_CHESTPLATE": {
@@ -43448,8 +43566,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Cobblestone IV",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Haste_Talisman"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COBBLESTONE:1",
@@ -44504,7 +44624,7 @@
     ],
     "internalname": "HELMET_OF_THE_PACK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 6",
+    "crafttext": "Requires: Wolf Slayer 3",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
@@ -46080,7 +46200,7 @@
     ],
     "internalname": "HUNTER_RING",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 8",
+    "crafttext": "Requires: Wolf Slayer 7",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
@@ -46116,7 +46236,7 @@
     ],
     "internalname": "HUNTER_TALISMAN",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 7",
+    "crafttext": "Requires: Wolf Slayer 6",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
@@ -51879,13 +51999,12 @@
   "LAPIS_PICKAXE": {
     "itemid": "minecraft:golden_pickaxe",
     "displayname": "§9Golemheart Extractor",
-    "nbttag": "{ExtraAttributes:{id:\"LAPIS_PICKAXE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/golemheart_extractor\",Unbreakable:1B,display:{Lore:[0:\"§8Breaking Power 2\",1:\"\",2:\"§7Mining Speed: §6+100\",3:\"§7Mining Fortune: §6+10\",4:\"\",5:\"§7Can extract §aGolemhearts §7once they\",6:\"§7are sufficiently heated by tracing\",7:\"§7their pattern.\",8:\"\",9:\"§7Allows for §6 Mining Fortune §7to work\",10:\"§7on §aGolemhearts §7at a §a10% §7rate.\",11:\"\",12:\"§8This item can be reforged!\",13:\"§9§lRARE PICKAXE\"],Name:\"§9Golemheart Extractor\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"LAPIS_PICKAXE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/golemheart_extractor\",Unbreakable:1B,display:{Lore:[0:\"§8Breaking Power 2\",1:\"\",2:\"§7Mining Speed: §6+50\",3:\"\",4:\"§7Can extract §aGolemhearts §7once they\",5:\"§7are sufficiently heated by tracing\",6:\"§7their pattern.\",7:\"\",8:\"§7Allows for §6 Mining Fortune §7to work\",9:\"§7on §aGolemhearts §7at a §a10% §7rate.\",10:\"\",11:\"§8This item can be reforged!\",12:\"§9§lRARE PICKAXE\"],Name:\"§9Golemheart Extractor\"}}",
     "damage": 0,
     "lore": [
       "§8Breaking Power 2",
       "",
-      "§7Mining Speed: §6+100",
-      "§7Mining Fortune: §6+10",
+      "§7Mining Speed: §6+50",
       "",
       "§7Can extract §aGolemhearts §7once they",
       "§7are sufficiently heated by tracing",
@@ -51907,12 +52026,12 @@
     ],
     "recipes": [
       {
-        "A1": "GOLD_INGOT:64",
+        "A1": "GOLD_INGOT:16",
         "A2": "",
-        "A3": "GOLD_INGOT:64",
-        "B1": "GOLD_INGOT:64",
+        "A3": "GOLD_INGOT:16",
+        "B1": "GOLD_INGOT:16",
         "B2": "ROOKIE_PICKAXE:1",
-        "B3": "GOLD_INGOT:64",
+        "B3": "GOLD_INGOT:16",
         "C1": "",
         "C2": "STICK:1",
         "C3": "",
@@ -52949,7 +53068,7 @@
     ],
     "internalname": "LARGE_SLAYER_SACK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 7",
+    "crafttext": "Requires: Wolf Slayer 2",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
@@ -53132,8 +53251,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Lapis Lazuli VI",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Lazulian_Brain"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_LAPIS_LAZULI:32",
@@ -53705,7 +53826,7 @@
     ],
     "internalname": "LEGGINGS_OF_THE_PACK",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 6",
+    "crafttext": "Requires: Wolf Slayer 3",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
@@ -54414,8 +54535,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Redstone Dust IX",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Liquid_Tuning"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -54497,8 +54620,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Gold Ingot VI",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Living_Alloy"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_IRON:4",
@@ -56459,20 +56584,6 @@
     "recipes": [
       {
         "A1": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
-        "A2": "GOLDEN_TOOTH:8",
-        "A3": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
-        "B1": "GOLDEN_TOOTH:8",
-        "B2": "RADIANT_POWER_ORB:1",
-        "B3": "GOLDEN_TOOTH:8",
-        "C1": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
-        "C2": "GOLDEN_TOOTH:8",
-        "C3": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
-        "type": "crafting",
-        "count": 1,
-        "overrideOutputId": "MANA_FLUX_POWER_ORB"
-      },
-      {
-        "A1": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
         "A2": "GOLDEN_TOOTH:4",
         "A3": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
         "B1": "GOLDEN_TOOTH:4",
@@ -57072,7 +57183,7 @@
     ],
     "internalname": "MASTIFF_BOOTS",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 4",
+    "crafttext": "Requires: Wolf Slayer 5",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
@@ -57123,7 +57234,7 @@
     ],
     "internalname": "MASTIFF_CHESTPLATE",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 4",
+    "crafttext": "Requires: Wolf Slayer 5",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
@@ -57175,7 +57286,7 @@
     ],
     "internalname": "MASTIFF_HELMET",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 4",
+    "crafttext": "Requires: Wolf Slayer 5",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
@@ -57226,7 +57337,7 @@
     ],
     "internalname": "MASTIFF_LEGGINGS",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 4",
+    "crafttext": "Requires: Wolf Slayer 5",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
@@ -59338,119 +59449,6 @@
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "MINE_TALISMAN"
-      }
-    ]
-  },
-  "MINING_1_PORTAL": {
-    "itemid": "minecraft:skull",
-    "displayname": "§fPortal to the Golemforge",
-    "nbttag": "{ExtraAttributes:{id:\"MINING_1_PORTAL\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"2eb0b55d-81af-3021-8789-84ffa6930a6d\",Properties:{textures:[0:{Name:\"textures\",Signature:\"loiVTwQQtWb6tjNlZS9nF1MO53PGrD/OqSHJ1KHTC2KBLPwtbbF/XfKlCxKWed6GmZd9GOh74Mgk/PpJIjxo/VpnlG+1zoUynDzgLGZRNbyjOhS4CtLuSPyC2Azx1STdTxbOkHJ55w1EjcLvzaPzobSleFTsu9mKF3uwlWm0AchfDs56Yo1EDwKnO62vEzgIaJA6gK7cYrOQA2BYO31s2iZgXv6gpd2eN+t6AsQ0fUS0ZmZNqtFlW5FECJ5zvaQAIxvPTMSiBSHaIjeM01rha01mmB/MDLToz2NQK3Yc7nCFH9zaETqQbz4zx7HK84/Vo6G1R5FRfq1K9O52sWF4W12Bfz5DN/0hz23kTyNeczu4MQeyGI8oyckg7hF29VtwrfQBKjjlJRwvRDu0i85wzpWJ4H3kANcIhSSKNC4Ye3QHOkobB5NdU3UwiSnfr47jzlgKOzjiMnb9ciUDKQgb/6iEIpD+YjQ/GMAk4j087DiChZDOuTJoF++O2ovFFBkLs+L3VejrbXJZoBzai4gCq1id3aQpQ/SY135P3Mn+f15/nFBT4uwFB7XBQGtwWnOY46BgDaCFpWbNkPGefK6W0Cuz8MxA0SJYlKYiQVkC5dDhiOOdbWRw48g06du7pf3GN4cTU/kpcWd/XUnvjE/GV+nEJ91qGi+2gwZm1J0VRt4=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjI2MTQ1Nzg4NSwKICAicHJvZmlsZUlkIiA6ICI0OThjYTc2ZGYwODM0NzhmOGY0NjdjOGY1OTQwMjk1MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJHdWx0cm8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzgyZmYwNmZkMzM4MDJhYWJmYjU1Nzc3NWE3ZTVhY2QyYWM3MjFkMDdmNzExYjEzZTU5MDdlZTNkODUxNzM3MyIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Placing this item on your private\",1:\"§7island will create a portal to the\",2:\"§6Golemforge§7 for you to use whenever\",3:\"§7you want!\",4:\"\",5:\"§8The portal will spawn facing you on\",6:\"§8the block you click on.\",7:\"\",8:\"§f§lCOMMON PORTAL\"],Name:\"§fPortal to the Golemforge\"}}",
-    "damage": 3,
-    "lore": [
-      "§7Placing this item on your private",
-      "§7island will create a portal to the",
-      "§6Golemforge§7 for you to use whenever",
-      "§7you want!",
-      "",
-      "§8The portal will spawn facing you on",
-      "§8the block you click on.",
-      "",
-      "§f§lCOMMON PORTAL"
-    ],
-    "internalname": "MINING_1_PORTAL",
-    "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Gold Ingot IV",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Portal_to_the_Gold_Mine"
-    ],
-    "recipe": {
-      "A1": "IRON_ORE:16",
-      "A2": "IRON_ORE:16",
-      "A3": "IRON_ORE:16",
-      "B1": "GOLD_ORE:16",
-      "B2": "ENCHANTED_ENDER_PEARL:16",
-      "B3": "GOLD_ORE:16",
-      "C1": "GOLD_ORE:16",
-      "C2": "GOLD_ORE:16",
-      "C3": "GOLD_ORE:16"
-    }
-  },
-  "MINING_2_PORTAL": {
-    "itemid": "minecraft:skull",
-    "displayname": "§fPortal to the Deep Caverns",
-    "nbttag": "{ExtraAttributes:{id:\"MINING_2_PORTAL\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"8b1697cd-5cbc-37c8-bf14-027c5c0d5bb8\",Properties:{textures:[0:{Name:\"textures\",Signature:\"m6ua8qChcfTtFaU2vDu9tV6gCnDWNnR5JjKheq8uLZM0YOOfcKxwkV8tFbeSqn47A43tcJnUApwKr3+iOWKCaeYGroi2QDCy2yYwoVgUjdO42/6aQCWjwNxshNd/rH3p8EdCSdDH/zChKC55cycrH4Q+l3UdoGnVkap7hf3f4cchdGyvclonGqGTtKDDtpK9YacTH49sZuRruV9YOUEHxRPAjWJw0YG9GViR52ijMk+1U6I9xObIGMirtlu5R535+AE2P6amJmrXMsfWC07MnUFvJ3a6Z3a8h2XwkbXORVV7D0YwZa4MZKIKKMCV7wgVa3+9EMuLVMTx6jx7mi9VKRjhKZ3QkPAv7S8ZeMRpBCI5ebq1JeokkYPAyv4Y4AxjVvOL/lbME+CVcViiI0XbBsAWPPaqUl1ughngTK/S3c5G+QlG4eCAkFFJIySKXg/F5JS5LcJ4iJGX8UuH2+0s4yKgNAZWzmOxiy49yQP+zpd2MF6D2jsGfsquv6dYfsvDEJ97/K7gnCe05X0TM72roTPG9+uCEfeWKk+HFO4QOHVuCtmo6EJlDEfh7K3a8cyEKnuWokFv78xJcbJkzUrg/B+0quK5jX2bm+rQlp/JX/vIPPCExWFuFLjE7JsPPMjJQWg5m2VWAk3fpOTc/akwE5EEmfkS+ePhAswZLVhTyAo=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjY4NjY0NTg4NiwKICAicHJvZmlsZUlkIiA6ICI1MDMyYTA2NWQ5MWQ0NTgyYjZmODM0MDRlMGYyOTA4MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYWNCb29rUHJvTTIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2RhN2ZmZWFjOWU1M2MzYTQyZTdkZmU0ZDgzMjBhYzU4ZWNhYTI3NGYxMGVlNTk2NGZjNzE2MmUxYzRiZGVhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Placing this item on your private\",1:\"§7island will create a portal to the\",2:\"§bDeep Caverns§7 for you to use\",3:\"§7whenever you want!\",4:\"\",5:\"§8The portal will spawn facing you on\",6:\"§8the block you click on.\",7:\"\",8:\"§f§lCOMMON PORTAL\"],Name:\"§fPortal to the Deep Caverns\"}}",
-    "damage": 3,
-    "lore": [
-      "§7Placing this item on your private",
-      "§7island will create a portal to the",
-      "§bDeep Caverns§7 for you to use",
-      "§7whenever you want!",
-      "",
-      "§8The portal will spawn facing you on",
-      "§8the block you click on.",
-      "",
-      "§f§lCOMMON PORTAL"
-    ],
-    "internalname": "MINING_2_PORTAL",
-    "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Diamond III",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Portal_to_the_Deep_Caverns"
-    ],
-    "recipe": {
-      "A1": "REDSTONE_BLOCK:16",
-      "A2": "REDSTONE_BLOCK:16",
-      "A3": "REDSTONE_BLOCK:16",
-      "B1": "LAPIS_BLOCK:16",
-      "B2": "ENDER_PEARL:16",
-      "B3": "LAPIS_BLOCK:16",
-      "C1": "LAPIS_BLOCK:16",
-      "C2": "LAPIS_BLOCK:16",
-      "C3": "LAPIS_BLOCK:16"
-    }
-  },
-  "MINING_2_TRAVEL_SCROLL": {
-    "itemid": "minecraft:map",
-    "displayname": "§9Travel Scroll to Deep Caverns",
-    "nbttag": "{ExtraAttributes:{id:\"MINING_2_TRAVEL_SCROLL\"},HideFlags:254,ItemModel:\"minecraft:map\",display:{Lore:[0:\"§7Consume this item to add its\",1:\"§7destination to your Fast Travel\",2:\"§7options.\",3:\"\",4:\"§7Island: §aDeep Caverns\",5:\"§7Teleport: §eSpawn\",6:\"\",7:\"§8§l* §8Co-op Soulbound §8§l*\",8:\"§9§lRARE TRAVEL SCROLL\"],Name:\"§9Travel Scroll to Deep Caverns\"}}",
-    "damage": 0,
-    "lore": [
-      "§7Consume this item to add its",
-      "§7destination to your Fast Travel",
-      "§7options.",
-      "",
-      "§7Island: §aDeep Caverns",
-      "§7Teleport: §eSpawn",
-      "",
-      "§8§l* §8Co-op Soulbound §8§l*",
-      "§9§lRARE TRAVEL SCROLL"
-    ],
-    "internalname": "MINING_2_TRAVEL_SCROLL",
-    "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Redstone Dust V",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Deep_Caverns"
-    ],
-    "recipes": [
-      {
-        "A1": "ENCHANTED_REDSTONE:16",
-        "A2": "ENCHANTED_REDSTONE:16",
-        "A3": "ENCHANTED_REDSTONE:16",
-        "B1": "ENCHANTED_LAPIS_LAZULI:16",
-        "B2": "ENCHANTED_ENDER_PEARL:16",
-        "B3": "ENCHANTED_LAPIS_LAZULI:16",
-        "C1": "ENCHANTED_LAPIS_LAZULI:16",
-        "C2": "ENCHANTED_LAPIS_LAZULI:16",
-        "C3": "ENCHANTED_LAPIS_LAZULI:16",
-        "type": "crafting",
-        "count": 1,
-        "overrideOutputId": "MINING_2_TRAVEL_SCROLL"
       }
     ]
   },
@@ -65609,8 +65607,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Emerald III",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Ore_Laser"
+    ],
     "recipes": [
       {
         "A1": "COBBLESTONE:64",
@@ -65784,8 +65784,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Copper Ingot IX",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Oxidized_Pocket_Lightning_Rod"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COPPER_BLOCK:8",
@@ -65833,8 +65835,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Copper Ingot V",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Oxidizing_Substance"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COPPER_INGOT:1",
@@ -68736,8 +68740,8 @@
   },
   "PET_ITEM_HARDENED_SCALES_UNCOMMON": {
     "itemid": "minecraft:prismarine_crystals",
-    "displayname": "§aHardened Scales",
-    "nbttag": "{ExtraAttributes:{id:\"PET_ITEM_HARDENED_SCALES_UNCOMMON\"},HideFlags:254,ItemModel:\"minecraft:prismarine_crystals\",display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§aPet Items §7can boost pets in many\",3:\"§7powerful ways! A pet can only hold\",4:\"§7one §aPet Item§7, but you can §eswap §7it at\",5:\"§7any time!\",6:\"§8The pet must be visible to apply the item!\",7:\"\",8:\"§7Grants §a+25 Defense§7.\",9:\"\",10:\"§eRight-click on your summoned pet to\",11:\"§egive it this item!\",12:\"\",13:\"§a§lUNCOMMON PET ITEM\"],Name:\"§aHardened Scales\"},ench:[]}",
+    "displayname": "§aDiamond Scales",
+    "nbttag": "{ExtraAttributes:{id:\"PET_ITEM_HARDENED_SCALES_UNCOMMON\"},HideFlags:254,ItemModel:\"minecraft:prismarine_crystals\",display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§aPet Items §7can boost pets in many\",3:\"§7powerful ways! A pet can only hold\",4:\"§7one §aPet Item§7, but you can §eswap §7it at\",5:\"§7any time!\",6:\"§8The pet must be visible to apply the item!\",7:\"\",8:\"§7Grants §a+25 Defense§7.\",9:\"\",10:\"§eRight-click on your summoned pet to\",11:\"§egive it this item!\",12:\"\",13:\"§a§lUNCOMMON PET ITEM\"],Name:\"§aDiamond Scales\"},ench:[]}",
     "damage": 0,
     "lore": [
       "§8Consumed on use",
@@ -69592,7 +69596,7 @@
     ],
     "internalname": "PLASMAFLUX_POWER_ORB",
     "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Wolf Slayer 7",
+    "crafttext": "Requires: Wolf Slayer 8",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
@@ -69758,18 +69762,20 @@
     "clickcommand": "",
     "crafttext": "Requires: Copper Ingot VI",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pocket_Lightning_Rod"
+    ],
     "recipes": [
       {
         "A1": "",
-        "A2": "ENCHANTED_COPPER_BLOCK:1",
+        "A2": "ENCHANTED_COPPER_INGOT:16",
         "A3": "",
         "B1": "",
-        "B2": "ENCHANTED_COPPER_INGOT:1",
+        "B2": "ENCHANTED_COPPER_INGOT:16",
         "B3": "",
         "C1": "",
-        "C2": "ENCHANTED_COPPER_INGOT:1",
+        "C2": "ENCHANTED_COPPER_INGOT:16",
         "C3": "",
         "type": "crafting",
         "count": 1,
@@ -70093,7 +70099,7 @@
   "POOCH_SWORD": {
     "itemid": "minecraft:golden_sword",
     "displayname": "§6Pooch Sword",
-    "nbttag": "{ExtraAttributes:{id:\"POOCH_SWORD\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/slayer/wolf/weapons/pooch_sword\",Unbreakable:1B,display:{Lore:[0:\"§7Damage: §c+180\",1:\"§7Strength: §c+80\",2:\"§7Attack Speed: §e+5%\",3:\"§7Speed: §f+10\",4:\"§7Gemstones: §8[]\",5:\"\",6:\"§7Deal §c+150%  Damage §7to Wolves.\",7:\"§7Take §c-20%  Damage §7from §a Animals§7.\",8:\"§7Grants §3+45☯ Combat Wisdom §7towards\",9:\"§a Animals§7.\",10:\"\",11:\"§6Ability: ME SMASH HEAD §e§lRIGHT CLICK\",12:\"§7Bonk a §fWolf Slayer Boss§7, removing half of its\",13:\"§4 Bloodfrenzy §7and interrupting its §cHowl\",14:\"§7ability. Deals §c309,000 §7damage increased by §c25%\",15:\"§7per §4 Bloodfrenzy §7stack removed.\",16:\"§8Mana Cost: §b200\",17:\"§8Cooldown: §a2s §8(per §4 Bloodfrenzy§8)\",18:\"\",19:\"§6Ability: Pack Mentality\",20:\"§7Deal §c+150%  Damage §7against wolves\",21:\"§7when wearing a full set of §9Armor of\",22:\"§9the Pack§7, §5Mastiff Armor §7or §6Wolfhound\",23:\"§6Armor§7.\",24:\"\",25:\"§8This item can be reforged!\",26:\"§4☠ §cRequires §5Wolf Slayer 6§c.\",27:\"§6§lLEGENDARY SLAYER SWORD\"],Name:\"§6Pooch Sword\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"POOCH_SWORD\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/slayer/wolf/weapons/pooch_sword\",Unbreakable:1B,display:{Lore:[0:\"§7Damage: §c+180\",1:\"§7Strength: §c+80\",2:\"§7Attack Speed: §e+5%\",3:\"§7Speed: §f+10\",4:\"§7Gemstones: §8[]\",5:\"\",6:\"§7Deal §c+150%  Damage §7to Wolves.\",7:\"§7Take §c-20%  Damage §7from §a Animals§7.\",8:\"§7Grants §3+45☯ Combat Wisdom §7towards\",9:\"§a Animals§7.\",10:\"\",11:\"§6Ability: ME SMASH HEAD §e§lRIGHT CLICK\",12:\"§7Bonk a §fWolf Slayer Boss§7, removing half of its\",13:\"§4 Bloodfrenzy §7and interrupting its §cHowl\",14:\"§7ability. Deals §c300,000 §7damage increased by §c25%\",15:\"§7per §4 Bloodfrenzy §7stack removed.\",16:\"§8Mana Cost: §b200\",17:\"§8Cooldown: §a2s §8(per §4 Bloodfrenzy§8)\",18:\"\",19:\"§6Ability: Pack Mentality\",20:\"§7Deal §c+150%  Damage §7against wolves\",21:\"§7when wearing a full set of §9Armor of\",22:\"§9the Pack§7, §5Mastiff Armor §7or §6Wolfhound\",23:\"§6Armor§7.\",24:\"\",25:\"§8This item can be reforged!\",26:\"§4☠ §cRequires §5Wolf Slayer 6§c.\",27:\"§6§lLEGENDARY SLAYER SWORD\"],Name:\"§6Pooch Sword\"}}",
     "damage": 0,
     "lore": [
       "§7Damage: §c+180",
@@ -70110,7 +70116,7 @@
       "§6Ability: ME SMASH HEAD §e§lRIGHT CLICK",
       "§7Bonk a §fWolf Slayer Boss§7, removing half of its",
       "§4 Bloodfrenzy §7and interrupting its §cHowl",
-      "§7ability. Deals §c309,000 §7damage increased by §c25%",
+      "§7ability. Deals §c300,000 §7damage increased by §c25%",
       "§7per §4 Bloodfrenzy §7stack removed.",
       "§8Mana Cost: §b200",
       "§8Cooldown: §a2s §8(per §4 Bloodfrenzy§8)",
@@ -72513,8 +72519,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Pufferfish I",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-3:8",
@@ -72553,8 +72561,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_PUFFERFISH:64",
@@ -72593,8 +72603,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COOKED_PUFFERFISH:1",
@@ -72633,8 +72645,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-3:16",
@@ -72673,8 +72687,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-3:32",
@@ -72713,8 +72729,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-3:64",
@@ -72753,8 +72771,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_PUFFERFISH:1",
@@ -72793,8 +72813,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_PUFFERFISH:4",
@@ -72833,8 +72855,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_PUFFERFISH:8",
@@ -72873,8 +72897,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_PUFFERFISH:16",
@@ -72913,8 +72939,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_PUFFERFISH:32",
@@ -75255,8 +75283,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Lily Pad VII",
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Rare_Hook"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -76272,8 +76302,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Redstone Dust VI",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Redstone_Repulsor"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_REDSTONE:48",
@@ -79470,9 +79502,11 @@
     "internalname": "SALMON_GENERATOR_1",
     "clickcommand": "",
     "crafttext": "Requires: Salmon I",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-1:8",
@@ -79510,9 +79544,11 @@
     "internalname": "SALMON_GENERATOR_10",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_SALMON:64",
@@ -79550,9 +79586,11 @@
     "internalname": "SALMON_GENERATOR_11",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COOKED_SALMON:1",
@@ -79590,9 +79628,11 @@
     "internalname": "SALMON_GENERATOR_2",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-1:16",
@@ -79613,7 +79653,7 @@
   "SALMON_GENERATOR_3": {
     "itemid": "minecraft:skull",
     "displayname": "§9Salmon Minion III",
-    "nbttag": "{ExtraAttributes:{id:\"SALMON_GENERATOR_3\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"6735f847-9012-39dd-b5a6-99d4608b9fea\",Properties:{textures:[0:{Name:\"textures\",Signature:\"r+BbAVqk7GusuAIHbGscpNMJeST8rmPVvwdr55IofDq94W8SJn+4MPx+C2zMoqPAwcuKNultDMaKfq/Pm2k7O5L204pLpsrjd9J5nMzExaFcNYsjRqC3KOiCMLUMtN2HDBye0GoyNKawpaaaPUAbVZzI3gG+91Snns24A4KXljUipOvE9yVPvr5sFmjZFKtyDY3lkbJMiKPN3JQ7cxldZZhGhFV8+kmP9qWvticl7015WJo7oHHFGUimpa86GZXdCAdxyreA/o9eUUR7/j2WO2ugeTIaG91n608WUHjhIK4Gxxu00mGDIRFy4IPkFyufCXGeFzuYaAkvgmNvFfZNUrYjsBjF11fMyFe2mkF2t+a8J3SfCfnx3XSvajJaR9ivLMa6+9nJfpwY5erzRnwcvAUOl07vVLcJOnK5cSAsP8FQ0fcjTLvjXPC74Y3Cb0WBMNhzbNUIc2DOmSaHz6DyQHXHQs8+XGzbR0HrsxNqqYm/DArzl1BcKZ6pE7xAjjirtFcz5taT4gvjgEIWiYkMlGDTVBa9o0SJdyHCVUvMg2ByxP9SVkEFacjpmj26KvRaUv2Jya2NSOS4Qnj26cqTYnoL2+IWsHfQh9DwDs//1QDsQ06a80XqAUfswmQAtFy5W7YS+r8lIs6bM3K9AeYOA2PypBHQ2Swi6evkTa0fL5g=\",Value:\"eyJ0aW1lc3RhbXAiOjE1NTc5MzU5MDUwMTQsInByb2ZpbGVJZCI6ImIwZDRiMjhiYzFkNzQ4ODlhZjBlODY2MWNlZTk2YWFiIiwicHJvZmlsZU5hbWUiOiJ4RmFpaUxlUiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzhjZWZlZjJkNzI2OGE1MTcwZGQ4NmZkNzgyZDZmZWUwNmYwNjNiMGEyMjNlODYzNzhkZGUzZDc2NmMxOTkyOSJ9fX0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Place this minion and it will start\",1:\"§7fishing. Requires water nearby.\",2:\"§7Minions also work when you are\",3:\"§7offline!\",4:\"\",5:\"§7Time Between Actions: §a34s\",6:\"§7Max Storage: §e192\",7:\"§7Resources Generated: §b0\",8:\"\",9:\"§9§lRARE\"],Name:\"§9Salmon Minion III\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SALMON_GENERATOR_3\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"33280a65-b6d0-3bef-a0a6-cbb428bfc528\",Properties:{textures:[0:{Name:\"textures\",Signature:\"Hw2XT4UyAt8dv6TozfY1pIDDkISfVVZEdk1zXzXiduoUqFZLjD+jSsfhGwK/gn+0/k1OMYgtH+A8O4vMu3sJ7UYzmA/9owryD5ZZE5F1nNHFd3rcJTR82fAPu04hzWHyg+NeRrR0pAJFdH2f4OcBu/YRPIRC9kb/skdvIO/8PUAbXi3hTSeImJn+BfQSfcw3FuUPpvS1gEAgINChJOWcTSZrBTcDwIEvVsp0X8XzyGPCsnTU0lWBZx0jdzj9APEetwXBnMdkUZnRW7C4e/BrrMquDCiZFDhNn/ye7veCmQCYHNtoqTUGAYlPi5PzORRiqnZdFizBOM+ADL+cKM9NdPPhiT9Rd1iSNe8D7OI3QmqHaGPw7UJLv26fjfJK5Gz24QzXzwXNOPNmGBbvt6lJwZd5XeIi4g5cw8ogxkV710so5XhS7ZYyUymnaaa6dH8H5oIQBPxVoLPFuRUffz2S34hXcAyG3zzyHbt81Q9cXiFOIbSS4XTmTs5f4M2B9fai++KazjyGMg17Y1xwaV2MKI2wlMypTg9zXcz9iZOXrnZrf/2N7QN60fjPnr+v5EomYnQHWWTRKzuUOWbHGUJ6ve091MJPGkAFWEfeBRrzHkg232e8A+Dtk9/Ah9LzK0+rJydv+IU3GPy+pt1mVsMTd5OtuFuhEcleHsSaHKFFQ9U=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzMTY2MCwKICAicHJvZmlsZUlkIiA6ICJkOWYxZDI2ZWFkYjg0MjQ4OTI3NjU1NzYzNWNiMzQyMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJCb2JPbGRmbHkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZjNGNlN2YxMGUxMzBlNTZiYjI1NjczNTkxNmU0ZmYxYWU3YTJiNjJlODg4NGFkZDZlMjQ0NDdiMjBiYmNkMyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Place this minion and it will start\",1:\"§7fishing. Requires water nearby.\",2:\"§7Minions also work when you are\",3:\"§7offline!\",4:\"\",5:\"§7Time Between Actions: §a34s\",6:\"§7Max Storage: §e192\",7:\"§7Resources Generated: §b0\",8:\"\",9:\"§9§lRARE\"],Name:\"§9Salmon Minion III\"}}",
     "damage": 3,
     "lore": [
       "§7Place this minion and it will start",
@@ -79630,9 +79670,11 @@
     "internalname": "SALMON_GENERATOR_3",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-1:32",
@@ -79670,9 +79712,11 @@
     "internalname": "SALMON_GENERATOR_4",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-1:64",
@@ -79710,9 +79754,11 @@
     "internalname": "SALMON_GENERATOR_5",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_SALMON:1",
@@ -79750,9 +79796,11 @@
     "internalname": "SALMON_GENERATOR_6",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_SALMON:4",
@@ -79790,9 +79838,11 @@
     "internalname": "SALMON_GENERATOR_7",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_SALMON:8",
@@ -79830,9 +79880,11 @@
     "internalname": "SALMON_GENERATOR_8",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_SALMON:16",
@@ -79870,9 +79922,11 @@
     "internalname": "SALMON_GENERATOR_9",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_RAW_SALMON:32",
@@ -80998,11 +81052,6 @@
     ],
     "recipes": [
       {
-        "type": "trade",
-        "cost": "EMERALD:100",
-        "result": "SCAVENGER_TALISMAN"
-      },
-      {
         "A1": "ENCHANTED_GOLD:2",
         "A2": "ENCHANTED_GOLD:2",
         "A3": "ENCHANTED_GOLD:2",
@@ -81698,7 +81747,7 @@
     ],
     "internalname": "SHAMAN_SWORD",
     "clickcommand": "viewrecipe",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 4",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
@@ -81708,7 +81757,7 @@
     "recipes": [
       {
         "A1": "",
-        "A2": "GOLDEN_TOOTH:2",
+        "A2": "WOLF_TOOTH:12",
         "A3": "",
         "B1": "",
         "B2": "ENCHANTED_IRON:64",
@@ -83876,10 +83925,12 @@
     ],
     "internalname": "SLAYER_PROMOTION",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 6",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Slayer_Promotion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COOKED_MUTTON:8",
@@ -83924,8 +83975,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Emerald IV",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Slimerald"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_EMERALD:1",
@@ -85155,8 +85208,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Coal I",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Smelting_Talisman"
+    ],
     "recipes": [
       {
         "A1": "COAL:4",
@@ -86482,8 +86537,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Diamond II",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Speckled_Belt"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -86519,8 +86576,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Diamond II",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Speckled_Cloak"
+    ],
     "recipes": [
       {
         "A1": "DIAMOND:32",
@@ -86556,8 +86615,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Diamond II",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Speckled_Gauntlet"
+    ],
     "recipes": [
       {
         "A1": "EMERALD:32",
@@ -86622,8 +86683,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Diamond II",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Speckled_Necklace"
+    ],
     "recipes": [
       {
         "A1": "EMERALD:32",
@@ -87942,8 +88005,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Pufferfish VI",
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Spiked_Ring"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_PUFFERFISH:4",
@@ -87979,8 +88044,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Pufferfish IV",
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Spiked_Talisman"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_PUFFERFISH:1",
@@ -88194,8 +88261,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Sponge I",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "SPONGE:8",
@@ -88234,8 +88303,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_SPONGE:64",
@@ -88274,8 +88345,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_WET_SPONGE:1",
@@ -88314,8 +88387,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "SPONGE:16",
@@ -88354,8 +88429,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "SPONGE:32",
@@ -88394,8 +88471,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "SPONGE:64",
@@ -88434,8 +88513,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_SPONGE:1",
@@ -88474,8 +88555,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_SPONGE:4",
@@ -88514,8 +88597,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_SPONGE:8",
@@ -88554,8 +88639,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_SPONGE:16",
@@ -88594,8 +88681,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_SPONGE:32",
@@ -89674,8 +89763,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Ink Sac I",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "INK_SACK:8",
@@ -89714,8 +89805,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_INK_SACK:64",
@@ -89754,8 +89847,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_INK_PUDDLE:1",
@@ -89794,8 +89889,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "INK_SACK:16",
@@ -89834,8 +89931,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "INK_SACK:32",
@@ -89874,8 +89973,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "INK_SACK:64",
@@ -89914,8 +90015,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_INK_SACK:1",
@@ -89954,8 +90057,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_INK_SACK:4",
@@ -89994,8 +90099,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_INK_SACK:8",
@@ -90034,8 +90141,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_INK_SACK:16",
@@ -90074,8 +90183,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_INK_SACK:32",
@@ -91792,19 +91903,21 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Annihilation_Cloak"
+    ],
     "recipes": [
       {
-        "A1": "ENCHANTED_SULPHUR_CUBE:4",
+        "A1": "",
         "A2": "ANNIHILATION_CLOAK:1",
-        "A3": "ENCHANTED_SULPHUR_CUBE:4",
-        "B1": "INFERNO_FRAGMENT:4",
-        "B2": "INFERNO_VERTEX:4",
-        "B3": "INFERNO_FRAGMENT:4",
-        "C1": "INFERNO_FRAGMENT:4",
-        "C2": "MOLTEN_POWDER:64",
-        "C3": "INFERNO_FRAGMENT:4",
+        "A3": "",
+        "B1": "MOLTEN_POWDER:64",
+        "B2": "",
+        "B3": "MOLTEN_POWDER:64",
+        "C1": "INFERNO_FRAGMENT:10",
+        "C2": "",
+        "C3": "INFERNO_FRAGMENT:10",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_ANNIHILATION_CLOAK"
@@ -91843,19 +91956,21 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Atomsplit_Katana"
+    ],
     "recipes": [
       {
         "A1": "",
-        "A2": "VOIDGLOOM_FRAGMENT:8",
+        "A2": "VOIDGLOOM_FRAGMENT:9",
         "A3": "",
         "B1": "",
-        "B2": "VOIDGLOOM_FRAGMENT:8",
+        "B2": "VOIDGLOOM_FRAGMENT:9",
         "B3": "",
-        "C1": "NULL_OVOID:32",
+        "C1": "NULL_OVOID:64",
         "C2": "ATOMSPLIT_KATANA:1",
-        "C3": "NULL_OVOID:32",
+        "C3": "NULL_OVOID:64",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_ATOMSPLIT_KATANA"
@@ -91893,15 +92008,17 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Halberd_of_the_Shredded"
+    ],
     "recipes": [
       {
         "A1": "",
-        "A2": "REVENANT_FRAGMENT:8",
+        "A2": "REVENANT_FRAGMENT:9",
         "A3": "",
         "B1": "",
-        "B2": "REVENANT_FRAGMENT:8",
+        "B2": "REVENANT_FRAGMENT:9",
         "B3": "",
         "C1": "REVENANT_VISCERA:64",
         "C2": "AXE_OF_THE_SHREDDED:1",
@@ -92249,8 +92366,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Final_Destination_Boots"
+    ],
     "recipes": [
       {
         "A1": "VOIDGLOOM_FRAGMENT:2",
@@ -92302,8 +92421,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Final_Destination_Chestplate"
+    ],
     "recipes": [
       {
         "A1": "VOIDGLOOM_FRAGMENT:2",
@@ -92355,8 +92476,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Final_Destination_Helmet"
+    ],
     "recipes": [
       {
         "A1": "VOIDGLOOM_FRAGMENT:2",
@@ -92408,8 +92531,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Final_Destination_Leggings"
+    ],
     "recipes": [
       {
         "A1": "VOIDGLOOM_FRAGMENT:2",
@@ -92504,19 +92629,21 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pyrochaos_Dagger"
+    ],
     "recipes": [
       {
         "A1": "",
-        "A2": "MOLTEN_POWDER:32",
+        "A2": "INFERNO_FRAGMENT:9",
         "A3": "",
         "B1": "",
-        "B2": "INFERNO_VERTEX:8",
+        "B2": "INFERNO_FRAGMENT:9",
         "B3": "",
-        "C1": "INFERNO_FRAGMENT:8",
+        "C1": "MOLTEN_POWDER:64",
         "C2": "HEARTFIRE_DAGGER:1",
-        "C3": "INFERNO_FRAGMENT:8",
+        "C3": "MOLTEN_POWDER:64",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_HEARTFIRE_DAGGER"
@@ -92560,19 +92687,21 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Deathripper_Dagger"
+    ],
     "recipes": [
       {
         "A1": "",
-        "A2": "MOLTEN_POWDER:32",
+        "A2": "INFERNO_FRAGMENT:9",
         "A3": "",
         "B1": "",
-        "B2": "INFERNO_VERTEX:8",
+        "B2": "INFERNO_FRAGMENT:9",
         "B3": "",
-        "C1": "INFERNO_FRAGMENT:8",
+        "C1": "MOLTEN_POWDER:64",
         "C2": "HEARTMAW_DAGGER:1",
-        "C3": "INFERNO_FRAGMENT:8",
+        "C3": "MOLTEN_POWDER:64",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_HEARTMAW_DAGGER"
@@ -92828,8 +92957,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Mosquito_Shortbow"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -92886,19 +93017,21 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pooch_Sword"
+    ],
     "recipes": [
       {
         "A1": "",
-        "A2": "SVEN_FRAGMENT:8",
+        "A2": "SVEN_FRAGMENT:9",
         "A3": "",
         "B1": "",
-        "B2": "SVEN_FRAGMENT:8",
+        "B2": "SVEN_FRAGMENT:9",
         "B3": "",
-        "C1": "GOLDEN_TOOTH:12",
+        "C1": "GOLDEN_TOOTH:64",
         "C2": "POOCH_SWORD:1",
-        "C3": "GOLDEN_TOOTH:12",
+        "C3": "GOLDEN_TOOTH:64",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_POOCH_SWORD"
@@ -92941,8 +93074,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Primordial_Boots"
+    ],
     "recipes": [
       {
         "A1": "TARANTULA_FRAGMENT:2",
@@ -92996,8 +93131,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Primordial_Chestplate"
+    ],
     "recipes": [
       {
         "A1": "TARANTULA_FRAGMENT:2",
@@ -93050,8 +93187,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Primordial_Helmet"
+    ],
     "recipes": [
       {
         "A1": "TARANTULA_FRAGMENT:2",
@@ -93104,8 +93243,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Primordial_Leggings"
+    ],
     "recipes": [
       {
         "A1": "TARANTULA_FRAGMENT:2",
@@ -93162,8 +93303,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Reaper_Boots"
+    ],
     "recipes": [
       {
         "A1": "REVENANT_FRAGMENT:2",
@@ -93220,8 +93363,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Reaper_Chestplate"
+    ],
     "recipes": [
       {
         "A1": "REVENANT_FRAGMENT:2",
@@ -93278,8 +93423,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Reaper_Leggings"
+    ],
     "recipes": [
       {
         "A1": "REVENANT_FRAGMENT:2",
@@ -93326,8 +93473,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Reaper_Mask"
+    ],
     "recipes": [
       {
         "A1": "REVENANT_FRAGMENT:2",
@@ -93737,8 +93886,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sting"
+    ],
     "recipes": [
       {
         "A1": "TARANTULA_SILK:32",
@@ -93842,8 +93993,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Terminator"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -93890,8 +94043,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/The_Primordial"
+    ],
     "recipes": [
       {
         "A1": "TARANTULA_FRAGMENT:4",
@@ -93979,18 +94134,20 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Vengeful_Monarch_Necklace"
+    ],
     "recipes": [
       {
-        "A1": "ENCHANTED_GOLD_BLOCK:32",
+        "A1": "SVEN_FRAGMENT:10",
         "A2": "",
-        "A3": "ENCHANTED_GOLD_BLOCK:32",
-        "B1": "SVEN_FRAGMENT:8",
-        "B2": "VENGEFUL_MONARCH_GLOVES:1",
-        "B3": "SVEN_FRAGMENT:8",
+        "A3": "SVEN_FRAGMENT:10",
+        "B1": "GOLDEN_TOOTH:64",
+        "B2": "",
+        "B3": "GOLDEN_TOOTH:64",
         "C1": "",
-        "C2": "SVEN_FRAGMENT:8",
+        "C2": "VENGEFUL_MONARCH_GLOVES:1",
         "C3": "",
         "type": "crafting",
         "count": 1,
@@ -94063,8 +94220,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Warden_Helmet"
+    ],
     "recipes": [
       {
         "A1": "REVENANT_FRAGMENT:10",
@@ -94117,19 +94276,21 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Boots"
+    ],
     "recipes": [
       {
-        "A1": "SVEN_FRAGMENT:2",
-        "A2": "FIGSTONE:4",
-        "A3": "SVEN_FRAGMENT:2",
-        "B1": "SVEN_FRAGMENT:2",
+        "A1": "SVEN_FRAGMENT:1",
+        "A2": "GOLDEN_TOOTH:8",
+        "A3": "SVEN_FRAGMENT:1",
+        "B1": "GOLDEN_TOOTH:8",
         "B2": "WOLFHOUND_BOOTS:1",
-        "B3": "SVEN_FRAGMENT:2",
-        "C1": "SVEN_FRAGMENT:2",
-        "C2": "FIGSTONE:4",
-        "C3": "SVEN_FRAGMENT:2",
+        "B3": "GOLDEN_TOOTH:8",
+        "C1": "SVEN_FRAGMENT:1",
+        "C2": "GOLDEN_TOOTH:8",
+        "C3": "SVEN_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_WOLFHOUND_BOOTS"
@@ -94171,19 +94332,21 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Chestplate"
+    ],
     "recipes": [
       {
-        "A1": "SVEN_FRAGMENT:2",
-        "A2": "FIGSTONE:4",
-        "A3": "SVEN_FRAGMENT:2",
-        "B1": "SVEN_FRAGMENT:2",
+        "A1": "SVEN_FRAGMENT:1",
+        "A2": "GOLDEN_TOOTH:8",
+        "A3": "SVEN_FRAGMENT:1",
+        "B1": "GOLDEN_TOOTH:8",
         "B2": "WOLFHOUND_CHESTPLATE:1",
-        "B3": "SVEN_FRAGMENT:2",
-        "C1": "SVEN_FRAGMENT:2",
-        "C2": "FIGSTONE:4",
-        "C3": "SVEN_FRAGMENT:2",
+        "B3": "GOLDEN_TOOTH:8",
+        "C1": "SVEN_FRAGMENT:1",
+        "C2": "GOLDEN_TOOTH:8",
+        "C3": "SVEN_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_WOLFHOUND_CHESTPLATE"
@@ -94225,19 +94388,21 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Helmet"
+    ],
     "recipes": [
       {
-        "A1": "SVEN_FRAGMENT:2",
-        "A2": "FIGSTONE:4",
-        "A3": "SVEN_FRAGMENT:2",
-        "B1": "SVEN_FRAGMENT:2",
+        "A1": "SVEN_FRAGMENT:1",
+        "A2": "GOLDEN_TOOTH:8",
+        "A3": "SVEN_FRAGMENT:1",
+        "B1": "GOLDEN_TOOTH:8",
         "B2": "WOLFHOUND_HELMET:1",
-        "B3": "SVEN_FRAGMENT:2",
-        "C1": "SVEN_FRAGMENT:2",
-        "C2": "FIGSTONE:4",
-        "C3": "SVEN_FRAGMENT:2",
+        "B3": "GOLDEN_TOOTH:8",
+        "C1": "SVEN_FRAGMENT:1",
+        "C2": "GOLDEN_TOOTH:8",
+        "C3": "SVEN_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_WOLFHOUND_HELMET"
@@ -94279,19 +94444,21 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Leggings"
+    ],
     "recipes": [
       {
-        "A1": "SVEN_FRAGMENT:2",
-        "A2": "FIGSTONE:4",
-        "A3": "SVEN_FRAGMENT:2",
-        "B1": "SVEN_FRAGMENT:2",
+        "A1": "SVEN_FRAGMENT:1",
+        "A2": "GOLDEN_TOOTH:8",
+        "A3": "SVEN_FRAGMENT:1",
+        "B1": "GOLDEN_TOOTH:8",
         "B2": "WOLFHOUND_LEGGINGS:1",
-        "B3": "SVEN_FRAGMENT:2",
-        "C1": "SVEN_FRAGMENT:2",
-        "C2": "FIGSTONE:4",
-        "C3": "SVEN_FRAGMENT:2",
+        "B3": "GOLDEN_TOOTH:8",
+        "C1": "SVEN_FRAGMENT:1",
+        "C2": "GOLDEN_TOOTH:8",
+        "C3": "SVEN_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_WOLFHOUND_LEGGINGS"
@@ -94846,38 +95013,6 @@
       "C1": "",
       "C2": "STICK:1",
       "C3": ""
-    }
-  },
-  "STONE_BRIDGE": {
-    "itemid": "minecraft:egg",
-    "displayname": "§fStone Platform",
-    "nbttag": "{ExtraAttributes:{id:\"STONE_BRIDGE\"},HideFlags:254,ItemModel:\"minecraft:egg\",display:{Lore:[0:\"§7Creates a stone platform in the air\",1:\"§7after traveling 10 blocks. Perfect\",2:\"§7for building below your island!\",3:\"\",4:\"§f§lCOMMON\"],Name:\"§fStone Platform\"}}",
-    "damage": 0,
-    "lore": [
-      "§7Creates a stone platform in the air",
-      "§7after traveling 10 blocks. Perfect",
-      "§7for building below your island!",
-      "",
-      "§f§lCOMMON"
-    ],
-    "internalname": "STONE_BRIDGE",
-    "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Cobblestone II",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Stone_Platform"
-    ],
-    "recipe": {
-      "A1": "SMOOTH_BRICK:8",
-      "A2": "SMOOTH_BRICK:8",
-      "A3": "SMOOTH_BRICK:8",
-      "B1": "SMOOTH_BRICK:8",
-      "B2": "EGG:1",
-      "B3": "SMOOTH_BRICK:8",
-      "C1": "SMOOTH_BRICK:8",
-      "C2": "SMOOTH_BRICK:8",
-      "C3": "SMOOTH_BRICK:8"
     }
   },
   "STONE_BUTTON": {
@@ -97035,10 +97170,12 @@
     ],
     "internalname": "SVEN_GENERATOR_1",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 4",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "WOLF_TOOTH:10",
@@ -97077,8 +97214,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "GOLDEN_TOOTH:32",
@@ -97117,8 +97256,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "GOLDEN_TOOTH:64",
@@ -97157,8 +97298,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -97197,8 +97340,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "WOLF_TOOTH:20",
@@ -97237,8 +97382,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "WOLF_TOOTH:40",
@@ -97277,8 +97424,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "WOLF_TOOTH:64",
@@ -97317,8 +97466,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "GOLDEN_TOOTH:1",
@@ -97357,8 +97508,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "GOLDEN_TOOTH:2",
@@ -97397,8 +97550,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "GOLDEN_TOOTH:4",
@@ -97437,8 +97592,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "GOLDEN_TOOTH:8",
@@ -97477,8 +97634,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    ],
     "recipes": [
       {
         "A1": "GOLDEN_TOOTH:16",
@@ -101251,8 +101410,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Emerald VI",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Trade_Token"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_EMERALD:4",
@@ -101606,9 +101767,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_1",
     "clickcommand": "",
     "crafttext": "Requires: Tropical Fish I",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-2:8",
@@ -101646,9 +101809,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_10",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_CLOWNFISH:64",
@@ -101686,9 +101851,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_11",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COOKED_TROPICAL_FISH:1",
@@ -101726,9 +101893,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_2",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-2:16",
@@ -101766,9 +101935,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_3",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-2:32",
@@ -101806,9 +101977,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_4",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "RAW_FISH-2:64",
@@ -101846,9 +102019,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_5",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_CLOWNFISH:1",
@@ -101886,9 +102061,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_6",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_CLOWNFISH:4",
@@ -101926,9 +102103,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_7",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_CLOWNFISH:8",
@@ -101966,9 +102145,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_8",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_CLOWNFISH:16",
@@ -102006,9 +102187,11 @@
     "internalname": "TROPICAL_FISH_GENERATOR_9",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_CLOWNFISH:32",
@@ -102746,8 +102929,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Lily Pad V",
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Hook"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -104000,10 +104185,12 @@
     ],
     "internalname": "VENGEFUL_MONARCH_GLOVES",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 8",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Vengeful_Monarch_Necklace"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_GOLD_BLOCK:64",
@@ -105326,8 +105513,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Copper Ingot VIII",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Weathered_Pocket_Lightning_Rod"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_COPPER_BLOCK:2",
@@ -106806,10 +106995,12 @@
     ],
     "internalname": "WOLFHOUND_BOOTS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 7",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Boots"
+    ],
     "recipes": [
       {
         "A1": "FIGSTONE:32",
@@ -106860,10 +107051,12 @@
     ],
     "internalname": "WOLFHOUND_CHESTPLATE",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 7",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Chestplate"
+    ],
     "recipes": [
       {
         "A1": "FIGSTONE:32",
@@ -106914,10 +107107,12 @@
     ],
     "internalname": "WOLFHOUND_HELMET",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 7",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Helmet"
+    ],
     "recipes": [
       {
         "A1": "FIGSTONE:32",
@@ -106968,10 +107163,12 @@
     ],
     "internalname": "WOLFHOUND_LEGGINGS",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 7",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Leggings"
+    ],
     "recipes": [
       {
         "A1": "FIGSTONE:32",
@@ -107007,8 +107204,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Wolf_Artifact"
+    ],
     "recipes": [
       {
         "A1": "ENCHANTED_BONE_BLOCK:1",
@@ -107048,10 +107247,12 @@
     ],
     "internalname": "WOLF_REPELLENT",
     "clickcommand": "",
-    "crafttext": "",
+    "crafttext": "Requires: Wolf Slayer 6",
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Wolf_Repellent"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -107425,13 +107626,13 @@
   "WOOD_PICKAXE": {
     "itemid": "minecraft:wooden_pickaxe",
     "displayname": "§fWooden Pickaxe",
-    "nbttag": "{ExtraAttributes:{id:\"WOOD_PICKAXE\"},HideFlags:254,ItemModel:\"minecraft:wooden_pickaxe\",display:{Lore:[0:\"§8Breaking Power 1\",1:\"\",2:\"§7Damage: §c+15\",3:\"§7Mining Speed: §6+70\",4:\"\",5:\"§8This item can be reforged!\",6:\"§f§lCOMMON PICKAXE\"],Name:\"§fWooden Pickaxe\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"WOOD_PICKAXE\"},HideFlags:254,ItemModel:\"minecraft:wooden_pickaxe\",display:{Lore:[0:\"§8Breaking Power 1\",1:\"\",2:\"§7Damage: §c+15\",3:\"§7Mining Speed: §6+25\",4:\"\",5:\"§8This item can be reforged!\",6:\"§f§lCOMMON PICKAXE\"],Name:\"§fWooden Pickaxe\"}}",
     "damage": 0,
     "lore": [
       "§8Breaking Power 1",
       "",
       "§7Damage: §c+15",
-      "§7Mining Speed: §6+70",
+      "§7Mining Speed: §6+25",
       "",
       "§8This item can be reforged!",
       "§f§lCOMMON PICKAXE"
