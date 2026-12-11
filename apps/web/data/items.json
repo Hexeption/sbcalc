@@ -4872,15 +4872,11 @@
   "ANGLER_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§fAngler Belt",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_belt\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Depth Champion (0/8)\",4:\"§7Reduces the damage taken from §3Sea\",5:\"§3Creatures §7by §a3%§7.\",6:\"\",7:\"§8Tiered Bonus: Deepness Within (0/4)\",8:\"§7Gain §c6❤ §7per Fishing level.\",9:\"§7Fishing: §eLevel 0\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§f§lCOMMON BELT\"],Name:\"§fAngler Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_belt\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel 0\",6:\"\",7:\"§eRight-click to equip!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§f§lCOMMON BELT\"],Name:\"§fAngler Belt\"}}",
     "damage": 0,
     "lore": [
       "§7Fishing Speed: §b+1",
       "§7Sea Creature Chance: §3+0.5%",
-      "",
-      "§8Tiered Bonus: Depth Champion (0/8)",
-      "§7Reduces the damage taken from §3Sea",
-      "§3Creatures §7by §a3%§7.",
       "",
       "§8Tiered Bonus: Deepness Within (0/4)",
       "§7Gain §c6❤ §7per Fishing level.",
@@ -4903,15 +4899,11 @@
   "ANGLER_BOOTS": {
     "itemid": "minecraft:leather_boots",
     "displayname": "§fAngler Boots",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BOOTS\"},HideFlags:254,ItemModel:\"minecraft:leather_boots\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+15\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Depth Champion (0/8)\",4:\"§7Reduces the damage taken from §3Sea\",5:\"§3Creatures §7by §a3%§7.\",6:\"\",7:\"§8Tiered Bonus: Deepness Within (0/4)\",8:\"§7Gain §c6❤ §7per Fishing level.\",9:\"§7Fishing: §eLevel §k00\",10:\"\",11:\"§8This item can be reforged!\",12:\"§f§lCOMMON BOOTS\"],Name:\"§fAngler Boots\",color:720975}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BOOTS\"},HideFlags:254,ItemModel:\"minecraft:leather_boots\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+15\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel §k00\",6:\"\",7:\"§8This item can be reforged!\",8:\"§f§lCOMMON BOOTS\"],Name:\"§fAngler Boots\",color:720975}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+15",
       "§7Sea Creature Chance: §3+1%",
-      "",
-      "§8Tiered Bonus: Depth Champion (0/8)",
-      "§7Reduces the damage taken from §3Sea",
-      "§3Creatures §7by §a3%§7.",
       "",
       "§8Tiered Bonus: Deepness Within (0/4)",
       "§7Gain §c6❤ §7per Fishing level.",
@@ -4932,15 +4924,11 @@
   "ANGLER_BRACELET": {
     "itemid": "minecraft:paper",
     "displayname": "§fAngler Bracelet",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BRACELET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_bracelet\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Depth Champion (0/8)\",4:\"§7Reduces the damage taken from §3Sea\",5:\"§3Creatures §7by §a3%§7.\",6:\"\",7:\"§8Tiered Bonus: Deepness Within (0/4)\",8:\"§7Gain §c6❤ §7per Fishing level.\",9:\"§7Fishing: §eLevel 0\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§f§lCOMMON BRACELET\"],Name:\"§fAngler Bracelet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BRACELET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_bracelet\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel 0\",6:\"\",7:\"§eRight-click to equip!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§f§lCOMMON BRACELET\"],Name:\"§fAngler Bracelet\"}}",
     "damage": 0,
     "lore": [
       "§7Fishing Speed: §b+1",
       "§7Sea Creature Chance: §3+0.5%",
-      "",
-      "§8Tiered Bonus: Depth Champion (0/8)",
-      "§7Reduces the damage taken from §3Sea",
-      "§3Creatures §7by §a3%§7.",
       "",
       "§8Tiered Bonus: Deepness Within (0/4)",
       "§7Gain §c6❤ §7per Fishing level.",
@@ -4963,15 +4951,11 @@
   "ANGLER_CHESTPLATE": {
     "itemid": "minecraft:leather_chestplate",
     "displayname": "§fAngler Chestplate",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_CHESTPLATE\"},HideFlags:254,ItemModel:\"minecraft:leather_chestplate\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+40\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Depth Champion (0/8)\",4:\"§7Reduces the damage taken from §3Sea\",5:\"§3Creatures §7by §a3%§7.\",6:\"\",7:\"§8Tiered Bonus: Deepness Within (0/4)\",8:\"§7Gain §c6❤ §7per Fishing level.\",9:\"§7Fishing: §eLevel §k00\",10:\"\",11:\"§8This item can be reforged!\",12:\"§f§lCOMMON CHESTPLATE\"],Name:\"§fAngler Chestplate\",color:720975}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_CHESTPLATE\"},HideFlags:254,ItemModel:\"minecraft:leather_chestplate\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+40\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel §k00\",6:\"\",7:\"§8This item can be reforged!\",8:\"§f§lCOMMON CHESTPLATE\"],Name:\"§fAngler Chestplate\",color:720975}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+40",
       "§7Sea Creature Chance: §3+1%",
-      "",
-      "§8Tiered Bonus: Depth Champion (0/8)",
-      "§7Reduces the damage taken from §3Sea",
-      "§3Creatures §7by §a3%§7.",
       "",
       "§8Tiered Bonus: Deepness Within (0/4)",
       "§7Gain §c6❤ §7per Fishing level.",
@@ -4992,15 +4976,11 @@
   "ANGLER_CLOAK": {
     "itemid": "minecraft:paper",
     "displayname": "§fAngler Cloak",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_cloak\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Depth Champion (0/8)\",4:\"§7Reduces the damage taken from §3Sea\",5:\"§3Creatures §7by §a3%§7.\",6:\"\",7:\"§8Tiered Bonus: Deepness Within (0/4)\",8:\"§7Gain §c6❤ §7per Fishing level.\",9:\"§7Fishing: §eLevel 0\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§f§lCOMMON CLOAK\"],Name:\"§fAngler Cloak\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_cloak\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel 0\",6:\"\",7:\"§eRight-click to equip!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§f§lCOMMON CLOAK\"],Name:\"§fAngler Cloak\"}}",
     "damage": 0,
     "lore": [
       "§7Fishing Speed: §b+1",
       "§7Sea Creature Chance: §3+0.5%",
-      "",
-      "§8Tiered Bonus: Depth Champion (0/8)",
-      "§7Reduces the damage taken from §3Sea",
-      "§3Creatures §7by §a3%§7.",
       "",
       "§8Tiered Bonus: Deepness Within (0/4)",
       "§7Gain §c6❤ §7per Fishing level.",
@@ -5049,15 +5029,11 @@
   "ANGLER_HELMET": {
     "itemid": "minecraft:diamond_helmet",
     "displayname": "§fAngler Helmet",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_HELMET\"},HideFlags:254,ItemModel:\"minecraft:diamond_helmet\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+20\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Depth Champion (0/8)\",4:\"§7Reduces the damage taken from §3Sea\",5:\"§3Creatures §7by §a3%§7.\",6:\"\",7:\"§8Tiered Bonus: Deepness Within (0/4)\",8:\"§7Gain §c6❤ §7per Fishing level.\",9:\"§7Fishing: §eLevel §e§k00\",10:\"\",11:\"§8This item can be reforged!\",12:\"§f§lCOMMON HELMET\"],Name:\"§fAngler Helmet\"},ench:[]}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_HELMET\"},HideFlags:254,ItemModel:\"minecraft:diamond_helmet\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+20\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel §e§k00\",6:\"\",7:\"§8This item can be reforged!\",8:\"§f§lCOMMON HELMET\"],Name:\"§fAngler Helmet\"},ench:[]}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+20",
       "§7Sea Creature Chance: §3+1%",
-      "",
-      "§8Tiered Bonus: Depth Champion (0/8)",
-      "§7Reduces the damage taken from §3Sea",
-      "§3Creatures §7by §a3%§7.",
       "",
       "§8Tiered Bonus: Deepness Within (0/4)",
       "§7Gain §c6❤ §7per Fishing level.",
@@ -5078,15 +5054,11 @@
   "ANGLER_LEGGINGS": {
     "itemid": "minecraft:leather_leggings",
     "displayname": "§fAngler Leggings",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:leather_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+30\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Depth Champion (0/8)\",4:\"§7Reduces the damage taken from §3Sea\",5:\"§3Creatures §7by §a3%§7.\",6:\"\",7:\"§8Tiered Bonus: Deepness Within (0/4)\",8:\"§7Gain §c6❤ §7per Fishing level.\",9:\"§7Fishing: §eLevel §k00\",10:\"\",11:\"§8This item can be reforged!\",12:\"§f§lCOMMON LEGGINGS\"],Name:\"§fAngler Leggings\",color:720975}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:leather_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+30\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel §k00\",6:\"\",7:\"§8This item can be reforged!\",8:\"§f§lCOMMON LEGGINGS\"],Name:\"§fAngler Leggings\",color:720975}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+30",
       "§7Sea Creature Chance: §3+1%",
-      "",
-      "§8Tiered Bonus: Depth Champion (0/8)",
-      "§7Reduces the damage taken from §3Sea",
-      "§3Creatures §7by §a3%§7.",
       "",
       "§8Tiered Bonus: Deepness Within (0/4)",
       "§7Gain §c6❤ §7per Fishing level.",
@@ -5172,15 +5144,11 @@
   "ANGLER_NECKLACE": {
     "itemid": "minecraft:paper",
     "displayname": "§fAngler Necklace",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_necklace\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Depth Champion (0/8)\",4:\"§7Reduces the damage taken from §3Sea\",5:\"§3Creatures §7by §a3%§7.\",6:\"\",7:\"§8Tiered Bonus: Deepness Within (0/4)\",8:\"§7Gain §c6❤ §7per Fishing level.\",9:\"§7Fishing: §eLevel 0\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§f§lCOMMON NECKLACE\"],Name:\"§fAngler Necklace\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_necklace\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel 0\",6:\"\",7:\"§eRight-click to equip!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§f§lCOMMON NECKLACE\"],Name:\"§fAngler Necklace\"}}",
     "damage": 0,
     "lore": [
       "§7Fishing Speed: §b+1",
       "§7Sea Creature Chance: §3+0.5%",
-      "",
-      "§8Tiered Bonus: Depth Champion (0/8)",
-      "§7Reduces the damage taken from §3Sea",
-      "§3Creatures §7by §a3%§7.",
       "",
       "§8Tiered Bonus: Deepness Within (0/4)",
       "§7Gain §c6❤ §7per Fishing level.",
@@ -9247,7 +9215,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.0004%"
+            "chance": "0.0008%"
           }
         ]
       }
@@ -19517,7 +19485,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Auto_Recombobulator"
+      "https://hypixelskyblock.minecraft.wiki/w/Auto_Recombobulator_3000"
     ]
   },
   "AUTO_REVIVE_PERK_ITEM": {
@@ -20912,7 +20880,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Captain_Baha"
+      "https://hypixelskyblock.minecraft.wiki/w/Baha"
     ],
     "island": "hub",
     "x": 112,
@@ -21112,8 +21080,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Bal_Pet"
+    ]
   },
   "BAL;1": {
     "itemid": "minecraft:skull",
@@ -21139,8 +21109,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Bal_Pet"
+    ],
     "recipes": [
       {
         "type": "katgrade",
@@ -21182,8 +21154,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Bal_Pet"
+    ],
     "recipes": [
       {
         "type": "katgrade",
@@ -23034,7 +23008,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.0004%"
+            "chance": "0.0008%"
           },
           {
             "id": "ATTRIBUTE_SHARD_WARRIOR;1",
@@ -27423,7 +27397,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           },
           {
             "id": "ATTRIBUTE_SHARD_BLAZING_RESISTANCE;1",
@@ -30003,7 +29977,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.0004%"
+            "chance": "0.0008%"
           },
           {
             "id": "DYE_BONE",
@@ -31410,7 +31384,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           }
         ]
       },
@@ -31438,7 +31412,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           }
         ]
       }
@@ -32233,24 +32207,13 @@
       "§a§lUNCOMMON HELMET"
     ],
     "internalname": "BLOBFISH_HAT",
-    "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Lily Pad II",
+    "clickcommand": "",
+    "crafttext": "",
     "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Blobfish_Hat"
-    ],
-    "recipe": {
-      "A1": "WATER_LILY:1",
-      "A2": "WATER_LILY:1",
-      "A3": "WATER_LILY:1",
-      "B1": "WATER_LILY:1",
-      "B2": "CLAY_BALL:1",
-      "B3": "WATER_LILY:1",
-      "C1": "CLAY_BALL:1",
-      "C2": "CLAY_BALL:1",
-      "C3": "CLAY_BALL:1"
-    }
+    ]
   },
   "BLOBFISH_SILVER": {
     "itemid": "minecraft:paper",
@@ -35526,7 +35489,7 @@
   "BOX_OF_JUNK": {
     "itemid": "minecraft:skull",
     "displayname": "§9Box of Junk",
-    "nbttag": "{ExtraAttributes:{id:\"BOX_OF_JUNK\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"f8df8e8b-e15f-3749-8bde-160cd0742007\",Properties:{textures:[0:{Name:\"textures\",Signature:\"OeaHeUOWZO3d5MwxMHs+mDP1zBAujcWr6AQebctnRDxBzDoFTs60BMEe6HR5xYuyOigCk7gtZTka7SVOMH1MPMx7ElnbobJCMI5T/YS+h3Q68K7uUvPrOWZGJzxlj60SFy7AYvdCXMM+1MYEmV14mTlIuCAZx4ThVP7IAeB2mDNmEBnCdleqqsKLg/xZtrDJjhWZEszAxJPFBA9HxRrGXQbhAtISLKd8qUpL30L15DYaw7AbEyx62m5e1q7gE3QFqTpVFHnf5TQd7VeyXvyjfJ20M3fzOotOpLxwepF4wvmaWBHYaDvQ8NFj/YvnYRmTDH03O8mOCxCNer2KBCEZpjkDYCtZiYNMWL8tyhaFoZoOLZxz9CphocKP9acA+FprOW0WU3Ly27y7Y0z5xqam8UmrKPwTyvGjWRBOAOSiOu2orBmtrJM3mB/Pn3WofIXh9MfE8FbcuYYp5yQ49BGktcUYQTZxOU/z3De0tHAxHHCbGnPL07MLYMqB7uPr5mnOSzG96m+l/6yKzyL2Lwp+MVX0jgvX61inUiqitUIE7ugAV7wfiHX7MXQJHSRjuv/GyAvwIHRuIRB4W7stvP3PVqmN0Kz6Uu+1Brl6zOJ/fOZQr6JqLsugewyDkC+EUXIafbF9OnszAemwHtGwfP/bxeu7bENCuoLOjDGAL+u3Wb8=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MDkwNjQ0NDk1MywKICAicHJvZmlsZUlkIiA6ICIzOWEzOTMzZWE4MjU0OGU3ODQwNzQ1YzBjNGY3MjU2ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJkZW1pbmVjcmFmdGVybG9sIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RjODhiZjA1YTlhODdmMmYyZjQzY2JmYjc4MDE0N2E0YTQ0Y2Y0ZDU1Y2UwMTFmNzdjODFlMDA4ZTJjMDdlZjAiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumable\",1:\"\",2:\"§7Consume this item to unwrap it and\",3:\"§7find some §2Junk§7. Contains a random\",4:\"§7selection of §a5 §7of the following:\",5:\"§7• §aRusty Coin\",6:\"§7• §9Busted Belt Buckle\",7:\"§7• §5Old Leather Boot\",8:\"\",9:\"§8§oFound dumped around the corner by\",10:\"§8§othe raffle box. Unclear if it was\",11:\"§8§ointended to be used as a reward.\",12:\"\",13:\"§eRight-click to consume!\",14:\"\",15:\"§8§l* §8Soulbound §8§l*\",16:\"§9§lRARE\"],Name:\"§9Box of Junk\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"BOX_OF_JUNK\",raffle_win:\"year_500_small_74\",raffle_year:500},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"f8df8e8b-e15f-3749-8bde-160cd0742007\",Properties:{textures:[0:{Name:\"textures\",Signature:\"OeaHeUOWZO3d5MwxMHs+mDP1zBAujcWr6AQebctnRDxBzDoFTs60BMEe6HR5xYuyOigCk7gtZTka7SVOMH1MPMx7ElnbobJCMI5T/YS+h3Q68K7uUvPrOWZGJzxlj60SFy7AYvdCXMM+1MYEmV14mTlIuCAZx4ThVP7IAeB2mDNmEBnCdleqqsKLg/xZtrDJjhWZEszAxJPFBA9HxRrGXQbhAtISLKd8qUpL30L15DYaw7AbEyx62m5e1q7gE3QFqTpVFHnf5TQd7VeyXvyjfJ20M3fzOotOpLxwepF4wvmaWBHYaDvQ8NFj/YvnYRmTDH03O8mOCxCNer2KBCEZpjkDYCtZiYNMWL8tyhaFoZoOLZxz9CphocKP9acA+FprOW0WU3Ly27y7Y0z5xqam8UmrKPwTyvGjWRBOAOSiOu2orBmtrJM3mB/Pn3WofIXh9MfE8FbcuYYp5yQ49BGktcUYQTZxOU/z3De0tHAxHHCbGnPL07MLYMqB7uPr5mnOSzG96m+l/6yKzyL2Lwp+MVX0jgvX61inUiqitUIE7ugAV7wfiHX7MXQJHSRjuv/GyAvwIHRuIRB4W7stvP3PVqmN0Kz6Uu+1Brl6zOJ/fOZQr6JqLsugewyDkC+EUXIafbF9OnszAemwHtGwfP/bxeu7bENCuoLOjDGAL+u3Wb8=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MDkwNjQ0NDk1MywKICAicHJvZmlsZUlkIiA6ICIzOWEzOTMzZWE4MjU0OGU3ODQwNzQ1YzBjNGY3MjU2ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJkZW1pbmVjcmFmdGVybG9sIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RjODhiZjA1YTlhODdmMmYyZjQzY2JmYjc4MDE0N2E0YTQ0Y2Y0ZDU1Y2UwMTFmNzdjODFlMDA4ZTJjMDdlZjAiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumable\",1:\"\",2:\"§7Consume this item to unwrap it and\",3:\"§7find some §2Junk§7. Contains a random\",4:\"§7selection of §a5 §7of the following:\",5:\"§7• §aRusty Coin\",6:\"§7• §5Old Leather Boot\",7:\"§7• §9Busted Belt Buckle\",8:\"\",9:\"§eRight-click to consume!\",10:\"\",11:\"§8§l* §8Soulbound §8§l*\",12:\"§9§lRARE\"],Name:\"§9Box of Junk\"}}",
     "damage": 3,
     "lore": [
       "§8Consumable",
@@ -35535,12 +35498,8 @@
       "§7find some §2Junk§7. Contains a random",
       "§7selection of §a5 §7of the following:",
       "§7• §aRusty Coin",
-      "§7• §9Busted Belt Buckle",
       "§7• §5Old Leather Boot",
-      "",
-      "§8§oFound dumped around the corner by",
-      "§8§othe raffle box. Unclear if it was",
-      "§8§ointended to be used as a reward.",
+      "§7• §9Busted Belt Buckle",
       "",
       "§eRight-click to consume!",
       "",
@@ -35550,7 +35509,7 @@
     "internalname": "BOX_OF_JUNK",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Box_of_Junk"
@@ -36963,7 +36922,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Budget_Hopper"
+      "https://hypixelskyblock.minecraft.wiki/w/Golden_Hopper"
     ],
     "recipes": [
       {
@@ -37760,21 +37719,21 @@
   "BULVAR_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Bulvar (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"f0b1b524-c57a-5ef8-a999-19e185013bd7\",Properties:{textures:[0:{Value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEzY2YwY2E3OWEzNjExYjhlMDVmZTllMjY0ZmIyYmY4ZDI3ZTQ2NGRjMTJkYzZlOTVkZDBhZTBjMzM1YTU2MSJ9fX0=\"}]}},display:{Lore:[0:\"\"],Name:\"§9Bulvar (NPC)\"},ExtraAttributes:{id:\"BULVAR_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"BULVAR_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"d58e4bf9-5653-21eb-b02e-0c160e0b3a96\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEzY2YwY2E3OWEzNjExYjhlMDVmZTllMjY0ZmIyYmY4ZDI3ZTQ2NGRjMTJkYzZlOTVkZDBhZTBjMzM1YTU2MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkNThlNGJmOTU2NTMyMWViYjAyZTBjMTYwZTBiM2E5NiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTEwNzk1NTA1fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Bulvar (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "BULVAR_NPC",
     "clickcommand": "viewrecipe",
-    "modver": "2.1.0-REL",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Bulvar"
     ],
-    "crafttext": "",
     "x": -16,
-    "y": 203,
+    "y": 201,
     "z": -99,
     "island": "mining_3",
     "recipes": [
@@ -37795,6 +37754,15 @@
           "OBSIDIAN_GENERATOR_11"
         ],
         "result": "OBSIDIAN_GENERATOR_12"
+      },
+      {
+        "type": "npc_shop",
+        "cost": [
+          "SKYBLOCK_COIN:2000000",
+          "ENCHANTED_COPPER_BLOCK:16",
+          "COPPER_GENERATOR_11"
+        ],
+        "result": "COPPER_GENERATOR_12"
       },
       {
         "type": "npc_shop",
@@ -49150,7 +49118,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.0004%"
+            "chance": "0.0008%"
           },
           {
             "id": "ATTRIBUTE_SHARD_MAGIC_FIND;1",
@@ -54039,7 +54007,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Copper_Artifact"
+      "https://hypixelskyblock.minecraft.wiki/w/Brass_Artifact"
     ]
   },
   "COPPER_AXE": {
@@ -55070,7 +55038,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Copper_Ring"
+      "https://hypixelskyblock.minecraft.wiki/w/Brass_Ring"
     ]
   },
   "COPPER_SPADE": {
@@ -55164,7 +55132,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Copper_Talisman"
+      "https://hypixelskyblock.minecraft.wiki/w/Brass_Talisman"
     ]
   },
   "CORALOT_CREATURE": {
@@ -61109,7 +61077,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Dark_Bait"
+      "https://hypixelskyblock.minecraft.wiki/w/Epic_Bait"
     ]
   },
   "DARK_CACAO_TRUFFLE": {
@@ -65785,7 +65753,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Dirt_Bottle"
+      "https://hypixelskyblock.minecraft.wiki/w/Bottle_of_Sand"
     ],
     "recipes": [
       {
@@ -66789,7 +66757,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00004%"
+            "chance": "0.00008%"
           },
           {
             "id": "ATTRIBUTE_SHARD_GHASTLY_DISTRACTION;1",
@@ -74585,7 +74553,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Boots"
+      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Boots"
     ],
     "recipes": [
       {
@@ -74624,7 +74592,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Chestplate"
+      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Chestplate"
     ],
     "recipes": [
       {
@@ -74663,7 +74631,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Helmet"
+      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Helmet"
     ],
     "recipes": [
       {
@@ -74702,7 +74670,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Leggings"
+      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Leggings"
     ],
     "recipes": [
       {
@@ -76889,7 +76857,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Clay_Block"
+      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Clay"
     ],
     "recipe": {
       "A1": "",
@@ -78569,7 +78537,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Hopper"
+      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Golden_Hopper"
     ],
     "recipes": [
       {
@@ -82807,7 +82775,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.00003%"
+            "chance": "0.00006%"
           }
         ]
       },
@@ -82827,7 +82795,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           }
         ]
       }
@@ -84217,7 +84185,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/End_Stone_Rose"
+      "https://hypixelskyblock.minecraft.wiki/w/Wilted_Rose"
     ]
   },
   "END_BARN_SKIN": {
@@ -84499,7 +84467,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.003%"
+            "chance": "0.006%"
           },
           {
             "id": "ATTRIBUTE_SHARD_FORTITUDE;1",
@@ -98748,7 +98716,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           },
           {
             "id": "ATTRIBUTE_SHARD_ARACHNO;1",
@@ -98930,7 +98898,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           },
           {
             "id": "ATTRIBUTE_SHARD_BLAZING;1",
@@ -101214,8 +101182,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Flying_Fish_Pet"
+    ]
   },
   "FLYING_FISH;1": {
     "itemid": "minecraft:skull",
@@ -101240,8 +101210,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Flying_Fish_Pet"
+    ],
     "recipes": [
       {
         "type": "katgrade",
@@ -101631,7 +101603,7 @@
         "A1": "GOLD_INGOT:8",
         "A2": "GOLD_INGOT:8",
         "A3": "GOLD_INGOT:8",
-        "B1": "GOLD_INGOT:81",
+        "B1": "GOLD_INGOT:8",
         "B2": "GOLEMHEART:1",
         "B3": "GOLD_INGOT:8",
         "C1": "GOLD_INGOT:8",
@@ -107398,7 +107370,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion_XII_Upgrade_Stone"
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion_XII_Upgrade_Stone"
     ]
   },
   "GENERATOR_UPGRADE_STONE_JUNGLE_12": {
@@ -108222,7 +108194,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00004%"
+            "chance": "0.00008%"
           }
         ]
       }
@@ -108546,8 +108518,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Ghoul_Pet"
+    ]
   },
   "GHOUL;3": {
     "itemid": "minecraft:skull",
@@ -115896,10 +115870,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Gold_Gift_Talisman"
     ]
   },
-  "GOLD_GOLEM;8": {
+  "GOLD_GOLEM;7": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §cGold Golem",
-    "nbttag": "{ExtraAttributes:{id:\"GOLD_GOLEM;8\",petInfo:\"{\\\"type\\\":\\\"GOLD_GOLEM\\\",\\\"tier\\\":\\\"SPECIAL\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7abde39b-0a4e-3466-aed2-3303a67d9515\",Properties:{textures:[0:{Name:\"textures\",Signature:\"ioH0raIr2rY+B7+D8EYh4g4nPWW8t64Z0Qg/KAZCMkrH0Ga3UMT8m4Xv9MviNWDLM/fS/4PSSncWm0yzLVZtrC8gBNOmixK+aK6CR+N73bpAl36GfSZMzgXHthtk6JlNFD2ZYj/7hkz/Ifzxo/q15cMIutx8xKcnnJGQPtdC+4m2sEnOYiwX6qTvo1yICYv7Dj42x/w58QwQiR/v84aySemPIE7kNLIjgwI0Rq5EiP2EvtdaTaacJ642h/2nv9s8aRWGbVxk54+VIqmpCifHkXaFNIVYtzm8wLEz81zXUnjI9xI3YzLARfTSNDP3nshbIibgkZIpL/E96N+mL6Yn9zcY4rkqaPW6kojHrHPtxupguynKE7CSS+HDQNfF1SOqh9KRebSL+4ENWG0ddiD2dWB5LEv68u4Xs2QznNqmsGLlFWNlPyEw92DHPLoesCwIcWVfasA4AR1DItujGedrrNemRJzGCdSwIkf2S9cqt4RWU/q8Xm4STsn8ryZvAi/D/ZaWum9FLW+mwSwHgNbqo804BEZoSOdFFi84/9xSxD+6piKLlmVR5cfmfcP4Yp1QZCNTdwyXfY5qOwYBWR0e01j3a9gQMyVN4sd1b909vq3GpsSPj4Gl8fSbR1kDpTRreLFhIeyhRlpwePRMJkHEXTlTziuTRxpe9PvNwwtmbr8=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjI2MTQ1MDY3MywKICAicHJvZmlsZUlkIiA6ICI0YWU5MTM5MzZhOGU0MWU0YWNlMTYyYjI4YmM0MzMwMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ6ZXJ2YXRpb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzUwZjJlNmE2NDNhOWU1ZTU5ZDY5ZDAyYTE5MjEzYTA2MzUwODA5ZDc0MDNmNmI5MDg3YzExNmZjYmUyMTFjIgogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Mining Pet\",1:\"\",2:\"§7Trophy Chance: §6+{TROPHY_CHANCE}%\",3:\"§7Treasure Chance: §6+{TREASURE_CHANCE}%\",4:\"§7Mining Speed: §6+{MINING_SPEED}\",5:\"§7Mining Fortune: §6+{MINING_FORTUNE}\",6:\"§7Foraging Fortune: §6+{FORAGING_FORTUNE}\",7:\"§7Farming Fortune: §6+{FARMING_FORTUNE}\",8:\"\",9:\"§6Coin Forge\",10:\"§7Earn §6+{0} Coins §7every minute.\",11:\"\",12:\"§6Bragging Rights\",13:\"§7Allows you to say: \\\"No, I'm not going\",14:\"§7to tell you how I got my §cGold Golem\",15:\"§cPet§7.\\\" and \\\"As far as I'm aware I'm\",16:\"§7the only one in the entirety of\",17:\"§aSkyBlock §7with a §cGold Golem Pet§7, and I\",18:\"§7would quite like to keep that\",19:\"§7distinction.\\\" in chat.\",20:\"\",21:\"§6Golem Whisperer\",22:\"§7Allows you to speak to §cCopper§7, §fIron§7,\",23:\"§7and §6Gold Golems §7by right-clicking\",24:\"§7them.\",25:\"\",26:\"§eRight-click to add this pet to your pet menu!\",27:\"\",28:\"§8§l* §8Soulbound §8§l*\",29:\"§c§lSPECIAL PET\"],Name:\"§7[Lvl {LVL}] §cGold Golem\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GOLD_GOLEM;7\",petInfo:\"{\\\"type\\\":\\\"GOLD_GOLEM\\\",\\\"tier\\\":\\\"SPECIAL\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7abde39b-0a4e-3466-aed2-3303a67d9515\",Properties:{textures:[0:{Name:\"textures\",Signature:\"ioH0raIr2rY+B7+D8EYh4g4nPWW8t64Z0Qg/KAZCMkrH0Ga3UMT8m4Xv9MviNWDLM/fS/4PSSncWm0yzLVZtrC8gBNOmixK+aK6CR+N73bpAl36GfSZMzgXHthtk6JlNFD2ZYj/7hkz/Ifzxo/q15cMIutx8xKcnnJGQPtdC+4m2sEnOYiwX6qTvo1yICYv7Dj42x/w58QwQiR/v84aySemPIE7kNLIjgwI0Rq5EiP2EvtdaTaacJ642h/2nv9s8aRWGbVxk54+VIqmpCifHkXaFNIVYtzm8wLEz81zXUnjI9xI3YzLARfTSNDP3nshbIibgkZIpL/E96N+mL6Yn9zcY4rkqaPW6kojHrHPtxupguynKE7CSS+HDQNfF1SOqh9KRebSL+4ENWG0ddiD2dWB5LEv68u4Xs2QznNqmsGLlFWNlPyEw92DHPLoesCwIcWVfasA4AR1DItujGedrrNemRJzGCdSwIkf2S9cqt4RWU/q8Xm4STsn8ryZvAi/D/ZaWum9FLW+mwSwHgNbqo804BEZoSOdFFi84/9xSxD+6piKLlmVR5cfmfcP4Yp1QZCNTdwyXfY5qOwYBWR0e01j3a9gQMyVN4sd1b909vq3GpsSPj4Gl8fSbR1kDpTRreLFhIeyhRlpwePRMJkHEXTlTziuTRxpe9PvNwwtmbr8=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjI2MTQ1MDY3MywKICAicHJvZmlsZUlkIiA6ICI0YWU5MTM5MzZhOGU0MWU0YWNlMTYyYjI4YmM0MzMwMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ6ZXJ2YXRpb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzUwZjJlNmE2NDNhOWU1ZTU5ZDY5ZDAyYTE5MjEzYTA2MzUwODA5ZDc0MDNmNmI5MDg3YzExNmZjYmUyMTFjIgogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Mining Pet\",1:\"\",2:\"§7Trophy Chance: §6+{TROPHY_CHANCE}%\",3:\"§7Treasure Chance: §6+{TREASURE_CHANCE}%\",4:\"§7Mining Speed: §6+{MINING_SPEED}\",5:\"§7Mining Fortune: §6+{MINING_FORTUNE}\",6:\"§7Foraging Fortune: §6+{FORAGING_FORTUNE}\",7:\"§7Farming Fortune: §6+{FARMING_FORTUNE}\",8:\"\",9:\"§6Coin Forge\",10:\"§7Earn §6+{0} Coins §7every minute.\",11:\"\",12:\"§6Bragging Rights\",13:\"§7Allows you to say: \\\"No, I'm not going\",14:\"§7to tell you how I got my §cGold Golem\",15:\"§cPet§7.\\\" and \\\"As far as I'm aware I'm\",16:\"§7the only one in the entirety of\",17:\"§aSkyBlock §7with a §cGold Golem Pet§7, and I\",18:\"§7would quite like to keep that\",19:\"§7distinction.\\\" in chat.\",20:\"\",21:\"§6Golem Whisperer\",22:\"§7Allows you to speak to §cCopper§7, §fIron§7,\",23:\"§7and §6Gold Golems §7by right-clicking\",24:\"§7them.\",25:\"\",26:\"§eRight-click to add this pet to your pet menu!\",27:\"\",28:\"§8§l* §8Soulbound §8§l*\",29:\"§c§lSPECIAL PET\"],Name:\"§7[Lvl {LVL}] §cGold Golem\"}}",
     "damage": 3,
     "lore": [
       "§8Mining Pet",
@@ -115933,7 +115907,7 @@
       "§8§l* §8Soulbound §8§l*",
       "§c§lSPECIAL PET"
     ],
-    "internalname": "GOLD_GOLEM;8",
+    "internalname": "GOLD_GOLEM;7",
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
@@ -116798,7 +116772,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Pet"
+      "https://hypixelskyblock.minecraft.wiki/w/Iron_Golem_Pet"
     ],
     "recipes": [
       {
@@ -116846,7 +116820,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Pet"
+      "https://hypixelskyblock.minecraft.wiki/w/Iron_Golem_Pet"
     ],
     "recipes": [
       {
@@ -117017,8 +116991,10 @@
       {
         "type": "npc_shop",
         "cost": [
-          "GOLEMHEART:4.0",
-          "ENCHANTED_COPPER_INGOT:64.0"
+          "GOLEMHEART:3",
+          "COPPER_INGOT:64",
+          "IRON_INGOT:64",
+          "GOLD_INGOT:64"
         ],
         "result": "LANTERN:1"
       },
@@ -117078,7 +117054,7 @@
           "GOLEMHEART",
           "GOLD_INGOT:64"
         ],
-        "result": "GOLD_GOLEM;8"
+        "result": "GOLD_GOLEM;7"
       }
     ]
   },
@@ -117103,7 +117079,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Boots"
+      "https://hypixelskyblock.minecraft.wiki/w/Golem_Boots"
     ],
     "recipes": [
       {
@@ -117143,7 +117119,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Chestplate"
+      "https://hypixelskyblock.minecraft.wiki/w/Golem_Chestplate"
     ],
     "recipes": [
       {
@@ -117183,7 +117159,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Helmet"
+      "https://hypixelskyblock.minecraft.wiki/w/Golem_Helmet"
     ],
     "recipes": [
       {
@@ -117223,7 +117199,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Leggings"
+      "https://hypixelskyblock.minecraft.wiki/w/Golem_Leggings"
     ],
     "recipes": [
       {
@@ -118590,7 +118566,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Crypt_Ghoul"
+      "https://hypixelskyblock.minecraft.wiki/w/Graveyard_Zombie"
     ],
     "recipes": [
       {
@@ -126140,7 +126116,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.0004%"
+            "chance": "0.0008%"
           },
           {
             "id": "ATTRIBUTE_SHARD_MATRIARCH_CUBS;1",
@@ -130834,8 +130810,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Hound_Pet"
+    ],
     "recipes": [
       {
         "type": "katgrade",
@@ -130878,8 +130856,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Hound_Pet"
+    ]
   },
   "HOUND;3": {
     "itemid": "minecraft:skull",
@@ -131746,7 +131726,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hunter_Ring"
+      "https://hypixelskyblock.minecraft.wiki/w/Ethologist_Ring"
     ],
     "recipe": {
       "A1": "GOLDEN_TOOTH:32",
@@ -131782,7 +131762,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hunter_Talisman"
+      "https://hypixelskyblock.minecraft.wiki/w/Ethologist_Talisman"
     ],
     "recipe": {
       "A1": "GOLDEN_TOOTH:8",
@@ -142938,7 +142918,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           },
           {
             "id": "ATTRIBUTE_SHARD_LIFELINE;1",
@@ -145809,7 +145789,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Boots"
+      "https://hypixelskyblock.minecraft.wiki/w/Lapis_Boots"
     ],
     "recipes": [
       {
@@ -146566,7 +146546,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Lapis_Pickaxe"
+      "https://hypixelskyblock.minecraft.wiki/w/Golemheart_Extractor"
     ],
     "recipes": [
       {
@@ -150325,8 +150305,8 @@
   },
   "LIBRARIAN_NPC": {
     "itemid": "minecraft:skull",
-    "displayname": "§9Librarian (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"LIBRARIAN_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c9540683-51e4-3942-ad17-4f2c3f3ae4b7\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgyMmQ4ZTc1MWM4ZjJmZDRjODk0MmM0NGJkYjJmNWNhNGQ4YWU4ZTU3NWVkM2ViMzRjMThhODZlOTNiIn19fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Librarian (NPC)\"}}",
+    "displayname": "§9Master Librarian (NPC)",
+    "nbttag": "{ExtraAttributes:{id:\"LIBRARIAN_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c9540683-51e4-3942-ad17-4f2c3f3ae4b7\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgyMmQ4ZTc1MWM4ZjJmZDRjODk0MmM0NGJkYjJmNWNhNGQ4YWU4ZTU3NWVkM2ViMzRjMThhODZlOTNiIn19fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Master Librarian (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -150337,7 +150317,7 @@
     "modver": "Firmament 44.2.0-dev+mc1.21.11+g36d974dd",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Librarian"
+      "https://hypixelskyblock.minecraft.wiki/w/Master_Librarian"
     ],
     "x": -69,
     "y": 70,
@@ -150792,7 +150772,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Light_Bait"
+      "https://hypixelskyblock.minecraft.wiki/w/Legendary_Bait"
     ]
   },
   "LILY_PAD_GENERATOR_1": {
@@ -154855,13 +154835,6 @@
       {
         "type": "npc_shop",
         "cost": [
-          "SKYBLOCK_COIN:10000"
-        ],
-        "result": "LANTERN:1"
-      },
-      {
-        "type": "npc_shop",
-        "cost": [
           "SKYBLOCK_COIN:100000"
         ],
         "result": "INFINI_TORCH:1"
@@ -156292,7 +156265,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.0004%"
+            "chance": "0.0008%"
           },
           {
             "id": "COUNTER_STRIKE;5",
@@ -157368,7 +157341,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.0004%"
+            "chance": "0.0008%"
           }
         ]
       }
@@ -157877,7 +157850,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           }
         ]
       },
@@ -157908,7 +157881,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           }
         ]
       }
@@ -157972,7 +157945,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           }
         ]
       }
@@ -161259,7 +161232,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.0004%"
+            "chance": "0.0008%"
           },
           {
             "id": "ATTRIBUTE_SHARD_IGNITION;1",
@@ -164574,7 +164547,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00004%"
+            "chance": "0.00008%"
           }
         ]
       }
@@ -165529,7 +165502,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Gold_Mine"
+      "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Golemforge"
     ]
   },
   "MINING_2_PORTAL": {
@@ -165834,7 +165807,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Minnow_Bait"
+      "https://hypixelskyblock.minecraft.wiki/w/Basic_Bait"
     ],
     "recipes": [
       {
@@ -171245,7 +171218,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           }
         ]
       }
@@ -172443,7 +172416,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           }
         ]
       }
@@ -174599,7 +174572,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.00006%"
+            "chance": "0.00012%"
           }
         ]
       }
@@ -177760,7 +177733,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.00003%"
+            "chance": "0.00006%"
           },
           {
             "id": "ATTRIBUTE_SHARD_SPEED;1",
@@ -179363,7 +179336,7 @@
           {
             "id": "DYE_PEARLESCENT",
             "extra": [],
-            "chance": "0.001%"
+            "chance": "0.002%"
           }
         ]
       }
@@ -188248,7 +188221,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Common_Combat_Growth_Boost"
     ]
   },
   "PET_ITEM_COMBAT_SKILL_BOOST_EPIC": {
@@ -188278,7 +188251,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Epic_Combat_Growth_Boost"
     ]
   },
   "PET_ITEM_COMBAT_SKILL_BOOST_RARE": {
@@ -188308,7 +188281,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Rare_Combat_Growth_Boost"
     ]
   },
   "PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON": {
@@ -188338,7 +188311,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Combat_Growth_Boost"
     ]
   },
   "PET_ITEM_EXP_SHARE": {
@@ -188432,7 +188405,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Common_Farming_Growth_Boost"
     ]
   },
   "PET_ITEM_FARMING_SKILL_BOOST_EPIC": {
@@ -188463,7 +188436,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Epic_Farming_Growth_Boost"
     ],
     "recipes": [
       {
@@ -188501,7 +188474,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Rare_Farming_Growth_Boost"
     ]
   },
   "PET_ITEM_FARMING_SKILL_BOOST_UNCOMMON": {
@@ -188532,7 +188505,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Farming_Growth_Boost"
     ]
   },
   "PET_ITEM_FISHING_SKILL_BOOST_COMMON": {
@@ -188562,7 +188535,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Common_Fishing_Growth_Boost"
     ]
   },
   "PET_ITEM_FISHING_SKILL_BOOST_EPIC": {
@@ -188592,7 +188565,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Epic_Fishing_Growth_Boost"
     ]
   },
   "PET_ITEM_FISHING_SKILL_BOOST_RARE": {
@@ -188622,7 +188595,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Rare_Fishing_Growth_Boost"
     ]
   },
   "PET_ITEM_FISHING_SKILL_BOOST_UNCOMMON": {
@@ -188652,7 +188625,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Fishing_Growth_Boost"
     ]
   },
   "PET_ITEM_FLYING_PIG": {
@@ -188711,7 +188684,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Foraging_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Common_Foraging_Growth_Boost"
     ]
   },
   "PET_ITEM_FORAGING_SKILL_BOOST_EPIC": {
@@ -188742,7 +188715,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Foraging_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Epic_Foraging_Growth_Boost"
     ]
   },
   "PET_ITEM_FORAGING_SKILL_BOOST_RARE": {
@@ -188773,7 +188746,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Foraging_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Rare_Foraging_Growth_Boost"
     ]
   },
   "PET_ITEM_FORAGING_SKILL_BOOST_UNCOMMON": {
@@ -188804,7 +188777,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Foraging_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Foraging_Growth_Boost"
     ]
   },
   "PET_ITEM_HARDENED_SCALES_UNCOMMON": {
@@ -188834,7 +188807,7 @@
     "modver": "Firmament 42.0.0+mc1.21.10",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hardened_Scales"
+      "https://hypixelskyblock.minecraft.wiki/w/Diamond_Scales"
     ],
     "recipes": [
       {
@@ -188979,7 +188952,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mining_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Common_Mining_Growth_Boost"
     ]
   },
   "PET_ITEM_MINING_SKILL_BOOST_RARE": {
@@ -189009,7 +188982,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mining_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Rare_Mining_Growth_Boost"
     ]
   },
   "PET_ITEM_MINING_SKILL_BOOST_UNCOMMON": {
@@ -189039,7 +189012,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mining_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Mining_Growth_Boost"
     ]
   },
   "PET_ITEM_PURE_MITHRIL_GEM": {
@@ -194250,8 +194223,8 @@
   },
   "PET_SKIN_IRON_GOLEM_CLAY": {
     "itemid": "minecraft:skull",
-    "displayname": "§5Clay Golem Skin",
-    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_IRON_GOLEM_CLAY\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"1bee4f3f-f70b-3941-ac9d-1a9bbf3bee2a\",Properties:{textures:[0:{Name:\"textures\",Signature:\"aHUyXhGMlflHIkGpli9jAjTLqcxy//LQ1mzZFcVapw9Y8ClrZ1oohxv4x8TAjJYd41nwr6/MmxAaYQY+lXFKmBb7kEDgGZ9pKcl+Je1l+Bj1NlrOWGJctCqGYHsp5ap6vIFmtbhvPTaj2VBU8OH5Lgv+ibEHtoGarkSbHHgVjhXaaHVJyeu2WqpdRcH8QR5lmiWj7AQPI6mBdReig+ZaJsD1r38yz03sL45P/UBdN/iqia3pGyfpdJj9VL5i9bhD0kHuM8RbxSgYzWoLnfGbN4r2XkfSYW7k5jnRqciXh6+E0lGQCkyE3w41YJBanYl2ppDaFr+6cSYNSy5NAMjdTdn7++Vt226MUJOVC7oQc27Wq4Zel4n1kn8fGTxmdYezeDAt3KMuGLm38LR+23mPDz5y/67IlhihxaWohgkDcm9iVa7dH+wdhzYbcd0+ylRJr8NVRK6NR8bW/clBB9yBVAQKsr+2DoIta7Y7DUMoxz9OKXEQ9aLS3g9byJU66Kd9l9S/Ob7hm5jsAyBFJImihUCqmjS3JIVOlQf5WSjkln245U8qfnX4AyH3tsyoJYCRse9VDozv8chmGwUgV+Sf47F0IGgiUTmdtQMzdzIk1ycmFjT30dc0TMoBLfIJQaZcp2apFf2azQ6epZ0votON2bQepqyFANkVbDaH05AG/b0=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTczMjQxNzM2Nzk0MywKICAicHJvZmlsZUlkIiA6ICIxNTUyNmU1OGZhOWE0NjBmODhhNmZhNjk1M2RlNjgzNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJQaWVkcml0YTE3IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2QzNGVhNjIwYTZmZWFmZjMyZjMxYmUwYjlmM2RmYzIyNzIwOWQ0Yzc3YmRiYmRlOTYzMGQ1NDg2NDNlMDFiNTEiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aGolem§7 pets.\",8:\"\",9:\"§eRight-click on your summoned pet to\",10:\"§eapply this skin!\",11:\"\",12:\"§5§lEPIC COSMETIC\"],Name:\"§5Clay Golem Skin\"}}",
+    "displayname": "§5Clay Iron Golem Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_IRON_GOLEM_CLAY\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"1bee4f3f-f70b-3941-ac9d-1a9bbf3bee2a\",Properties:{textures:[0:{Name:\"textures\",Signature:\"aHUyXhGMlflHIkGpli9jAjTLqcxy//LQ1mzZFcVapw9Y8ClrZ1oohxv4x8TAjJYd41nwr6/MmxAaYQY+lXFKmBb7kEDgGZ9pKcl+Je1l+Bj1NlrOWGJctCqGYHsp5ap6vIFmtbhvPTaj2VBU8OH5Lgv+ibEHtoGarkSbHHgVjhXaaHVJyeu2WqpdRcH8QR5lmiWj7AQPI6mBdReig+ZaJsD1r38yz03sL45P/UBdN/iqia3pGyfpdJj9VL5i9bhD0kHuM8RbxSgYzWoLnfGbN4r2XkfSYW7k5jnRqciXh6+E0lGQCkyE3w41YJBanYl2ppDaFr+6cSYNSy5NAMjdTdn7++Vt226MUJOVC7oQc27Wq4Zel4n1kn8fGTxmdYezeDAt3KMuGLm38LR+23mPDz5y/67IlhihxaWohgkDcm9iVa7dH+wdhzYbcd0+ylRJr8NVRK6NR8bW/clBB9yBVAQKsr+2DoIta7Y7DUMoxz9OKXEQ9aLS3g9byJU66Kd9l9S/Ob7hm5jsAyBFJImihUCqmjS3JIVOlQf5WSjkln245U8qfnX4AyH3tsyoJYCRse9VDozv8chmGwUgV+Sf47F0IGgiUTmdtQMzdzIk1ycmFjT30dc0TMoBLfIJQaZcp2apFf2azQ6epZ0votON2bQepqyFANkVbDaH05AG/b0=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTczMjQxNzM2Nzk0MywKICAicHJvZmlsZUlkIiA6ICIxNTUyNmU1OGZhOWE0NjBmODhhNmZhNjk1M2RlNjgzNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJQaWVkcml0YTE3IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2QzNGVhNjIwYTZmZWFmZjMyZjMxYmUwYjlmM2RmYzIyNzIwOWQ0Yzc3YmRiYmRlOTYzMGQ1NDg2NDNlMDFiNTEiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to §aIron\",7:\"§aGolem§7 pets.\",8:\"\",9:\"§eRight-click on your summoned pet to\",10:\"§eapply this skin!\",11:\"\",12:\"§5§lEPIC COSMETIC\"],Name:\"§5Clay Iron Golem Skin\"}}",
     "damage": 3,
     "lore": [
       "§8Consumed on use",
@@ -194260,7 +194233,7 @@
       "§7particle trail of your pet but only",
       "§7one skin can be active at a time!",
       "",
-      "§7This skin can only be applied to",
+      "§7This skin can only be applied to §aIron",
       "§aGolem§7 pets.",
       "",
       "§eRight-click on your summoned pet to",
@@ -194271,7 +194244,7 @@
     "internalname": "PET_SKIN_IRON_GOLEM_CLAY",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.7.1-dev+mc1.21.5+g19c6b28",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Clay_Golem_Skin"
@@ -201721,7 +201694,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Pigman_Sword"
+      "https://hypixelskyblock.minecraft.wiki/w/Piglin_Sword"
     ],
     "recipe": {
       "A1": "",
@@ -213789,7 +213762,7 @@
           {
             "id": "DYE_PEARLESCENT",
             "extra": [],
-            "chance": "0.001%"
+            "chance": "0.002%"
           }
         ]
       }
@@ -214773,12 +214746,12 @@
       "§a§lUNCOMMON CARNIVAL MASK"
     ],
     "internalname": "PUFFERFISH_HAT",
-    "clickcommand": "viewrecipe",
-    "crafttext": "Requires: Pufferfish III",
+    "clickcommand": "",
+    "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Hat"
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Mask"
     ]
   },
   "PUFFERFISH_HAT_CELEBRATION": {
@@ -214806,7 +214779,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Hat"
+      "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Mask"
     ]
   },
   "PUFFERFISH_PERSONALITY": {
@@ -221715,7 +221688,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Redstone_Pigman"
+      "https://hypixelskyblock.minecraft.wiki/w/Redstone_Piglin"
     ],
     "recipes": [
       {
@@ -229223,7 +229196,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Rookie_Pickaxe"
+      "https://hypixelskyblock.minecraft.wiki/w/Golemheart_Ripper"
     ],
     "recipes": [
       {
@@ -234457,8 +234430,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Scatha_Pet"
+    ]
   },
   "SCATHA;2": {
     "itemid": "minecraft:skull",
@@ -235283,7 +235258,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Scorpius%27_Lawyer"
+      "https://hypixelskyblock.minecraft.wiki/w/Scorpius%27_Ex-Lawyer"
     ],
     "island": "hub",
     "x": -12,
@@ -236866,10 +236841,10 @@
   "SEA_LEECH_SC": {
     "itemid": "minecraft:skull",
     "displayname": "§3Sea Leech §7(§3Sea Creature§7)",
-    "nbttag": "{ExtraAttributes:{id:\"SEA_LEECH_SC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"adfd17e4-f87f-3920-ad58-ee8fc3e8fc26\",Properties:{textures:[0:{Name:\"textures\",Signature:\"neX1rfRvlOg7llqrvuY8COufAFyWVAAllgxW3HyVOoWOLOwITQX2FOzIaaEiBhYPLGYmF+Js2dLK8EkkCW3YUzGt95TBxcNNLqB27hYE52znEdvXUqOJMyNa8v6+x54wEXh8vXImM8CRwrpt60c7h2fjpiOVMMMZOKWGPFFj5Idz5byg1+qULMx5z3RVKPw1fdW1R021cgpX1K4Pk+c/pirRySlWakrVf8A87kl2lT2Au55pwLPytHIANJjCcaFSQroYnUv4FalnecT17sA6zDWnfVfCK+7YdzkEgISQ8VDDD/FCIsjDCrAz8ipxh8Za9BovVU+pr+NLHmQgWJcYFFvCRpPZ+0TKqO8dzYSKciIdOycYUYU6UE29ybuF86zIaYx6XiOBdLyttCFjuxDMmUyY9mOLruzVaXzgHbhoguwd4+R8urJDwuQPbZfSzDyDLeE3u79eUT6vYVplu4mlglbY9w8nUQhZC2iDjPfi3V4nX1IauEVgQJSgKIXa4KPtFeQENm+Cbd7AlkNKCtfBjTkPxnPs1gN043CruCDtWeymezfJGk5DwD79oYISQWB01iGPRNXWsIO6tHIWPWcmVecxbZMG39Cj6I8H2RXp04TOPN0r2aFufwsnQnI8lFWbB7moFivfTAzBhVItfu3eA5vf8LHqQ2R20Wmp1JI9u0A=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTYwMjMyMTY5Njk3MSwKICAicHJvZmlsZUlkIiA6ICJlNzkzYjJjYTdhMmY0MTI2YTA5ODA5MmQ3Yzk5NDE3YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGVfSG9zdGVyX01hbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84MTFhMTE3M2FmM2JlYWQzMDVlNjMzOWY1NTU2NjJlOTkwZDVmYWFkYjg3ZTA3Mjk5ZmE2OGNhODI4YTZkMmZiIgogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Mob Types: §9 Aquatic§7, §a Animal\",1:\"\",2:\"§7See, a leech!\",3:\"\",4:\"§7Fished up from §bWater §7in the  §aHub§7.\",5:\"§9§lRARE SEA CREATURE\"],Name:\"§3Sea Leech §7(§3Sea Creature§7)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SEA_LEECH_SC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"adfd17e4-f87f-3920-ad58-ee8fc3e8fc26\",Properties:{textures:[0:{Name:\"textures\",Signature:\"neX1rfRvlOg7llqrvuY8COufAFyWVAAllgxW3HyVOoWOLOwITQX2FOzIaaEiBhYPLGYmF+Js2dLK8EkkCW3YUzGt95TBxcNNLqB27hYE52znEdvXUqOJMyNa8v6+x54wEXh8vXImM8CRwrpt60c7h2fjpiOVMMMZOKWGPFFj5Idz5byg1+qULMx5z3RVKPw1fdW1R021cgpX1K4Pk+c/pirRySlWakrVf8A87kl2lT2Au55pwLPytHIANJjCcaFSQroYnUv4FalnecT17sA6zDWnfVfCK+7YdzkEgISQ8VDDD/FCIsjDCrAz8ipxh8Za9BovVU+pr+NLHmQgWJcYFFvCRpPZ+0TKqO8dzYSKciIdOycYUYU6UE29ybuF86zIaYx6XiOBdLyttCFjuxDMmUyY9mOLruzVaXzgHbhoguwd4+R8urJDwuQPbZfSzDyDLeE3u79eUT6vYVplu4mlglbY9w8nUQhZC2iDjPfi3V4nX1IauEVgQJSgKIXa4KPtFeQENm+Cbd7AlkNKCtfBjTkPxnPs1gN043CruCDtWeymezfJGk5DwD79oYISQWB01iGPRNXWsIO6tHIWPWcmVecxbZMG39Cj6I8H2RXp04TOPN0r2aFufwsnQnI8lFWbB7moFivfTAzBhVItfu3eA5vf8LHqQ2R20Wmp1JI9u0A=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTYwMjMyMTY5Njk3MSwKICAicHJvZmlsZUlkIiA6ICJlNzkzYjJjYTdhMmY0MTI2YTA5ODA5MmQ3Yzk5NDE3YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGVfSG9zdGVyX01hbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84MTFhMTE3M2FmM2JlYWQzMDVlNjMzOWY1NTU2NjJlOTkwZDVmYWFkYjg3ZTA3Mjk5ZmE2OGNhODI4YTZkMmZiIgogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Mob Types: §9 Aquatic§7, §4 Arthropod\",1:\"\",2:\"§7See, a leech!\",3:\"\",4:\"§7Fished up from §bWater §7in the  §aHub§7.\",5:\"§9§lRARE SEA CREATURE\"],Name:\"§3Sea Leech §7(§3Sea Creature§7)\"}}",
     "damage": 3,
     "lore": [
-      "§7Mob Types: §9 Aquatic§7, §a Animal",
+      "§7Mob Types: §9 Aquatic§7, §4 Arthropod",
       "",
       "§7See, a leech!",
       "",
@@ -237361,7 +237336,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.00003%"
+            "chance": "0.00006%"
           },
           {
             "id": "ATTRIBUTE_SHARD_DRAGON_SHORTBOW_IMPROVEMENT;1",
@@ -245025,7 +245000,7 @@
     "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Copper"
+      "https://hypixelskyblock.minecraft.wiki/w/Brass"
     ]
   },
   "SKYBLOCK_CORPSE_LAPIS": {
@@ -248222,7 +248197,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Slime_(Private_Island)"
+      "https://hypixelskyblock.minecraft.wiki/w/Slime"
     ],
     "recipes": [
       {
@@ -248634,8 +248609,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Slug_Pet"
+    ]
   },
   "SLUG;1": {
     "itemid": "minecraft:skull",
@@ -248660,8 +248637,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Slug_Pet"
+    ]
   },
   "SLUG;2": {
     "itemid": "minecraft:skull",
@@ -248691,8 +248670,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Slug_Pet"
+    ],
     "recipes": [
       {
         "type": "katgrade",
@@ -250995,7 +250976,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00004%"
+            "chance": "0.00008%"
           }
         ]
       }
@@ -269198,7 +269179,7 @@
           {
             "id": "DYE_PEARLESCENT",
             "extra": [],
-            "chance": "0.001%"
+            "chance": "0.002%"
           }
         ]
       }
@@ -272069,7 +272050,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.00002%"
+            "chance": "0.00004%"
           }
         ]
       }
@@ -275991,8 +275972,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Pet"
+    ]
   },
   "TARANTULA;3": {
     "itemid": "minecraft:skull",
@@ -281413,7 +281396,7 @@
     "modver": "Firmament 44.3.0-dev+mc26.2+geda181a9",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Empty_Thunder_Bottle"
+      "https://hypixelskyblock.minecraft.wiki/w/Empty_Thunder_in_a_Bottle"
     ],
     "recipe": {
       "A1": "",
@@ -296556,7 +296539,7 @@
           {
             "id": "DYE_PEARLESCENT",
             "extra": [],
-            "chance": "0.001%"
+            "chance": "0.002%"
           }
         ]
       }
@@ -298127,7 +298110,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.0004%"
+            "chance": "0.0008%"
           }
         ]
       }
@@ -300432,7 +300415,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.00006%"
+            "chance": "0.00012%"
           }
         ]
       }
@@ -300483,7 +300466,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.00006%"
+            "chance": "0.00012%"
           }
         ]
       }
@@ -306340,7 +306323,7 @@
           {
             "id": "DYE_PEARLESCENT",
             "extra": [],
-            "chance": "0.001%"
+            "chance": "0.002%"
           }
         ]
       }
@@ -307795,7 +307778,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Wither_Guard"
+      "https://hypixelskyblock.minecraft.wiki/w/Wither_Husk"
     ],
     "recipes": [
       {
@@ -308325,7 +308308,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           }
         ]
       }
@@ -308403,7 +308386,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": "0.00001%"
+            "chance": "0.00002%"
           },
           {
             "id": "ATTRIBUTE_SHARD_BREEZE;1",
@@ -312405,7 +312388,7 @@
           {
             "id": "DYE_PEARLESCENT",
             "extra": [],
-            "chance": "0.001%"
+            "chance": "0.002%"
           }
         ]
       }
@@ -312682,7 +312665,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.00003%"
+            "chance": "0.00006%"
           },
           {
             "id": "ATTRIBUTE_SHARD_ENDER;1",
@@ -312737,7 +312720,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.00003%"
+            "chance": "0.00006%"
           },
           {
             "id": "ATTRIBUTE_SHARD_ENDER_RESISTANCE;1",
@@ -312770,7 +312753,7 @@
     "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
     "infoType": "WIKI_URL",
     "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Zealot"
+      "https://hypixelskyblock.minecraft.wiki/w/Special_Zealot"
     ],
     "recipes": [
       {
@@ -312793,7 +312776,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": "0.003%"
+            "chance": "0.006%"
           }
         ]
       }
