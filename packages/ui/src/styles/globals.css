@@ -208,44 +208,4 @@
     font-family: var(--font-display, 'Exo 2', sans-serif);
   }
 
-  .sidebar-panel {
-    width: 100%;
-  }
-
-  @media (min-width: 768px) {
-    .sidebar-panel {
-      width: var(--sidebar-w, 340px);
-    }
-  }
-}
-/* Workshop palette */
-:root {
-  --background: #f3f7f8;
-  --foreground: #162e3a;
-  --primary: #04756d;
-  --primary-foreground: #ffffff;
-  --accent: #d7f2eb;
-  --accent-foreground: #075c56;
-  --muted: #e8eff2;
-  --muted-foreground: #536977;
-  --border: #d7e3e7;
-  --input: #c9dadd;
-  --ring: #0d9488;
-  --radius: 0.625rem;
-}
-.dark {
-  --background: #0b111c;
-  --foreground: #ecf4fa;
-  --card: #121d2c;
-  --card-foreground: #ecf4fa;
-  --popover: #172437;
-  --primary: #5eead4;
-  --primary-foreground: #082923;
-  --accent: #193d42;
-  --accent-foreground: #99f6e4;
-  --muted: #1b293b;
-  --muted-foreground: #a0b3c7;
-  --border: #29394d;
-  --input: #34485e;
-  --ring: #2dd4bf;
 }

@@ -52,7 +52,7 @@ const theme = vi.hoisted(() => ({ resolvedTheme: "dark" }));
 vi.mock("next-themes", () => ({ useTheme: () => theme }));
 
 it.each([
-  ["dark", "#5555FF", "#FFAA00"],
+  ["dark", "#839BFF", "#FFAA00"],
   ["light", "#3333CC", "#B87700"],
 ] as const)("tints glyphs with each text segment in %s mode", (mode, blue, gold) => {
   theme.resolvedTheme = mode;

@@ -25,7 +25,7 @@ export function OwnedInput({
 }: StockControls & { id: string; name: string }) {
   const { total } = stockFor(id, storage);
   return (
-    <div className="flex gap-1.5 items-center text-xs text-muted-foreground">
+    <div className="owned-control flex gap-1.5 items-center text-xs text-muted-foreground">
       Owned
       <input
         type="number"
@@ -90,7 +90,7 @@ export function PlanParts({
             return (
               <li
                 key={id}
-                className="flex items-center flex-wrap gap-3 px-5 py-3"
+                className="craft-step flex items-center flex-wrap gap-3 px-5 py-3"
               >
                 <span className="font-mono text-xs text-muted-foreground">
                   {String(i + 1).padStart(2, "0")}
@@ -102,7 +102,7 @@ export function PlanParts({
                   width={32}
                   height={32}
                 />
-                <div className="flex-1 min-w-36">
+                <div className="step-info flex-1 min-w-36">
                   <MinecraftColoredText
                     text={name}
                     className="text-sm font-semibold"
@@ -127,7 +127,7 @@ export function PlanParts({
                 {required > 0 && (
                   <OwnedInput id={id} name={name} {...controls} />
                 )}
-                <div className="min-w-28 text-right">
+                <div className="step-total min-w-28 text-right">
                   <div className="flex items-center justify-end gap-1.5 text-sm font-semibold text-primary">
                     <Icon className="size-4" />
                     {remaining

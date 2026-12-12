@@ -22,11 +22,11 @@ import {
 import { CSS } from "@dnd-kit/utilities";
 import { Button } from "@workspace/ui/components/button";
 import { Input } from "@workspace/ui/components/input";
-import { Label } from "@workspace/ui/components/label";
-import { GripVertical, Plus, Trash2, X } from "lucide-react";
-import { useMemo, useState } from "react";
+
+import { GripVertical, Trash2, X } from "lucide-react";
+import { useMemo } from "react";
 import { ItemImage } from "@/components/item-image";
-import { ItemSearch } from "@/components/item-search";
+
 import { MinecraftColoredText } from "@/components/minecraft-colored-text";
 import { useRecipeData } from "@/lib/recipe-data-context";
 import { plainName } from "@/lib/skyblock-font";
@@ -80,7 +80,6 @@ function SortableItem({
           ? "bg-primary/10 border border-primary/30"
           : "hover:bg-muted/50 border border-transparent"
       } ${isDragging ? "opacity-50 z-10" : ""} ${onItemClick ? "cursor-pointer" : ""}`}
-      onClick={() => onItemClick?.(item.itemId)}
     >
       <button
         type="button"
@@ -100,19 +99,22 @@ function SortableItem({
           height={24}
         />
       </div>
-      <div className="flex-1 min-w-0">
+      <button
+        type="button"
+        className="flex-1 min-w-0 text-left"
+        aria-label={`Show tree for ${plainDisplayName}`}
+        onClick={() => onItemClick?.(item.itemId)}
+      >
         <MinecraftColoredText
           text={displayName}
-          className="text-xs font-medium truncate block"
+          className="text-sm font-semibold block break-words"
           title={plainDisplayName}
         />
-      </div>
-      <div
-        className="flex items-center gap-1 flex-shrink-0"
-        onClick={(e) => e.stopPropagation()}
-      >
+      </button>
+      <div className="flex items-center gap-1 flex-shrink-0">
         <Input
           type="number"
+          aria-label={`Quantity of ${plainDisplayName}`}
           min={1}
           value={item.quantity}
           onChange={(e) => onUpdateQuantity(index, Number(e.target.value))}
@@ -121,6 +123,7 @@ function SortableItem({
         <Button
           variant="ghost"
           size="sm"
+          aria-label={`Remove ${plainDisplayName}`}
           onClick={() => onRemove(index)}
           className="h-7 w-7 p-0 text-muted-foreground hover:text-destructive"
         >
@@ -144,10 +147,6 @@ export function ItemListManager({
   selectedItemId,
   onItemClick,
 }: ItemListManagerProps) {
-  const [isAdding, setIsAdding] = useState(false);
-  const [tempSearch, setTempSearch] = useState("");
-  const [tempQuantity, setTempQuantity] = useState(1);
-
   const sensors = useSensors(
     useSensor(PointerSensor, { activationConstraint: { distance: 5 } }),
     useSensor(KeyboardSensor, {
@@ -157,34 +156,21 @@ export function ItemListManager({
 
   const itemIds = useMemo(() => items.map((i) => i.itemId), [items]);
 
-  const handleAddItem = (itemId: string) => {
-    const existingIndex = items.findIndex((item) => item.itemId === itemId);
-    if (existingIndex >= 0) {
-      const newItems = [...items];
-      const existingItem = newItems[existingIndex];
-      if (existingItem) {
-        existingItem.quantity += tempQuantity;
-      }
-      onItemsChange(newItems);
-      onItemClick?.(itemId);
-    } else {
-      onItemsChange([...items, { itemId, quantity: tempQuantity }]);
-      onItemClick?.(itemId);
-    }
-    setIsAdding(false);
-    setTempSearch("");
-    setTempQuantity(1);
-  };
-
   const handleUpdateQuantity = (index: number, quantity: number) => {
-    const newItems = [...items];
-    const item = newItems[index];
-    if (item) {
-      item.quantity = Math.max(1, quantity);
-    }
-    onItemsChange(newItems);
+    onItemsChange(
+      items.map((item, i) =>
+        i === index
+          ? {
+              ...item,
+              quantity: Math.min(
+                999999,
+                Math.max(1, Math.floor(quantity) || 1),
+              ),
+            }
+          : item,
+      ),
+    );
   };
-
   const handleRemoveItem = (index: number) => {
     const newItems = items.filter((_, i) => i !== index);
     onItemsChange(newItems);
@@ -214,15 +200,15 @@ export function ItemListManager({
     <div className="space-y-3">
       {items.length > 0 && (
         <div className="space-y-1.5">
-          <div className="flex items-center justify-between mb-1">
+          <div className="flex items-center justify-between mb-2">
             <span className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-              Items ({items.length})
+              Crafting goals ({items.length})
             </span>
             <Button
               variant="ghost"
               size="sm"
               onClick={handleClearAll}
-              className="h-6 px-2 text-[10px] text-muted-foreground hover:text-destructive"
+              className="h-7 px-2 text-xs text-muted-foreground hover:text-destructive"
             >
               <Trash2 className="w-3 h-3 mr-1" />
               Clear
@@ -254,65 +240,6 @@ export function ItemListManager({
             </SortableContext>
           </DndContext>
         </div>
-      )}
-
-      {/* Add Item Section */}
-      {isAdding ? (
-        <div className="space-y-2.5 p-3 bg-muted/20 rounded-lg border border-border/40">
-          <div>
-            <Label
-              htmlFor="add-item-search"
-              className="text-xs text-muted-foreground mb-1.5 block"
-            >
-              Search Item
-            </Label>
-            <ItemSearch
-              searchValue={tempSearch}
-              onSearchChange={setTempSearch}
-              onSelect={handleAddItem}
-            />
-          </div>
-          <div>
-            <Label
-              htmlFor="add-item-quantity"
-              className="text-xs text-muted-foreground mb-1.5 block"
-            >
-              Quantity
-            </Label>
-            <Input
-              id="add-item-quantity"
-              type="number"
-              min={1}
-              value={tempQuantity}
-              onChange={(e) =>
-                setTempQuantity(Math.max(1, Number(e.target.value)))
-              }
-              className="w-full h-8 text-sm"
-            />
-          </div>
-          <Button
-            variant="ghost"
-            size="sm"
-            onClick={() => {
-              setIsAdding(false);
-              setTempSearch("");
-              setTempQuantity(1);
-            }}
-            className="w-full text-xs text-muted-foreground"
-          >
-            Cancel
-          </Button>
-        </div>
-      ) : (
-        <Button
-          variant="outline"
-          size="sm"
-          onClick={() => setIsAdding(true)}
-          className="w-full h-8 text-xs"
-        >
-          <Plus className="w-3 h-3 mr-1.5" />
-          Add Item
-        </Button>
       )}
     </div>
   );

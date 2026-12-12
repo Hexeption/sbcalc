@@ -109,12 +109,12 @@ const MINECRAFT_COLORS: Record<string, string> = {
   "2": "#00AA00", // Dark Green
   "3": "#00AAAA", // Dark Aqua
   "4": "#AA0000", // Dark Red
-  "5": "#AA00AA", // Dark Purple
+  "5": "#E379FA", // Dark Purple
   "6": "#FFAA00", // Gold
   "7": "#AAAAAA", // Gray
   "8": "#555555", // Dark Gray
-  "9": "#5555FF", // Blue
-  a: "#55FF55", // Green
+  "9": "#839BFF", // Blue
+  a: "#63ECA2", // Green
   b: "#55FFFF", // Aqua
   c: "#FF5555", // Red
   d: "#FF55FF", // Light Purple

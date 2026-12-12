@@ -1,7 +1,7 @@
-import { GoogleAnalytics, GoogleTagManager } from "@next/third-parties/google";
 import { Exo_2, Inter, JetBrains_Mono } from "next/font/google";
 
 import "@workspace/ui/globals.css";
+import "./workshop.css";
 import { Toaster } from "@workspace/ui/components/sonner";
 import { Providers } from "@/components/providers";
 
@@ -33,8 +33,6 @@ export default function RootLayout({
       >
         <Providers>{children}</Providers>
         <Toaster />
-        <GoogleAnalytics gaId="G-Y6TX20JW9F" />
-        <GoogleTagManager gtmId="GT-MK5DGL8J" />
       </body>
     </html>
   );

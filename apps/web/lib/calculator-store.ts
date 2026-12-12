@@ -6,15 +6,12 @@ interface CalculatorState {
   // Mode
   mode: "single" | "multi";
   setMode: (mode: "single" | "multi") => void;
-  handleModeSwitch: (mode: "single" | "multi") => void;
 
   // Single-item selection
   selectedItem: string | null;
   setSelectedItem: (item: string | null) => void;
   multiplier: number;
   setMultiplier: (n: number) => void;
-  searchValue: string;
-  setSearchValue: (v: string) => void;
 
   // Multi-item list
   itemList: ItemListEntry[];
@@ -77,7 +74,6 @@ export const useCalculatorStore = create<CalculatorState>((set, get) => ({
   mode: "single",
   selectedItem: null,
   multiplier: 1,
-  searchValue: "",
   itemList: [],
   multiTreeSelectedItem: null,
   materialDepth: Number.POSITIVE_INFINITY,
@@ -91,11 +87,6 @@ export const useCalculatorStore = create<CalculatorState>((set, get) => ({
     set({ mode });
     saveJson(LOCAL_KEYS.mode, mode);
   },
-  handleModeSwitch: (newMode) => {
-    set({ mode: newMode });
-    saveJson(LOCAL_KEYS.mode, newMode);
-  },
-
   // Single item
   setSelectedItem: (item) => {
     set({ selectedItem: item });
@@ -105,7 +96,6 @@ export const useCalculatorStore = create<CalculatorState>((set, get) => ({
     set({ multiplier: n });
     saveJson(LOCAL_KEYS.multiplier, n);
   },
-  setSearchValue: (v) => set({ searchValue: v }),
 
   // Multi item
   setItemList: (items) => {

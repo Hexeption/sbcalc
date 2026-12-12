@@ -37,10 +37,10 @@ export function CraftingTreeSingle(props: {
 
   return (
     <div className="rounded-xl border border-border/60 bg-card/60 backdrop-blur-sm">
-      <div className="flex items-center justify-between px-5 py-3 border-b border-border/40">
+      <div className="flex items-center justify-between gap-2 flex-wrap px-5 py-3 border-b border-border/40">
         <div className="flex items-center gap-2">
           <Wrench className="w-4 h-4 text-primary" />
-          <h3 className="font-semibold text-sm">Crafting Tree</h3>
+          <h3 className="font-semibold text-sm">Recipe tree</h3>
         </div>
         <div className="flex gap-1">
           <Button
@@ -50,7 +50,7 @@ export function CraftingTreeSingle(props: {
             className={`h-7 px-2 text-xs ${todoMode ? "text-primary bg-primary/10" : "text-muted-foreground hover:text-foreground"}`}
           >
             <ListChecks className="w-3.5 h-3.5 mr-1" />
-            Todo
+            Checklist
           </Button>
           <Button
             variant="ghost"
