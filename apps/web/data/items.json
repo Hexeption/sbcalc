@@ -2387,22 +2387,23 @@
   "ADVENTURER_SAUL_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Adventurer Saul (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"762ab7be-e41b-2154-bb0b-95a648d60612\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzk4YmMyYzUzZmYyZDQwNjZkZGRiMWNmYjc0NmQ1ZDU2ZTE1NjA2ZTQ0MjRiZDFlN2JjODE1NWY5OWIzY2UwNmYifX19\"}]},Name:\"762ab7be-e41b-2154-bb0b-95a648d60612\"},display:{Lore:[0:\"\"],Name:\"§9Adventurer Saul (NPC)\"},ExtraAttributes:{id:\"ADVENTURER_SAUL_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ADVENTURER_SAUL_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e8afedab-1166-23f8-b69e-74c873bb4ae7\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOThiYzJjNTNmZjJkNDA2NmRkZGIxY2ZiNzQ2ZDVkNTZlMTU2MDZlNDQyNGJkMWU3YmM4MTU1Zjk5YjNjZTA2ZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlOGFmZWRhYjExNjYyM2Y4YjY5ZTc0Yzg3M2JiNGFlNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3OTU0MTcyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Adventurer Saul (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "ADVENTURER_SAUL_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -52,
-    "y": 120,
-    "z": -9,
-    "island": "dungeon_hub",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Adventurer_Saul"
-    ]
+    ],
+    "x": -55,
+    "y": 119,
+    "z": -4,
+    "island": "dungeon_hub"
   },
   "ADVENT_CALENDAR_DISPLAY": {
     "itemid": "minecraft:skull",
@@ -7423,22 +7424,23 @@
   "ARCHAEOLOGIST_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Archaeologist (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"365ccc20-2a5b-225c-be68-1210c923eb65\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY4NWU4M2EwOTk1MWEyYzJkYjc4MzYwYmM5NTQ2YmIwZDQ1NDk3NWI1ZTVhMzQ0Y2ExZGFmZjQwOGE2N2U5ZjEifX19\"}]},Name:\"365ccc20-2a5b-225c-be68-1210c923eb65\"},display:{Lore:[0:\"\"],Name:\"§9Archaeologist (NPC)\"},ExtraAttributes:{id:\"ARCHAEOLOGIST_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ARCHAEOLOGIST_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"39d263f9-9d50-295f-94f4-945221bbcd1d\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjg1ZTgzYTA5OTUxYTJjMmRiNzgzNjBiYzk1NDZiYjBkNDU0OTc1YjVlNWEzNDRjYTFkYWZmNDA4YTY3ZTlmMSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzOWQyNjNmOTlkNTAyOTVmOTRmNDk0NTIyMWJiY2QxZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTI1MDg5fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Archaeologist (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "ARCHAEOLOGIST_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -360,
-    "y": 112,
-    "z": -290,
-    "island": "combat_1",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Archaeologist"
-    ]
+    ],
+    "x": -361,
+    "y": 111,
+    "z": -290,
+    "island": "combat_1"
   },
   "ARCHAIC_SPADE": {
     "itemid": "minecraft:stone_shovel",
@@ -9598,17 +9600,17 @@
     "z": -428
   },
   "ASSISTANT_SMITH_NPC": {
-    "itemid": "minecraft:armor_stand",
+    "itemid": "minecraft:skull",
     "displayname": "§9Assistant Smith (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"ASSISTANT_SMITH_NPC\"},HideFlags:254,ItemModel:\"minecraft:armor_stand\",display:{Lore:[0:\"\"],Name:\"§9Assistant Smith (NPC)\"}}",
-    "damage": 0,
+    "nbttag": "{ExtraAttributes:{id:\"ASSISTANT_SMITH_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"fc64f3f5-e1d8-2309-bf97-e1b0f1a88edf\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGEyYzcyNzdiMzU4NzgxYzdiYmQ3YjA3MGY3ZjIyYWMwOWI3ZTU1MTkzYzBhYjg4MDBmYmMwZDYyNDM2OGU2OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmYzY0ZjNmNWUxZDgyMzA5YmY5N2UxYjBmMWE4OGVkZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MjI4MzcyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Assistant Smith (NPC)\"}}",
+    "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "ASSISTANT_SMITH_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Assistant_Smith"
@@ -22310,7 +22312,7 @@
   "BANKER_BARRY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Banker Barry (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"BANKER_BARRY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7c2a4b79-a5ab-2017-82df-94508f46fe3f\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTkzNjQ3ODEyMWZiNzQ5NGQ0ZDBlNGRmZmYxYjU0ZmE4ODg3ZDUxYmI4OTcyM2E4M2ViMDkyZDQ4NmY5ZWI0IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6IjdjMmE0Yjc5YTVhYjIwMTc4MmRmOTQ1MDhmNDZmZTNmIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3ODE2NzgzODQ3ODB9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Banker Barry (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"BANKER_BARRY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"fb5f429b-d114-2111-b6e6-ffea6d0d0b98\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTkzNjQ3ODEyMWZiNzQ5NGQ0ZDBlNGRmZmYxYjU0ZmE4ODg3ZDUxYmI4OTcyM2E4M2ViMDkyZDQ4NmY5ZWI0IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImZiNWY0MjliZDExNDIxMTFiNmU2ZmZlYTZkMGQwYjk4IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NjAwMDI1MjN9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Banker Barry (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -22318,7 +22320,7 @@
     "internalname": "BANKER_BARRY_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc1.21.11+g6ee9ec8a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Banker_Barry"
@@ -22953,6 +22955,10 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Barbarian_Duke_X"
     ],
+    "x": -536,
+    "y": 116,
+    "z": -904,
+    "island": "crimson_isle",
     "recipes": [
       {
         "level": 486,
@@ -27262,27 +27268,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Sandstorm_Cat_Skin"
     ]
   },
-  "BESTIARY_NPC": {
-    "itemid": "minecraft:skull",
-    "displayname": "§9Bestiary (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"BESTIARY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"aae7b4e6-e1c3-2c36-a4d8-c51bd545fb0b\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWFlZjUxNzk5OGI5ZDkzZjYyZDAwNTY3Y2Y2YmM2ODg1MWEzNGJkOTlmMzcwNjk4ZjhiNmQ2MmQ5ZGU0YzNlNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhYWU3YjRlNmUxYzMyYzM2YTRkOGM1MWJkNTQ1ZmIwYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU3ODY1OTY5fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Bestiary (NPC)\"}}",
-    "damage": 3,
-    "lore": [
-      ""
-    ],
-    "internalname": "BESTIARY_NPC",
-    "clickcommand": "",
-    "crafttext": "",
-    "modver": "Firmament 3.3.0+mc1.21.5",
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Bestiary"
-    ],
-    "island": "combat_1",
-    "x": -272,
-    "y": 113,
-    "z": -197
-  },
   "BEST_WEAPON_RACK": {
     "itemid": "minecraft:skull",
     "displayname": "§fWeapon Rack+",
@@ -27311,7 +27296,7 @@
   "BETH_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Beth (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"BETH_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"bd39d03e-e8ed-2f9d-a01f-d7a70bfee752\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2FiYjJjMDQ2MzVhMjliMDhlMTYxZDg1OWIxMWJkYWRiNzVhMjlkM2M2NGRmN2U4NGExMDhjMzdmN2Y4M2MwIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJkMzlkMDNlZThlZDJmOWRhMDFmZDdhNzBiZmVlNzUyIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3ODQzNTk3NDM1OTZ9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Beth (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"BETH_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"be567b43-435d-2e54-b24d-7a94bd179ff7\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2FiYjJjMDQ2MzVhMjliMDhlMTYxZDg1OWIxMWJkYWRiNzVhMjlkM2M2NGRmN2U4NGExMDhjMzdmN2Y4M2MwIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJlNTY3YjQzNDM1ZDJlNTRiMjRkN2E5NGJkMTc5ZmY3IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTg3MDI5MzV9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Beth (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -27319,7 +27304,7 @@
     "internalname": "BETH_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Beth"
@@ -34117,6 +34102,23 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Bonzo_Statue"
     ]
+  },
+  "BOOGER_THE_FISH": {
+    "itemid": "minecraft:paper",
+    "displayname": "§cBooger the Fish",
+    "nbttag": "{ExtraAttributes:{id:\"BOOGER_THE_FISH\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/booger_the_fish\",display:{Lore:[0:\"§7That was quite the sneeze!\",1:\"\",2:\"§c§lSPECIAL\"],Name:\"§cBooger the Fish\"}}",
+    "damage": 0,
+    "lore": [
+      "§7That was quite the sneeze!",
+      "",
+      "§c§lSPECIAL"
+    ],
+    "internalname": "BOOGER_THE_FISH",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": []
   },
   "BOOK": {
     "itemid": "minecraft:book",
@@ -42485,7 +42487,7 @@
   "CARLY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Carly (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"CARLY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"0c36bdb1-8b51-2c18-89e9-1e45e00eab0c\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGRjYTk3MTUzYzRlOThiZjVkNjIwZmFjZTE5ZGY5ZGUxMDRiYjYwZjg4NDQxYTY5OTY1ODA4MTA2MTNlZWY0NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwYzM2YmRiMThiNTEyYzE4ODllOTFlNDVlMDBlYWIwYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc4MTIyODA3MjU0fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Carly (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CARLY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"8fe06091-c7fd-2735-ad71-dc601bad59f1\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGRjYTk3MTUzYzRlOThiZjVkNjIwZmFjZTE5ZGY5ZGUxMDRiYjYwZjg4NDQxYTY5OTY1ODA4MTA2MTNlZWY0NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI4ZmUwNjA5MWM3ZmQyNzM1YWQ3MWRjNjAxYmFkNTlmMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5NDMwMTEwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Carly (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -42493,7 +42495,7 @@
     "internalname": "CARLY_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Carly"
@@ -56406,12 +56408,12 @@
   "CRACKED_PIGGY_BANK": {
     "itemid": "minecraft:skull",
     "displayname": "§aCracked Piggy Bank",
-    "nbttag": "{ExtraAttributes:{id:\"CRACKED_PIGGY_BANK\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"b6087beb-ab5c-35ba-b56c-87f483374ff8\",Properties:{textures:[0:{Name:\"textures\",Signature:\"lysNCRrXYd/gIiCPaFLmJIYsCX8aEvRc1Sbo0P6VUdfjmoLBGBQjOxmjDTLmbXBnk5/+AeTDMg+OFZRZpqeNsjttPT9SvNkdA23XtPGWD5hzLonX5/gM+7BN43j8P42kgZvOdJi0B/hpqMrAgMB9nmZH6cjZUakHKlj63dd1oqPEGHgx0Dim/jovLj2JzrYZUgs/aQSx2TnL51Pldzv6rG6IcufkYTl9GOHFF1B3A9He69o+wLgyGtonYCsVv4kna97sugVxWovW6NqhwdV+uoUTQ2LxLpBGSb5+jXOoClCuJcnBdu+DcZeTyhDnjNToh3YomNAHe2sSz9hO8ImzT/1ATFD+Ql7ODcOE2Ju0xGHaVIqx3aU/E8FOOpjwVDEzAL84lM0VGbSrowEIBNOabJMk1unwmfyhMiPkKafFK+y1yHzESevHQdP8kQA4/Ra+xj9Cpi1GDoC87REAPuyi8gPWYX7bREuQUngHKby3IpIJgXNnfZhwpABOlylrZe3CBDyLlO9IvueecBI9f9a36gOxdM40dUKpr/rr9rTDTwmRDFxNLy5kdE1rnSGF0FOjXHjgLtFoGUFo46oAxJgyGPUMI66M//fBTsik1hmC/Dd5QOLLlscszBBLtgYgM3YBco7oQmIR2HGOePUdeDCv/TIe3/GsxPPmnYqQnNoVmhc=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0MjYzMjA4NCwKICAicHJvZmlsZUlkIiA6ICI2NmRmYzFmNTRlNTU0ZTZmODJjNTA5ZjM1NTJiYTkwZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJadWFyaWciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTRhN2FhYzA4NTkzYTFhMGJjNjY2NmZlMGFlZWRmYjE5NWQ0MTNmYzljZjg3YzczZjRhOGMwNGRhNjQxODg1NyIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Accessory Power: §6+5\",1:\"\",2:\"§7Saves §a75% §7of your §6Coins §7on death,\",3:\"§7but is even more fragile!\",4:\"\",5:\"§eRight-click to view recipes!\",6:\"\",7:\"§8Works while in Accessory Bag!\",8:\"§a§lUNCOMMON ACCESSORY\"],Name:\"§aCracked Piggy Bank\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CRACKED_PIGGY_BANK\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"b6087beb-ab5c-35ba-b56c-87f483374ff8\",Properties:{textures:[0:{Name:\"textures\",Signature:\"lysNCRrXYd/gIiCPaFLmJIYsCX8aEvRc1Sbo0P6VUdfjmoLBGBQjOxmjDTLmbXBnk5/+AeTDMg+OFZRZpqeNsjttPT9SvNkdA23XtPGWD5hzLonX5/gM+7BN43j8P42kgZvOdJi0B/hpqMrAgMB9nmZH6cjZUakHKlj63dd1oqPEGHgx0Dim/jovLj2JzrYZUgs/aQSx2TnL51Pldzv6rG6IcufkYTl9GOHFF1B3A9He69o+wLgyGtonYCsVv4kna97sugVxWovW6NqhwdV+uoUTQ2LxLpBGSb5+jXOoClCuJcnBdu+DcZeTyhDnjNToh3YomNAHe2sSz9hO8ImzT/1ATFD+Ql7ODcOE2Ju0xGHaVIqx3aU/E8FOOpjwVDEzAL84lM0VGbSrowEIBNOabJMk1unwmfyhMiPkKafFK+y1yHzESevHQdP8kQA4/Ra+xj9Cpi1GDoC87REAPuyi8gPWYX7bREuQUngHKby3IpIJgXNnfZhwpABOlylrZe3CBDyLlO9IvueecBI9f9a36gOxdM40dUKpr/rr9rTDTwmRDFxNLy5kdE1rnSGF0FOjXHjgLtFoGUFo46oAxJgyGPUMI66M//fBTsik1hmC/Dd5QOLLlscszBBLtgYgM3YBco7oQmIR2HGOePUdeDCv/TIe3/GsxPPmnYqQnNoVmhc=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0MjYzMjA4NCwKICAicHJvZmlsZUlkIiA6ICI2NmRmYzFmNTRlNTU0ZTZmODJjNTA5ZjM1NTJiYTkwZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJadWFyaWciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTRhN2FhYzA4NTkzYTFhMGJjNjY2NmZlMGFlZWRmYjE5NWQ0MTNmYzljZjg3YzczZjRhOGMwNGRhNjQxODg1NyIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Accessory Power: §6+5\",1:\"\",2:\"§7Saves §a95% §7of your §6Coins §7on death,\",3:\"§7but is even more fragile!\",4:\"\",5:\"§eRight-click to view recipes!\",6:\"\",7:\"§8Works while in Accessory Bag!\",8:\"§a§lUNCOMMON ACCESSORY\"],Name:\"§aCracked Piggy Bank\"}}",
     "damage": 3,
     "lore": [
       "§7Accessory Power: §6+5",
       "",
-      "§7Saves §a75% §7of your §6Coins §7on death,",
+      "§7Saves §a95% §7of your §6Coins §7on death,",
       "§7but is even more fragile!",
       "",
       "§eRight-click to view recipes!",
@@ -56422,7 +56424,7 @@
     "internalname": "CRACKED_PIGGY_BANK",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Cracked_Piggy_Bank"
@@ -57937,22 +57939,23 @@
   "CROESUS_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Croesus (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"27f353c0-4c05-2c6e-95f1-08c837210d91\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FiOGU2M2FiYzBlYzJkMDI4OTAwMjg3YWM3ZTcxZGJmNDQ3ZWU3MDkxYzlmZjA3ODVmYTE5ZTg4MGIzMDgxNSJ9fX0=\"}]},Name:\"27f353c0-4c05-2c6e-95f1-08c837210d91\"},display:{Lore:[0:\"\"],Name:\"§9Croesus (NPC)\"},ExtraAttributes:{id:\"CROESUS_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CROESUS_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"bdf7f0f9-1199-2246-b160-7c4aa13e5ad6\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWI4ZTYzYWJjMGVjMmQwMjg5MDAyODdhYzdlNzFkYmY0NDdlZTcwOTFjOWZmMDc4NWZhMTllODgwYjMwODE1IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJkZjdmMGY5MTE5OTIyNDZiMTYwN2M0YWExM2U1YWQ2IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTgwMjU0MDd9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Croesus (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "CROESUS_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -21,
-    "y": 121,
-    "z": -13,
-    "island": "dungeon_hub",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Croesus"
-    ]
+    ],
+    "x": -28,
+    "y": 119,
+    "z": 35,
+    "island": "dungeon_hub"
   },
   "CROOKED_ARTIFACT": {
     "itemid": "minecraft:skull",
@@ -60181,10 +60184,10 @@
     ]
   },
   "CULTIST_SOWKD_NPC": {
-    "itemid": "minecraft:armor_stand",
+    "itemid": "minecraft:skull",
     "displayname": "§9Cultist Sowkd (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"CULTIST_SOWKD_NPC\"},HideFlags:254,ItemModel:\"minecraft:armor_stand\",display:{Lore:[0:\"\"],Name:\"§9Cultist Sowkd (NPC)\"}}",
-    "damage": 0,
+    "nbttag": "{ExtraAttributes:{id:\"CULTIST_SOWKD_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"f3c48a96-7c2f-2a2e-ba67-a4520ee25fbc\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODYzNzAyYmRmZGJkYzI1NDViZWIwYmQ1MjUwZTQyOTk2NTAzMDQyODE2MTBjNDRmMDk5MGY5YTQ3ZWEwMGE1YSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmM2M0OGE5NjdjMmYyYTJlYmE2N2E0NTIwZWUyNWZiYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MjEwNzE0fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Cultist Sowkd (NPC)\"}}",
+    "damage": 3,
     "lore": [
       ""
     ],
@@ -75641,23 +75644,23 @@
   "EMISSARY_SISKO_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Emissary Sisko (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"604f050e-018f-24c8-854f-860eb4b9284c\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhlYmY5Y2FjNWFiNDc5MDNlMWQyZDRjMjRmNjg1YTY2N2YyMDVmOWE2MTc3ZjZhNzYyMWY4NDcxOWU0ODc0NjUifX19\"}]},Name:\"604f050e-018f-24c8-854f-860eb4b9284c\"},display:{Lore:[0:\"\"],Name:\"§9Emissary Sisko (NPC)\"},ExtraAttributes:{id:\"EMISSARY_SISKO_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"EMISSARY_SISKO_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"27eb3c70-bae0-281f-8175-e68566f297c7\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGViZjljYWM1YWI0NzkwM2UxZDJkNGMyNGY2ODVhNjY3ZjIwNWY5YTYxNzdmNmE3NjIxZjg0NzE5ZTQ4NzQ2NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyN2ViM2M3MGJhZTAyODFmODE3NWU2ODU2NmYyOTdjNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MDM2NDcwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Emissary Sisko (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "EMISSARY_SISKO_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": 496,
-    "y": 107,
-    "z": 557,
-    "island": "crystal_hollows",
     "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Emissary_Sisko"
-    ]
+    ],
+    "x": 495,
+    "y": 106,
+    "z": 556,
+    "island": "crystal_hollows"
   },
   "EMISSARY_WILSON_NPC": {
     "itemid": "minecraft:skull",
@@ -89761,23 +89764,23 @@
   "FARMER_JON_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Farmer Jon (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"fa3e882d-e350-2e81-92d0-f76528c2e505\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4MjkwNGQzYzRmY2U4MjkxNzE4ZGFlOTA5OTVlMTM3Mzg3MWNiNjllMjI4Y2MyMDQ0OTU2MjBhMWEwZWM1MGEifX19\"}]},Name:\"fa3e882d-e350-2e81-92d0-f76528c2e505\"},display:{Lore:[0:\"\"],Name:\"§9Farmer Jon (NPC)\"},ExtraAttributes:{id:\"FARMER_JON_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"FARMER_JON_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"0c8035a3-ca80-2fa9-b9d8-436900998466\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjgyOTA0ZDNjNGZjZTgyOTE3MThkYWU5MDk5NWUxMzczODcxY2I2OWUyMjhjYzIwNDQ5NTYyMGExYTBlYzUwYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwYzgwMzVhM2NhODAyZmE5YjlkODQzNjkwMDk5ODQ2NiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzE4NDAwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Farmer Jon (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "FARMER_JON_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": 168,
-    "y": 92,
-    "z": -598,
-    "island": "farming_1",
     "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Farmer_Jon"
-    ]
+    ],
+    "x": 167,
+    "y": 91,
+    "z": -599,
+    "island": "farming_1"
   },
   "FARMER_ORB": {
     "itemid": "minecraft:skull",
@@ -91083,7 +91086,7 @@
   "FEAST_BAKER_SCOTT_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Feast Baker Scott (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"FEAST_BAKER_SCOTT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"255c1d73-1d18-22af-97e8-f323fcfd03c5\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU1NGY2YzRmODFiMGEwYzg5MzUzMDYyOTk1Mjk0YmI2YWE3NTViMzJmZDE2NjI5NDk3N2I4ZDZkNDVhNDliYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyNTVjMWQ3MzFkMTgyMmFmOTdlOGYzMjNmY2ZkMDNjNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2ODM3MzEzOTM5fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Only appears during the §eHarvest Feast §7event!\"],Name:\"§9Feast Baker Scott (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"FEAST_BAKER_SCOTT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c12b4861-2dd7-2287-aa05-d95d65fdf25d\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU1NGY2YzRmODFiMGEwYzg5MzUzMDYyOTk1Mjk0YmI2YWE3NTViMzJmZDE2NjI5NDk3N2I4ZDZkNDVhNDliYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjMTJiNDg2MTJkZDcyMjg3YWEwNWQ5NWQ2NWZkZjI1ZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3Njk4NDUwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Only appears during the §eHarvest Feast §7event!\"],Name:\"§9Feast Baker Scott (NPC)\"}}",
     "damage": 3,
     "lore": [
       "§7Only appears during the §eHarvest Feast §7event!"
@@ -91091,7 +91094,7 @@
     "internalname": "FEAST_BAKER_SCOTT_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Feast_Baker_Scott"
@@ -103550,7 +103553,7 @@
   "FRIENDLY_HIKER_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Friendly Hiker (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"FRIENDLY_HIKER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"03c2d65a-9286-2cf9-9499-5b8877a1a78f\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzM1YTIwZjU3ODBjNjY3YzVmNTc2YmE2MzA3ZGI2MWIzNWEzYzlmM2FkYzZhODY1NDU0NzI1ZjRlNzdhMTEyIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6IjAzYzJkNjVhOTI4NjJjZjk5NDk5NWI4ODc3YTFhNzhmIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3ODQzNTk3NTA0Mjd9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Friendly Hiker (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"FRIENDLY_HIKER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"bcfceba1-4604-2a3d-9160-857a2b765dcb\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzM1YTIwZjU3ODBjNjY3YzVmNTc2YmE2MzA3ZGI2MWIzNWEzYzlmM2FkYzZhODY1NDU0NzI1ZjRlNzdhMTEyIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJjZmNlYmExNDYwNDJhM2Q5MTYwODU3YTJiNzY1ZGNiIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTg2OTY0NTB9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Friendly Hiker (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -103558,7 +103561,7 @@
     "internalname": "FRIENDLY_HIKER_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Friendly_Hiker"
@@ -104381,7 +104384,7 @@
   "FROSTY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Frosty (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"FROSTY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"f9112272-864d-2c4b-bd48-4aa01f873e0a\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE2Zjk2Yzc1NmRlZmVlNjM5MDg5YjcwMjkwMTQzMTA3MjRkZjBlZjMwYzc1MTBmMmQ3MmFjOWUwZGFjZjdkMyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmOTExMjI3Mjg2NGQyYzRiYmQ0ODRhYTAxZjg3M2UwYSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNjc4MzcwMDg1fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Frosty (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"FROSTY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"ef4cf2f7-594c-2009-b058-0eaf2f0a5362\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE2Zjk2Yzc1NmRlZmVlNjM5MDg5YjcwMjkwMTQzMTA3MjRkZjBlZjMwYzc1MTBmMmQ3MmFjOWUwZGFjZjdkMyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlZjRjZjJmNzU5NGMyMDA5YjA1ODBlYWYyZjBhNTM2MiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTc5MjU3fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Frosty (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -104389,7 +104392,7 @@
     "internalname": "FROSTY_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc1.21.11+g6ee9ec8a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Frosty"
@@ -104650,7 +104653,7 @@
   "FROZEN_ALEX_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Frozen Alex (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"FROZEN_ALEX_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e838fe9a-1ba2-24ba-b9fe-33817ec0d263\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTlhOWViMWZiYTU2Y2Q0NjIxYTVmN2Y2Mjk3OTNjYzFkMzYxODA4N2VlYTM2ZTE4YTUwYjVjOWFkYjNkNmE4NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlODM4ZmU5YTFiYTIyNGJhYjlmZTMzODE3ZWMwZDI2MyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc1NDM3NDc3OTk0fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Frozen Alex (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"FROZEN_ALEX_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"036edba9-9275-2f20-8014-7ff55d5985b1\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTlhOWViMWZiYTU2Y2Q0NjIxYTVmN2Y2Mjk3OTNjYzFkMzYxODA4N2VlYTM2ZTE4YTUwYjVjOWFkYjNkNmE4NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwMzZlZGJhOTkyNzUyZjIwODAxNDdmZjU1ZDU5ODViMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTkwMDY2fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Frozen Alex (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -104658,7 +104661,7 @@
     "internalname": "FROZEN_ALEX_NPC",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.1.0-dev+mc1.21.11+g19f28a05",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Frozen_Alex"
@@ -106368,22 +106371,23 @@
   "GARY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Gary (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"f062ba5e-4ba6-2ffe-9d8c-4c5e5623b55c\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2IwZTJlZjhiNDdkNjNkYmEzNzU1ODgxMTgxOGQxY2I2MjkzYWQwZTMyODRjMDIwNTFjY2ZjNGQ5MTE4MzliYmYifX19\"}]},Name:\"f062ba5e-4ba6-2ffe-9d8c-4c5e5623b55c\"},display:{Lore:[0:\"\"],Name:\"§9Gary (NPC)\"},ExtraAttributes:{id:\"GARY_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GARY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"8059cd02-4bb7-24e4-a101-e10b483f9c4f\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjBlMmVmOGI0N2Q2M2RiYTM3NTU4ODExODE4ZDFjYjYyOTNhZDBlMzI4NGMwMjA1MWNjZmM0ZDkxMTgzOWJiZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI4MDU5Y2QwMjRiYjcyNGU0YTEwMWUxMGI0ODNmOWM0ZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDEyNTA2fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Gary (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "GARY_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": 54,
-    "y": 104,
-    "z": 57,
-    "island": "winter",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Gary"
-    ]
+    ],
+    "x": 53,
+    "y": 103,
+    "z": 56,
+    "island": "winter"
   },
   "GAUNTLET_OF_CONTAGION": {
     "itemid": "minecraft:paper",
@@ -106501,7 +106505,7 @@
   "GEMMA_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Gemma (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"GEMMA_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"a1018dca-5138-2f3f-b306-9c32400eb150\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGU0MjAxNWQwYmZhODU1Zjk5ZDA5YWYwNmYzMjc5MGQ5ZTM5MzgzOTYxNzY2ZDhlMmM4ZjE2MDQ1ODUyNDViOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhMTAxOGRjYTUxMzgyZjNmYjMwNjljMzI0MDBlYjE1MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzkxMzg1NDY2MTU5fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Gemma (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GEMMA_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"64c0cfab-bff6-2655-80fa-eaf2cf4d497e\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGU0MjAxNWQwYmZhODU1Zjk5ZDA5YWYwNmYzMjc5MGQ5ZTM5MzgzOTYxNzY2ZDhlMmM4ZjE2MDQ1ODUyNDViOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2NGMwY2ZhYmJmZjYyNjU1ODBmYWVhZjJjZjRkNDk3ZSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MDQzMTUxfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Gemma (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -106509,7 +106513,7 @@
     "internalname": "GEMMA_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Gemma"
@@ -107539,6 +107543,25 @@
       "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Minion_XII_Upgrade_Stone"
     ]
   },
+  "GENEROW_NPC": {
+    "itemid": "minecraft:skull",
+    "displayname": "§9Generow (NPC)",
+    "nbttag": "{ExtraAttributes:{id:\"GENEROW_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"ce868cd4-4ccb-2de8-92eb-edc099cedff4\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGEwMGRkYTU3ZTliMjY1MzFiNDA5OWEwYThmYzUyNmVlOGNiODU5MWU2Zjk1YWM5MTUxZmI4NGRlNGNlMmY5MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjZTg2OGNkNDRjY2IyZGU4OTJlYmVkYzA5OWNlZGZmNCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTgxMjE1fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Only appears during §fDecember§8.\"],Name:\"§9Generow (NPC)\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Only appears during §fDecember§8."
+    ],
+    "internalname": "GENEROW_NPC",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": [],
+    "island": "winter",
+    "x": -11,
+    "y": 76,
+    "z": 93
+  },
   "GEOMETRIC_ODDITY": {
     "itemid": "minecraft:paper",
     "displayname": "§9Geometric Oddity",
@@ -107600,22 +107623,23 @@
   "GEONATHAN_GREATFORGE_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Geonathan Greatforge (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"2433a959-7e11-23a8-8727-37ab19821143\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIxM2NmMGNhNzlhMzYxMWI4ZTA1ZmU5ZTI2NGZiMmJmOGQyN2U0NjRkYzEyZGM2ZTk1ZGQwYWUwYzMzNWE1NjEifX19\"}]},Name:\"2433a959-7e11-23a8-8727-37ab19821143\"},display:{Lore:[0:\"\"],Name:\"§9Geonathan Greatforge (NPC)\"},ExtraAttributes:{id:\"GEONATHAN_GREATFORGE_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GEONATHAN_GREATFORGE_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"0cb0a613-6c83-2c21-8985-8a3fcff4f5bc\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEzY2YwY2E3OWEzNjExYjhlMDVmZTllMjY0ZmIyYmY4ZDI3ZTQ2NGRjMTJkYzZlOTVkZDBhZTBjMzM1YTU2MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwY2IwYTYxMzZjODMyYzIxODk4NThhM2ZjZmY0ZjViYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MDMyNTk3fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Geonathan Greatforge (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "GEONATHAN_GREATFORGE_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": 531,
-    "y": 107,
-    "z": 557,
-    "island": "crystal_hollows",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Geonathan_Greatforge"
-    ]
+    ],
+    "x": 530,
+    "y": 106,
+    "z": 556,
+    "island": "crystal_hollows"
   },
   "GEORGE_NPC": {
     "itemid": "minecraft:skull",
@@ -114668,7 +114692,7 @@
           },
           {
             "id": "GOLDEN_POWDER",
-            "chance": "0.1%"
+            "chance": "0.5%"
           },
           {
             "id": "GHOUL;0",
@@ -117791,23 +117815,23 @@
   "GRANDMA_WOLF_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Grandma Wolf (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"59d8ec1f-2f3c-21fe-aaf0-cb50a0606451\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgzOTE5M2MwOWJjYWQ5ZDFmOTAxYWZlZjRlMmMwY2FkODNhYWUxYTU3MDMzNWMzZWNiYzdkMDVmZGUxOTg3OTUifX19\"}]},Name:\"59d8ec1f-2f3c-21fe-aaf0-cb50a0606451\"},display:{Lore:[0:\"\"],Name:\"§9Grandma Wolf (NPC)\"},ExtraAttributes:{id:\"GRANDMA_WOLF_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GRANDMA_WOLF_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"556ace94-7ffe-2af1-83c8-aeddb9f0cba3\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM5MTkzYzA5YmNhZDlkMWY5MDFhZmVmNGUyYzBjYWQ4M2FhZTFhNTcwMzM1YzNlY2JjN2QwNWZkZTE5ODc5NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1NTZhY2U5NDdmZmUyYWYxODNjOGFlZGRiOWYwY2JhMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTUxNTY3fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Grandma Wolf (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "GRANDMA_WOLF_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -281,
-    "y": 123,
-    "z": -190,
-    "island": "combat_1",
     "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Grandma_Wolf"
-    ]
+    ],
+    "x": -282,
+    "y": 122,
+    "z": -191,
+    "island": "combat_1"
   },
   "GRAND_EXP_BOTTLE": {
     "itemid": "minecraft:experience_bottle",
@@ -121700,22 +121724,23 @@
   "GUBER_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Guber (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"bbb39f44-f818-2319-8de6-403bdfa13e19\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhmY2M1M2E4NjBjNGQ2MjFiYjc1ZmM4NmI5N2IxMmNiM2Q2ZDk3N2Y4ZWI5ODNlNzQ1OGY1ZTI2MWIzZDEyNzkifX19\"}]},Name:\"bbb39f44-f818-2319-8de6-403bdfa13e19\"},display:{Lore:[0:\"\"],Name:\"§9Guber (NPC)\"},ExtraAttributes:{id:\"GUBER_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GUBER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"a9f20412-52f8-270b-826b-1aad7842009c\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGZjYzUzYTg2MGM0ZDYyMWJiNzVmYzg2Yjk3YjEyY2IzZDZkOTc3ZjhlYjk4M2U3NDU4ZjVlMjYxYjNkMTI3OSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhOWYyMDQxMjUyZjgyNzBiODI2YjFhYWQ3ODQyMDA5YyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NDE0MjA4fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Guber (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "GUBER_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -494,
-    "y": 122,
-    "z": -241,
-    "island": "combat_3",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Guber"
-    ]
+    ],
+    "x": -495,
+    "y": 121,
+    "z": -242,
+    "island": "combat_3"
   },
   "GUILDFORD_NPC": {
     "itemid": "minecraft:skull",
@@ -121741,22 +121766,23 @@
   "GULLIVER_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Gulliver (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"554742a1-1d83-24de-8a46-8bf71ca70e7a\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg3NzkxYWNkNDg2OGI1ZjJiMmMxNzU2YWY5M2I1M2RlMTIwYmRmNzMyYjA1NmJhZDYwMjcyNjVkYmIxMTM1ZjUifX19\"}]},Name:\"554742a1-1d83-24de-8a46-8bf71ca70e7a\"},display:{Lore:[0:\"\"],Name:\"§9Gulliver (NPC)\"},ExtraAttributes:{id:\"GULLIVER_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GULLIVER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"64f4c456-199c-2e67-b029-4c3ab9754d08\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODc3OTFhY2Q0ODY4YjVmMmIyYzE3NTZhZjkzYjUzZGUxMjBiZGY3MzJiMDU2YmFkNjAyNzI2NWRiYjExMzVmNSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2NGY0YzQ1NjE5OWMyZTY3YjAyOTRjM2FiOTc1NGQwOCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDI3OTg2fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Gulliver (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "GULLIVER_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": 69,
-    "y": 106,
-    "z": 34,
-    "island": "winter",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Gulliver"
-    ]
+    ],
+    "x": 68,
+    "y": 105,
+    "z": 33,
+    "island": "winter"
   },
   "GUNTHER_RIFT_NPC": {
     "itemid": "minecraft:skull",
@@ -124212,22 +124238,23 @@
   "HATTIE_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Hattie (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"6432d4bd-ebb5-20c4-9d25-36401ad8211d\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2E4NzQxZTFiZTdjY2VlN2E3YjY2ZDE5YWMwZjZmNDM2ZmFlNjhkNGFkZjNlNzVkMjBmNTk1MjIxYzIyOTMwMSJ9fX0=\"}]},Name:\"6432d4bd-ebb5-20c4-9d25-36401ad8211d\"},display:{Lore:[0:\"\"],Name:\"§9Hattie (NPC)\"},ExtraAttributes:{id:\"HATTIE_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HATTIE_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"b428320f-0230-279f-8fa6-02c6cb10f360\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTg3NDFlMWJlN2NjZWU3YTdiNjZkMTlhYzBmNmY0MzZmYWU2OGQ0YWRmM2U3NWQyMGY1OTUyMjFjMjI5MzAxIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImI0MjgzMjBmMDIzMDI3OWY4ZmE2MDJjNmNiMTBmMzYwIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTkzNTcxODV9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Hattie (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "HATTIE_NPC",
     "clickcommand": "",
-    "modver": "",
-    "x": 18,
-    "y": 72,
-    "z": 15,
-    "island": "fishing_1",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Hattie"
-    ]
+    ],
+    "x": 17,
+    "y": 71,
+    "z": 14,
+    "island": "fishing_1"
   },
   "HAUNT_ABILITY": {
     "itemid": "minecraft:skull",
@@ -124253,22 +124280,23 @@
   "HAYMITCH_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Haymitch (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"9bda97f6-bdc9-2e14-8a07-3be4308114dc\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg2YjlmNTZiODE3Njc2ZDUxMzU1NjU4NGIzMmJiOWM2YWEwZGRkNTEyZDFkMWFhZGZlNmE1OGEyOTA1MmZlZjgifX19\"}]},Name:\"9bda97f6-bdc9-2e14-8a07-3be4308114dc\"},display:{Lore:[0:\"\"],Name:\"§9Haymitch (NPC)\"},ExtraAttributes:{id:\"HAYMITCH_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HAYMITCH_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"2337289a-6fd2-2e83-a43d-d7ebda12ff19\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODZiOWY1NmI4MTc2NzZkNTEzNTU2NTg0YjMyYmI5YzZhYTBkZGQ1MTJkMWQxYWFkZmU2YTU4YTI5MDUyZmVmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyMzM3Mjg5YTZmZDIyZTgzYTQzZGQ3ZWJkYTEyZmYxOSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTY1MjMxfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Haymitch (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "HAYMITCH_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -202,
-    "y": 84,
-    "z": -236,
-    "island": "combat_1",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Haymitch"
-    ]
+    ],
+    "x": -203,
+    "y": 83,
+    "z": -237,
+    "island": "combat_1"
   },
   "HAY_BALE": {
     "itemid": "minecraft:skull",
@@ -126268,7 +126296,7 @@
   "HENDRIK_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Hendrik (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"HENDRIK_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"02abf9a8-083f-2584-8b6f-7f3c0fad6730\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA1ZmIxYmYyMjI1NDE2ODdmMjZkMDBjZGI2NDI4NWVkZDUzOTZjNWUyOWI2NTc2ZTRlYjExZGVhMjgwMjY3ZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwMmFiZjlhODA4M2YyNTg0OGI2ZjdmM2MwZmFkNjczMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNjc4NDg2MTE2fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Hendrik (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HENDRIK_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"516d25cd-38f3-23dd-8b95-38c1a307240d\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA1ZmIxYmYyMjI1NDE2ODdmMjZkMDBjZGI2NDI4NWVkZDUzOTZjNWUyOWI2NTc2ZTRlYjExZGVhMjgwMjY3ZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1MTZkMjVjZDM4ZjMyM2RkOGI5NTM4YzFhMzA3MjQwZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDQxMDcyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Hendrik (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -126276,7 +126304,7 @@
     "internalname": "HENDRIK_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc1.21.11+g6ee9ec8a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Hendrik"
@@ -128800,7 +128828,7 @@
   "HOODED_OCCULTIST_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Hooded Occultist (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"HOODED_OCCULTIST_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"302ad58b-4592-2b69-9338-1a022e2327fc\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU5OTEyZDM2NzhhMWViY2MwN2U5ZGU3M2YxMGViYjRmNTYxMzY2M2U3NjU0NmM0MTYxYTVmMjliYjE2ODI4OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzMDJhZDU4YjQ1OTIyYjY5OTMzODFhMDIyZTIzMjdmYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg1NDg5NzA4NDIzfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Hooded Occultist (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HOODED_OCCULTIST_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"3f50b2df-ff88-2595-93db-e35391d8a059\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU5OTEyZDM2NzhhMWViY2MwN2U5ZGU3M2YxMGViYjRmNTYxMzY2M2U3NjU0NmM0MTYxYTVmMjliYjE2ODI4OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzZjUwYjJkZmZmODgyNTk1OTNkYmUzNTM5MWQ4YTA1OSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4OTY5MjQ0fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Hooded Occultist (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -128808,12 +128836,15 @@
     "internalname": "HOODED_OCCULTIST_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Hooded_Occultist"
     ],
-    "island": "foraging_3"
+    "island": "foraging_3",
+    "x": -686,
+    "y": 17,
+    "z": 232
   },
   "HOOTIE_NPC": {
     "itemid": "minecraft:skull",
@@ -131348,23 +131379,23 @@
   "HUB_SELECTOR_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Hub Selector (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"65e89a78-9567-25d3-8d1b-b3e2a0120f14\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzUzMTRkMjc4NDRlYWRlYTU1MDM1ZTM1MDU3NWExOWVhMGU0NGMxNTVlMDhiZGNhYTEwOTFlYTExNDNiNmVkODMifX19\"}]},Name:\"65e89a78-9567-25d3-8d1b-b3e2a0120f14\"},display:{Lore:[0:\"\"],Name:\"§9Hub Selector (NPC)\"},ExtraAttributes:{id:\"HUB_SELECTOR_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HUB_SELECTOR_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"96913b51-ad61-2bea-9c90-7fd94a4a42f6\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTMxNGQyNzg0NGVhZGVhNTUwMzVlMzUwNTc1YTE5ZWEwZTQ0YzE1NWUwOGJkY2FhMTA5MWVhMTE0M2I2ZWQ4MyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI5NjkxM2I1MWFkNjEyYmVhOWM5MDdmZDk0YTRhNDJmNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3ODA3NTEwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Hub Selector (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "HUB_SELECTOR_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -10,
-    "y": 71,
-    "z": -67,
-    "island": "hub",
     "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Hub_Selector"
-    ]
+    ],
+    "x": -6,
+    "y": 69,
+    "z": -23,
+    "island": "hub"
   },
   "HUB_WIZARD_TOWER_TRAVEL_SCROLL": {
     "itemid": "minecraft:map",
@@ -131449,7 +131480,7 @@
   "HUNGRY_HIKER_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Hungry Hiker (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"HUNGRY_HIKER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c6e69302-0fb1-207e-93de-64794698468e\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZmOWI5YjYyNDA0YzVjZjk0YzM4NWM3ZjFjODZhZGRlMGQ5YWVmOWE5Y2QyOWUyYWI1ODNmYTFkZTYzZjQyNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjNmU2OTMwMjBmYjEyMDdlOTNkZTY0Nzk0Njk4NDY4ZSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0MzU5NzUzOTIwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Hungry Hiker (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HUNGRY_HIKER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"a54d0b7d-8ad1-2240-90ee-7b0c7489e3b2\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZmOWI5YjYyNDA0YzVjZjk0YzM4NWM3ZjFjODZhZGRlMGQ5YWVmOWE5Y2QyOWUyYWI1ODNmYTFkZTYzZjQyNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhNTRkMGI3ZDhhZDEyMjQwOTBlZTdiMGM3NDg5ZTNiMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzA1ODgwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Hungry Hiker (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -131457,7 +131488,7 @@
     "internalname": "HUNGRY_HIKER_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Hungry_Hiker"
@@ -131491,22 +131522,23 @@
   "HUNTER_AVA_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Hunter Ava (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"66463136-69c0-2363-a054-a157c7a5e53b\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2E3ZGM5NGZiNzE2NWY3NDcwZmYyNTU3YmQzYmNkYTU3OThkZDNmYWZiOTk5MTUwNGZjY2ZhZDcyMWNjNDIyNjIifX19\"}]},Name:\"66463136-69c0-2363-a054-a157c7a5e53b\"},display:{Lore:[0:\"\"],Name:\"§9Hunter Ava (NPC)\"},ExtraAttributes:{id:\"HUNTER_AVA_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HUNTER_AVA_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"47f29c5e-f13a-22ec-9cee-09b07aded265\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTdkYzk0ZmI3MTY1Zjc0NzBmZjI1NTdiZDNiY2RhNTc5OGRkM2ZhZmI5OTkxNTA0ZmNjZmFkNzIxY2M0MjI2MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0N2YyOWM1ZWYxM2EyMmVjOWNlZTA5YjA3YWRlZDI2NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzQ2MzI3fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Hunter Ava (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "HUNTER_AVA_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": 320,
-    "y": 103,
-    "z": -470,
-    "island": "farming_1",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Hunter_Ava"
-    ]
+    ],
+    "x": 319,
+    "y": 102,
+    "z": -471,
+    "island": "farming_1"
   },
   "HUNTER_BILLY_NPC": {
     "itemid": "minecraft:skull",
@@ -132011,7 +132043,7 @@
   "HUSBANDRY_MERCHANT_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Husbandry Merchant (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"HUSBANDRY_MERCHANT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"77634c5b-9f74-283b-bd43-fb7e458f65f6\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTRkZDcwOGYzZjY0ODFhZDUyMmRhMTg3ODQzMjNhNmM1ZjQwZTI5NWZmM2NkODk4ZjZlZWU2NDFhZjRmNGYxOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3NzYzNGM1YjlmNzQyODNiYmQ0M2ZiN2U0NThmNjVmNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0MTU5MjUzNjQyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Husbandry Merchant (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HUSBANDRY_MERCHANT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"488c38f6-1b9f-21fe-a1a7-fbec12eefb75\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTRkZDcwOGYzZjY0ODFhZDUyMmRhMTg3ODQzMjNhNmM1ZjQwZTI5NWZmM2NkODk4ZjZlZWU2NDFhZjRmNGYxOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0ODhjMzhmNjFiOWYyMWZlYTFhN2ZiZWMxMmVlZmI3NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4Njg5NjQ1fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Husbandry Merchant (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -132019,7 +132051,7 @@
     "internalname": "HUSBANDRY_MERCHANT_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Husbandry_Merchant"
@@ -132151,7 +132183,11 @@
         ],
         "result": "BEGINNER_HUSBANDRY_SACK:1"
       }
-    ]
+    ],
+    "island": "farming_1",
+    "x": 116,
+    "y": 73,
+    "z": -256
   },
   "HYDRA_HEART": {
     "itemid": "minecraft:paper",
@@ -133955,7 +133991,7 @@
   "IKE_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Ike (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"IKE_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"dfcd42db-4e9b-2e92-b78f-055fff62c77b\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTAxMzAyNzFjODE2ZTM2YWIxN2Y4ZWY1ZWYwNjMwNGM4Y2JkYTk1MjMwNzg4Mjg1NDEyYmY1MzQ2NmIwNzAzNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkZmNkNDJkYjRlOWIyZTkyYjc4ZjA1NWZmZjYyYzc3YiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNzUyNzUxMDgxfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Ike (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"IKE_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"02fcfff5-a2d7-2263-b7fa-3b1dc5b36e6c\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTAxMzAyNzFjODE2ZTM2YWIxN2Y4ZWY1ZWYwNjMwNGM4Y2JkYTk1MjMwNzg4Mjg1NDEyYmY1MzQ2NmIwNzAzNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwMmZjZmZmNWEyZDcyMjYzYjdmYTNiMWRjNWIzNmU2YyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTU3ODgwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Ike (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -133963,7 +133999,7 @@
     "internalname": "IKE_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc1.21.11+g6ee9ec8a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Ike"
@@ -137097,8 +137133,8 @@
   },
   "INFINITE_SPIRIT_LEAP": {
     "itemid": "minecraft:skull",
-    "displayname": "§5Infinileap",
-    "nbttag": "{ExtraAttributes:{id:\"INFINITE_SPIRIT_LEAP\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"14919e1b-9d97-39f7-bf3f-0050bddcef8b\",Properties:{textures:[0:{Name:\"textures\",Signature:\"Z3yA2q2tmfBNE8C3OdNOrOGLRFaQ0sABP+BGW5PKMDGqBpzgVkQm8d95GSwmEQ9HTTSKlvNwx/Jfrb+mHrSAMRDV02m/SPhLUuOXMY8rQeFAKEonMil0WuOnt3tJPmp/vIYYsKhhwHy2pGu4HqmZupzXkW4l+cCRn4ZgWnd5wWQYWq0gvt3Pd7oNs/u3vjdCPas/fiOzn4ijXfZy2bIbJXyBVpf1DBq6oH0YFTvFFbcOq4AdC3Tzoy84bQGNrcgP4S1Ah9dPo3GWTcZNVxO2kF8gfBIK7RSPH72MaVGEQBPeA/gWicq8T9YxfEMlUnfjqfdJO5MJ5psugJjhbsfh0Pys0giz8BAW2rKW6dLLwnJfWM/OA36D4ZelA7iWbchkzU1IyRMDIYqsjApmfFRCyNFcR/PBwd8rPCsV49cq1EFk1tR58LMsHhkuMBJQyiBrq61saxxEcP8NFZnRc2+3+w9u+y+ge7EnRDs2x34wa+aBQKRZezS1EgZe61aH3kWGPBFh6v3ki5aocVuyGd8gjKlW80iOBrwimoiRRtSpdSQ+boo8g7GtP+gn+cRYP9miPsz5DiBTnHk8CYdO19JPm+je0PFKpv+/jpUkBAwG8YbQihSk7Dktb5MecWzy97SWTFOx+iO7HorXzTBiOZgXj4+kp4Ptqc8rtx57583Vybk=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY1MjE0NjYxMjc0MiwKICAicHJvZmlsZUlkIiA6ICI5ZWU3NTUxOGQyZWE0Y2Q4OGJiNGI1YTZkNmVhNTFjYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaWNyb3MxMTgyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzM3N2Q0YTIwNmQ3NzU3ZjQ3OWYzMzJlYzFhMmJiYmVlNTdjZWY5NzU2OGRkODhkZjgxZjQ4NjRhZWU3ZDNkOTgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§6Ability: Spirit Leap §e§lRIGHT CLICK\",1:\"§7Allows you to teleport to any teammate! Grants\",2:\"§a1 §7second of immunity after teleporting,\",3:\"§7immunity is cancelled upon dealing damage.\",4:\"§8Cooldown: §a2s\",5:\"\",6:\"§cDungeons only!\",7:\"\",8:\"§5§lEPIC DUNGEON ITEM\"],Name:\"§5Infinileap\"}}",
+    "displayname": "§5InfiniLeap™",
+    "nbttag": "{ExtraAttributes:{id:\"INFINITE_SPIRIT_LEAP\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"14919e1b-9d97-39f7-bf3f-0050bddcef8b\",Properties:{textures:[0:{Name:\"textures\",Signature:\"Z3yA2q2tmfBNE8C3OdNOrOGLRFaQ0sABP+BGW5PKMDGqBpzgVkQm8d95GSwmEQ9HTTSKlvNwx/Jfrb+mHrSAMRDV02m/SPhLUuOXMY8rQeFAKEonMil0WuOnt3tJPmp/vIYYsKhhwHy2pGu4HqmZupzXkW4l+cCRn4ZgWnd5wWQYWq0gvt3Pd7oNs/u3vjdCPas/fiOzn4ijXfZy2bIbJXyBVpf1DBq6oH0YFTvFFbcOq4AdC3Tzoy84bQGNrcgP4S1Ah9dPo3GWTcZNVxO2kF8gfBIK7RSPH72MaVGEQBPeA/gWicq8T9YxfEMlUnfjqfdJO5MJ5psugJjhbsfh0Pys0giz8BAW2rKW6dLLwnJfWM/OA36D4ZelA7iWbchkzU1IyRMDIYqsjApmfFRCyNFcR/PBwd8rPCsV49cq1EFk1tR58LMsHhkuMBJQyiBrq61saxxEcP8NFZnRc2+3+w9u+y+ge7EnRDs2x34wa+aBQKRZezS1EgZe61aH3kWGPBFh6v3ki5aocVuyGd8gjKlW80iOBrwimoiRRtSpdSQ+boo8g7GtP+gn+cRYP9miPsz5DiBTnHk8CYdO19JPm+je0PFKpv+/jpUkBAwG8YbQihSk7Dktb5MecWzy97SWTFOx+iO7HorXzTBiOZgXj4+kp4Ptqc8rtx57583Vybk=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY1MjE0NjYxMjc0MiwKICAicHJvZmlsZUlkIiA6ICI5ZWU3NTUxOGQyZWE0Y2Q4OGJiNGI1YTZkNmVhNTFjYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaWNyb3MxMTgyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzM3N2Q0YTIwNmQ3NzU3ZjQ3OWYzMzJlYzFhMmJiYmVlNTdjZWY5NzU2OGRkODhkZjgxZjQ4NjRhZWU3ZDNkOTgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§6Ability: Spirit Leap §e§lRIGHT CLICK\",1:\"§7Allows you to teleport to any teammate! Grants\",2:\"§a1 §7second of immunity after teleporting,\",3:\"§7immunity is cancelled upon dealing damage.\",4:\"§8Cooldown: §a2s\",5:\"\",6:\"§cDungeons only!\",7:\"\",8:\"§5§lEPIC DUNGEON ITEM\"],Name:\"§5InfiniLeap™\"}}",
     "damage": 3,
     "lore": [
       "§6Ability: Spirit Leap §e§lRIGHT CLICK",
@@ -137114,21 +137150,21 @@
     "internalname": "INFINITE_SPIRIT_LEAP",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g0c5f541d",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Infinileap"
     ]
   },
   "INFINITE_SUPERBOOM_TNT": {
-    "itemid": "minecraft:tnt",
-    "displayname": "§5Infinityboom TNT",
-    "nbttag": "{ExtraAttributes:{id:\"INFINITE_SUPERBOOM_TNT\"},HideFlags:254,ItemModel:\"minecraft:tnt\",display:{Lore:[0:\"§7Instantly breaks weak walls. Can be\",1:\"§7used to blow up Crypts in §cThe\",2:\"§cCatacombs §7and §5Crystal Hollows§7.\",3:\"\",4:\"§8Cooldown: §a2s\",5:\"\",6:\"§5§lEPIC\"],Name:\"§5Infinityboom TNT\"},ench:[]}",
+    "itemid": "minecraft:paper",
+    "displayname": "§5InfiniBoom™ TNT",
+    "nbttag": "{ExtraAttributes:{id:\"INFINITE_SUPERBOOM_TNT\"},HideFlags:254,ItemModel:\"minecraft:tnt\",display:{Lore:[0:\"§7Blows up cracked brick walls and\",1:\"§7crypts, which are typically found in\",2:\"§cDungeons §7and the  §5Crystal Hollows§7.\",3:\"\",4:\"§8Cooldown: §a2s\",5:\"\",6:\"§5§lEPIC\"],Name:\"§5InfiniBoom™ TNT\"},ench:[]}",
     "damage": 0,
     "lore": [
-      "§7Instantly breaks weak walls. Can be",
-      "§7used to blow up Crypts in §cThe",
-      "§cCatacombs §7and §5Crystal Hollows§7.",
+      "§7Blows up cracked brick walls and",
+      "§7crypts, which are typically found in",
+      "§cDungeons §7and the  §5Crystal Hollows§7.",
       "",
       "§8Cooldown: §a2s",
       "",
@@ -137137,7 +137173,7 @@
     "internalname": "INFINITE_SUPERBOOM_TNT",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Infinityboom_TNT"
@@ -141196,7 +141232,7 @@
   "JONESY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Jonesy (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"JONESY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e91a4c70-9338-284a-9b1d-9d3b582b6e00\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzJhMzY1OWU2Yjk5NjQ2ZjJkNGFiMWM3YjNhMWM5MjExM2JiZDk3YjczZGY5MTlhZTAxNGJlZGE4N2I4ZGFhYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlOTFhNGM3MDkzMzgyODRhOWIxZDlkM2I1ODJiNmUwMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc4MTIyODcwNDA4fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Jonesy (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"JONESY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"3273cb08-5127-2ec6-8e6c-6bfc2fd617c1\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzJhMzY1OWU2Yjk5NjQ2ZjJkNGFiMWM3YjNhMWM5MjExM2JiZDk3YjczZGY5MTlhZTAxNGJlZGE4N2I4ZGFhYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzMjczY2IwODUxMjcyZWM2OGU2YzZiZmMyZmQ2MTdjMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MzQ3MDEyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Jonesy (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -141204,7 +141240,7 @@
     "internalname": "JONESY_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Jonesy"
@@ -142568,17 +142604,22 @@
   "JUNKER_JOEL_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Junker Joel (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"04ebfa0d-f40d-22c5-8bc5-ad48473814a9\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FhNDUwM2U3ZjE2MTk4NWQwMjczMWEzMDY3MzVhZTk0ZTQwN2M3OTBmNWViNDdiNjMxMTkwNzdkZDg4MzQ3NmIifX19\"}]},Name:\"04ebfa0d-f40d-22c5-8bc5-ad48473814a9\"},display:{Lore:[0:\"\"],Name:\"§9Junker Joel (NPC)\"},ExtraAttributes:{id:\"JUNKER_JOEL_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"JUNKER_JOEL_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"629e29f4-30de-2bf0-8366-bdc38eae9aa1\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE0NTAzZTdmMTYxOTg1ZDAyNzMxYTMwNjczNWFlOTRlNDA3Yzc5MGY1ZWI0N2I2MzExOTA3N2RkODgzNDc2YiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2MjllMjlmNDMwZGUyYmYwODM2NmJkYzM4ZWFlOWFhMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MzUzNzE4fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Junker Joel (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "JUNKER_JOEL_NPC",
     "clickcommand": "",
-    "modver": "",
-    "x": 7,
-    "y": 73,
-    "z": 5,
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Junker_Joel"
+    ],
+    "x": 6,
+    "y": 72,
+    "z": 4,
     "island": "fishing_1",
     "recipes": [
       {
@@ -142745,10 +142786,6 @@
         ],
         "result": "TREASURE_HOOK:1"
       }
-    ],
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Junker_Joel"
     ]
   },
   "JUNK_ARTIFACT": {
@@ -155720,7 +155757,7 @@
   "MAAIKE_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Maaike (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"MAAIKE_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"d2e2f7f8-ac59-2cfb-b1a7-1a41ecc7eed5\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmVhODY0N2E2MWRhMjUwOTFlNzE3N2VhZDg4Mjk5ZDdkN2I5NGJiNDM5MjQwNDAxYjJlN2EyZGU4M2Q2OTM4NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkMmUyZjdmOGFjNTkyY2ZiYjFhNzFhNDFlY2M3ZWVkNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNjc4Nzg3NjM0fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Maaike (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MAAIKE_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"bb822e23-f6bc-2c43-bc9f-f349761ad003\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmVhODY0N2E2MWRhMjUwOTFlNzE3N2VhZDg4Mjk5ZDdkN2I5NGJiNDM5MjQwNDAxYjJlN2EyZGU4M2Q2OTM4NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJiYjgyMmUyM2Y2YmMyYzQzYmM5ZmYzNDk3NjFhZDAwMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDA2Njc4fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Maaike (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -155728,7 +155765,7 @@
     "internalname": "MAAIKE_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc1.21.11+g6ee9ec8a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Maaike"
@@ -158982,17 +159019,22 @@
   "MALIK_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Malik (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"2e8b3678-7fde-2009-b823-dbb41ec95fb7\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FkMjY1YjAwNGI0MTAwNTJmZjE1YmMwOWFjOGM0OGU4ZWYwY2E5YWE2NmYzN2I0NDY0NDE3NTY2N2YxNGY2MDYifX19\"}]},Name:\"2e8b3678-7fde-2009-b823-dbb41ec95fb7\"},display:{Lore:[0:\"\"],Name:\"§9Malik (NPC)\"},ExtraAttributes:{id:\"MALIK_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MALIK_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"39d4aa8a-8a97-2be0-a533-64f467e3e155\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWQyNjViMDA0YjQxMDA1MmZmMTViYzA5YWM4YzQ4ZThlZjBjYTlhYTY2ZjM3YjQ0NjQ0MTc1NjY3ZjE0ZjYwNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzOWQ0YWE4YThhOTcyYmUwYTUzMzY0ZjQ2N2UzZTE1NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3OTYxOTk3fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Malik (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "MALIK_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -63,
-    "y": 122,
-    "z": 6,
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Malik"
+    ],
+    "x": -50,
+    "y": 119,
+    "z": 10,
     "island": "dungeon_hub",
     "recipes": [
       {
@@ -159023,10 +159065,6 @@
         ],
         "result": "INFINITE_SUPERBOOM_TNT:1"
       }
-    ],
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Malik"
     ]
   },
   "MAMMOTH;4": {
@@ -160514,7 +160552,7 @@
   "MASON_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Mason (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"MASON_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"5387a59c-c4c1-27f4-8f1a-fcf25c654604\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZjYjQyOTYyODVlMzMxYTkzNjAzMDA3MmJlNzE2ZmNiNGI3YmEzZTNmNTQ0Nzc5MzI5NGMwM2VlZTFjOTI3YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1Mzg3YTU5Y2M0YzEyN2Y0OGYxYWZjZjI1YzY1NDYwNCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0MzU5NzQ2MTE5fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Mason (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MASON_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"62e6481f-0f00-2519-a1f6-5805e555ed2d\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZjYjQyOTYyODVlMzMxYTkzNjAzMDA3MmJlNzE2ZmNiNGI3YmEzZTNmNTQ0Nzc5MzI5NGMwM2VlZTFjOTI3YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2MmU2NDgxZjBmMDAyNTE5YTFmNjU4MDVlNTU1ZWQyZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4Njk5NjU1fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Mason (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -160522,7 +160560,7 @@
     "internalname": "MASON_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Mason"
@@ -164338,7 +164376,7 @@
   "MICHAEL_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Michael (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"MICHAEL_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"57e25a5f-15f9-2d9b-819f-15b6add8d503\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk0Nzc2ZGM1YzQ2MzA3YjFmMWI3MzBkMzU5NmNjMzM4MzhhZTkwNjM0ZjgxMDBkYTU5OGJjY2ZlMzc0NjZmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1N2UyNWE1ZjE1ZjkyZDliODE5ZjE1YjZhZGQ4ZDUwMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNzUyNzQ5OTEwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Michael (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MICHAEL_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"aa374ae1-cce7-2d8a-92ed-5ca245e79bf2\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk0Nzc2ZGM1YzQ2MzA3YjFmMWI3MzBkMzU5NmNjMzM4MzhhZTkwNjM0ZjgxMDBkYTU5OGJjY2ZlMzc0NjZmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhYTM3NGFlMWNjZTcyZDhhOTJlZDVjYTI0NWU3OWJmMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTYwNzkwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Michael (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -164346,7 +164384,7 @@
     "internalname": "MICHAEL_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc1.21.11+g6ee9ec8a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Michael"
@@ -165296,78 +165334,6 @@
       }
     ]
   },
-  "MINE_MERCHANT_NPC": {
-    "itemid": "minecraft:skull",
-    "displayname": "§9Mine Merchant (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"MINE_MERCHANT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"3e53f7ff-d129-2cfc-9420-bf624db6f8af\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4OTkwNjU2NDkyZDcyMmE4ZWE4OTZiODE2ZDAxOTExMzY4YjM4N2EyYWM0YmM3NGY3MGEwYWVkZDdlYjdmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzZTUzZjdmZmQxMjkyY2ZjOTQyMGJmNjI0ZGI2ZjhhZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzcxOTU3ODIwMjMyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Mine Merchant (NPC)\"}}",
-    "damage": 3,
-    "lore": [
-      ""
-    ],
-    "internalname": "MINE_MERCHANT_NPC",
-    "clickcommand": "viewrecipe",
-    "crafttext": "",
-    "modver": "Firmament 43.0.0+mc1.21.10",
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mine_Merchant"
-    ],
-    "x": 14,
-    "y": 63,
-    "z": -114,
-    "island": "hub",
-    "recipes": [
-      {
-        "type": "npc_shop",
-        "cost": [
-          "SKYBLOCK_COIN:0.0"
-        ],
-        "result": "SPARE_WOOD_PICKAXE:1"
-      },
-      {
-        "type": "npc_shop",
-        "cost": [
-          "SKYBLOCK_COIN:15"
-        ],
-        "result": "STONE_PICKAXE:1"
-      },
-      {
-        "type": "npc_shop",
-        "cost": [
-          "SKYBLOCK_COIN:250"
-        ],
-        "result": "BEGINNER_MINING_SACK:1"
-      },
-      {
-        "type": "npc_shop",
-        "cost": [
-          "SKYBLOCK_COIN:3"
-        ],
-        "result": "COBBLESTONE:1"
-      },
-      {
-        "type": "npc_shop",
-        "cost": [
-          "SKYBLOCK_COIN:2"
-        ],
-        "result": "STONE:1"
-      },
-      {
-        "type": "npc_shop",
-        "cost": [
-          "SKYBLOCK_COIN:4"
-        ],
-        "result": "COAL:1"
-      },
-      {
-        "type": "npc_shop",
-        "cost": [
-          "SKYBLOCK_COIN:1.0"
-        ],
-        "result": "STICK:1"
-      }
-    ]
-  },
   "MINE_TALISMAN": {
     "itemid": "minecraft:skull",
     "displayname": "§fMine Affinity Talisman",
@@ -165578,6 +165544,78 @@
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Dwarven_Mines"
+    ]
+  },
+  "MINING_MERCHANT_NPC": {
+    "itemid": "minecraft:skull",
+    "displayname": "§9Mining Merchant (NPC)",
+    "nbttag": "{ExtraAttributes:{id:\"MINING_MERCHANT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"ccb05ec7-2bab-2ac8-ae6a-8187ee9d0008\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4OTkwNjU2NDkyZDcyMmE4ZWE4OTZiODE2ZDAxOTExMzY4YjM4N2EyYWM0YmM3NGY3MGEwYWVkZDdlYjdmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjY2IwNWVjNzJiYWIyYWM4YWU2YTgxODdlZTlkMDAwOCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5NzIyMDc1fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Mining Merchant (NPC)\"}}",
+    "damage": 3,
+    "lore": [
+      ""
+    ],
+    "internalname": "MINING_MERCHANT_NPC",
+    "clickcommand": "viewrecipe",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Mine_Merchant"
+    ],
+    "x": 14,
+    "y": 63,
+    "z": -114,
+    "island": "hub",
+    "recipes": [
+      {
+        "type": "npc_shop",
+        "cost": [
+          "SKYBLOCK_COIN:0.0"
+        ],
+        "result": "SPARE_WOOD_PICKAXE:1"
+      },
+      {
+        "type": "npc_shop",
+        "cost": [
+          "SKYBLOCK_COIN:15"
+        ],
+        "result": "STONE_PICKAXE:1"
+      },
+      {
+        "type": "npc_shop",
+        "cost": [
+          "SKYBLOCK_COIN:250"
+        ],
+        "result": "BEGINNER_MINING_SACK:1"
+      },
+      {
+        "type": "npc_shop",
+        "cost": [
+          "SKYBLOCK_COIN:3"
+        ],
+        "result": "COBBLESTONE:1"
+      },
+      {
+        "type": "npc_shop",
+        "cost": [
+          "SKYBLOCK_COIN:2"
+        ],
+        "result": "STONE:1"
+      },
+      {
+        "type": "npc_shop",
+        "cost": [
+          "SKYBLOCK_COIN:4"
+        ],
+        "result": "COAL:1"
+      },
+      {
+        "type": "npc_shop",
+        "cost": [
+          "SKYBLOCK_COIN:1.0"
+        ],
+        "result": "STICK:1"
+      }
     ]
   },
   "MINING_OFF_CAMERA": {
@@ -179799,23 +179837,23 @@
   "OPHELIA_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Ophelia (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"46ef3afa-f9ab-5aa5-b190-debb70c994c9\",Properties:{textures:[0:{Value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGFhNGI4MjdhOWE4NWM0ZWZjMTQ3ZmM1OWQwZGE2ODhlYmU3ZTI2ZDI1OGI1NTNjMDQxZGEyZWQ2ZWM4YjZiOCJ9fX0=\"}]}},display:{Lore:[0:\"\"],Name:\"§9Ophelia (NPC)\"},ExtraAttributes:{id:\"OPHELIA_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"OPHELIA_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"87504555-b798-2b5d-beb8-ab7dbe133e76\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmM1N2UzMzk4ZGFlYjMyZDhkODJhMzM5NGY5MzgxZGUyYTU3ZjY0Mzg5NmVkZTBkYjlhNjU2YTcwNjhjNzg5IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6Ijg3NTA0NTU1Yjc5ODJiNWRiZWI4YWI3ZGJlMTMzZTc2IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTkyNDA1ODV9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Ophelia (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "OPHELIA_NPC",
     "clickcommand": "viewrecipe",
-    "modver": "2.1.0-REL",
-    "infoType": "WIKI_URL",
     "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Ophelia"
     ],
-    "x": -94,
-    "y": 31,
-    "z": -121,
-    "island": "hub",
+    "x": -50,
+    "y": 119,
+    "z": -10,
+    "island": "dungeon_hub",
     "recipes": [
       {
         "type": "npc_shop",
@@ -183759,23 +183797,23 @@
   "PEARL_DEALER_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Pearl Dealer (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"9733d005-216e-54a2-aaf5-8b58877b8413\",Properties:{textures:[0:{Value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2EyYTRlZGU4ZWU5YzYyZTJlMTQ4ZTE1ZTdkNmViN2EzNDliOTA2OTdlN2UyNmRlNWY1M2I5NzY0ZjMzNWFlZCJ9fX0=\"}]}},display:{Lore:[0:\"\"],Name:\"§9Pearl Dealer (NPC)\"},ExtraAttributes:{id:\"PEARL_DEALER_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"PEARL_DEALER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"3cd063d8-1d27-21a3-8bde-d41fa9ce5cf6\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzdmN2I1MWNhNjk2NmJlMmRlY2ZlYjNkNTg1ZDJkNjU0MTkzYjAzY2I4YzEzNjU4YTQzNjliNTkxNGRmZTg2YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzY2QwNjNkODFkMjcyMWEzOGJkZWQ0MWZhOWNlNWNmNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NDAzNDQwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Pearl Dealer (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "PEARL_DEALER_NPC",
     "clickcommand": "viewrecipe",
-    "modver": "2.1.0-REL",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Pearl_Dealer"
     ],
     "x": -505,
-    "y": 103,
+    "y": 101,
     "z": -285,
     "island": "combat_3",
-    "crafttext": "",
     "recipes": [
       {
         "type": "npc_shop",
@@ -196185,6 +196223,36 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Baby_Emperor_Penguin_Skin"
     ]
+  },
+  "PET_SKIN_PENGUIN_SLED": {
+    "itemid": "minecraft:skull",
+    "displayname": "§6Sled Penguin Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_PENGUIN_SLED\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"27678c7d-151b-3901-ae48-e8031c175d3e\",Properties:{textures:[0:{Name:\"textures\",Signature:\"KEqQkBFwu3R5UxwetvHpJRn5HenYOgaK1lzVomxxtZiPZs1bEDOrN0bhcgOwcNaw9GIn1ocrEkXQUY+PxZrGMkxRc7+7g84Rwz526Rq9J1Rrd0NNIxu0G6UA9Wv7C22ZWuBb6RHi858BWAOw+jJ2okCnkPFa/jhjRBl4Wdav95tHR+Pm5bZ/iSqPeMij09UcFDkdhvf3LV/3pjRY8WYk8qBLwKnnQcsggvrObrP92f/INbWUpXm8NiveYAg5ovOq7/nRDfW5CP2wp5zb7KhuQoeDN+uKgT6RbS3ECMqlnGggZUukUvwLwoJVSKEUrqZovgMVSxoY6J8S7yGv1ywIz2ALSy08LxtAnMOsnXnX/I2cdYwfx/k27m7G4Rz3ilff4N4Um2k27oYrc7OL43Lc3QaaoAaBn740GP4pgGD9dXZd5h/qyVdiuTl7/fLeSFuDHPRZwhF2eJnV8ysDOm2vthVkVwUnHrFO/aGD5p3S/Eajqtny3+tPAq7z7JOJCZqrWKjuV6kXypacx/rijSmsHJcBw94k03rhPVNQvYNB63vhSq7au5d/YWT8DMQ1F3HwvqbmZF4JGfWB+NP29D3yh93O96nN0bMhWwAHvVm+BtuWUecmxC1i7aAAxPj9/uj02QDZSikP7D3rwhHg7VQ/BxgzOiTt8Pltr6t/Vszdbis=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5Njg1NTkzODcyNywKICAicHJvZmlsZUlkIiA6ICJiYzRlZGZiNWYzNmM0OGE3YWM5ZjFhMzlkYzIzZjRmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICI4YWNhNjgwYjIyNDYxMzQwIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIyZmYzM2Y1OGIxYjAwOTI2ZWNmNTMzNjMxNDI4YmQ0Yzk3NzY2Mzc2ZmViNGZlM2UwZDQyMzM0MmU4YmZiYSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aPenguin§7 pets.\",8:\"\",9:\"§aThis skin will allow you to swap\",10:\"§abetween 21 sled-riding penguins!\",11:\"\",12:\"§eRight-click on your summoned pet to\",13:\"§eapply this skin!\",14:\"\",15:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Sled Penguin Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Consumed on use",
+      "",
+      "§7Pet skins change the look and",
+      "§7particle trail of your pet but only",
+      "§7one skin can be active at a time!",
+      "",
+      "§7This skin can only be applied to",
+      "§aPenguin§7 pets.",
+      "",
+      "§aThis skin will allow you to swap",
+      "§abetween 21 sled-riding penguins!",
+      "",
+      "§eRight-click on your summoned pet to",
+      "§eapply this skin!",
+      "",
+      "§6§lLEGENDARY COSMETIC"
+    ],
+    "internalname": "PET_SKIN_PENGUIN_SLED",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": []
   },
   "PET_SKIN_PHEONIX_FLAMINGO": {
     "itemid": "minecraft:skull",
@@ -227266,7 +227334,7 @@
   "RICK_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Rick (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"RICK_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"1af26b0c-93ce-291f-b9aa-28f66ddd53b0\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTIzOTZiMGFkMzUyYjI1MzExMzljOWRjNGNlZjlhMzIzNTBjN2NjMTRlZDdiY2ZjNTE4NWNlMTVhN2E3ZDVlYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIxYWYyNmIwYzkzY2UyOTFmYjlhYTI4ZjY2ZGRkNTNiMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzU2NjUwMjIzNzc4fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Rick (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"RICK_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"54a783b9-7b6c-263f-abcd-351435cd8ec9\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTIzOTZiMGFkMzUyYjI1MzExMzljOWRjNGNlZjlhMzIzNTBjN2NjMTRlZDdiY2ZjNTE4NWNlMTVhN2E3ZDVlYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1NGE3ODNiOTdiNmMyNjNmYWJjZDM1MTQzNWNkOGVjOSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTcxMjk0fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Rick (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -227274,7 +227342,7 @@
     "internalname": "RICK_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Rick"
@@ -228867,22 +228935,23 @@
   "RODDY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Roddy (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"82d75971-c8e4-25a1-af4a-c8e757e6d2fa\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE3Y2FkOWYyN2Q3NGRlM2U1OWYyYTUxN2QwNGEyODJlMmNmODZlNGM1ZTQwNjM5ZGFlY2E3YjFhYWU3ZjVhNzEifX19\"}]},Name:\"82d75971-c8e4-25a1-af4a-c8e757e6d2fa\"},display:{Lore:[0:\"\"],Name:\"§9Roddy (NPC)\"},ExtraAttributes:{id:\"RODDY_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"RODDY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"2f364296-1db9-290c-895b-3f91c21c60fd\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTdjYWQ5ZjI3ZDc0ZGUzZTU5ZjJhNTE3ZDA0YTI4MmUyY2Y4NmU0YzVlNDA2MzlkYWVjYTdiMWFhZTdmNWE3MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyZjM2NDI5NjFkYjkyOTBjODk1YjNmOTFjMjFjNjBmZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MzY1MzU2fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Roddy (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "RODDY_NPC",
     "clickcommand": "",
-    "modver": "",
-    "x": 22,
-    "y": 79,
-    "z": -23,
-    "island": "fishing_1",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Roddy"
-    ]
+    ],
+    "x": 23,
+    "y": 78,
+    "z": -25,
+    "island": "fishing_1"
   },
   "ROD_OF_THE_SEA": {
     "itemid": "minecraft:fishing_rod",
@@ -237194,7 +237263,7 @@
   "SECRET_TRACKER": {
     "itemid": "minecraft:compass",
     "displayname": "§aSecret Tracker 3000",
-    "nbttag": "{ExtraAttributes:{id:\"SECRET_TRACKER\"},HideFlags:254,ItemModel:\"minecraft:compass\",display:{Lore:[0:\"§7Always points towards the closest\",1:\"§7secret while in dungeons.\",2:\"\",3:\"§6Ability: Echolocation §e§lRIGHT CLICK\",4:\"§7Shows you where the nearest dungeon secret\",5:\"§7is.\",6:\"§8Mana Cost: §b9\",7:\"§8Cooldown: §a5s\",8:\"\",9:\"§cDungeons only!\",10:\"\",11:\"§a§lUNCOMMON DUNGEON ITEM\"],Name:\"§aSecret Tracker 3000\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SECRET_TRACKER\"},HideFlags:254,ItemModel:\"minecraft:compass\",display:{Lore:[0:\"§7Always points towards the closest\",1:\"§7secret while in dungeons.\",2:\"\",3:\"§6Ability: Echolocation §e§lRIGHT CLICK\",4:\"§7Shows you where the nearest dungeon secret\",5:\"§7is.\",6:\"§8Mana Cost: §b10\",7:\"§8Cooldown: §a5s\",8:\"\",9:\"§cDungeons only!\",10:\"\",11:\"§a§lUNCOMMON DUNGEON ITEM\"],Name:\"§aSecret Tracker 3000\"}}",
     "damage": 0,
     "lore": [
       "§7Always points towards the closest",
@@ -237203,7 +237272,7 @@
       "§6Ability: Echolocation §e§lRIGHT CLICK",
       "§7Shows you where the nearest dungeon secret",
       "§7is.",
-      "§8Mana Cost: §b9",
+      "§8Mana Cost: §b10",
       "§8Cooldown: §a5s",
       "",
       "§cDungeons only!",
@@ -237213,7 +237282,7 @@
     "internalname": "SECRET_TRACKER",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Secret_Tracker_3000"
@@ -238349,20 +238418,23 @@
   "SHAGGY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Shaggy (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"05ad317c-98c8-2cb9-b56f-31a0b0db66b6\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI1OGY4OGRjYmQyYWYxMTBjNzdjZmZhYTAwZWFiN2E0OTljMDAxMzNlNjE1NzU1OTlkOWUwNmU2MWI4YTI0YTYifX19\"}]},Name:\"05ad317c-98c8-2cb9-b56f-31a0b0db66b6\"},display:{Lore:[0:\"\"],Name:\"§9Shaggy (NPC)\"},ExtraAttributes:{id:\"SHAGGY_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SHAGGY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"b49d60ce-2d3b-2717-baa3-c906fa8e38a0\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjU4Zjg4ZGNiZDJhZjExMGM3N2NmZmFhMDBlYWI3YTQ5OWMwMDEzM2U2MTU3NTU5OWQ5ZTA2ZTYxYjhhMjRhNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJiNDlkNjBjZTJkM2IyNzE3YmFhM2M5MDZmYThlMzhhMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTQ5NjI3fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Shaggy (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "SHAGGY_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -278,
-    "y": 122,
-    "z": -182,
-    "island": "combat_1",
     "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Shaggy"
+    ],
+    "x": -279,
+    "y": 121,
+    "z": -183,
+    "island": "combat_1",
     "recipes": [
       {
         "type": "npc_shop",
@@ -238373,9 +238445,6 @@
         ],
         "result": "ARACHNE_CRYSTAL"
       }
-    ],
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Shaggy"
     ]
   },
   "SHAMAN_SWORD": {
@@ -240165,22 +240234,23 @@
   "SHEPHERD_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Shepherd (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"ca122b9b-c264-22cd-bbc0-da65fab79811\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdhOGFiMjI2N2FlNDQzZTgzYjA1ZTNhOGQ2N2I4Yjc2MGFkZmFhZDMzNWM5MDQ3MzM4YzBlMTc3NGE2NWMzNzIifX19\"}]},Name:\"ca122b9b-c264-22cd-bbc0-da65fab79811\"},display:{Lore:[0:\"\"],Name:\"§9Shepherd (NPC)\"},ExtraAttributes:{id:\"SHEPHERD_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SHEPHERD_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"d1b10ea0-a9ff-26e6-9ef8-a25fb2b97a60\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E4YWIyMjY3YWU0NDNlODNiMDVlM2E4ZDY3YjhiNzYwYWRmYWFkMzM1YzkwNDczMzhjMGUxNzc0YTY1YzM3MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkMWIxMGVhMGE5ZmYyNmU2OWVmOGEyNWZiMmI5N2E2MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzUyMDUyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Shepherd (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "SHEPHERD_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": 389,
-    "y": 86,
-    "z": -372,
-    "island": "farming_1",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Shepherd"
-    ]
+    ],
+    "x": 388,
+    "y": 85,
+    "z": -373,
+    "island": "farming_1"
   },
   "SHEPHERD_STELLA_NPC": {
     "itemid": "minecraft:spawn_egg",
@@ -240204,25 +240274,25 @@
     "z": -405
   },
   "SHERRY_NPC": {
-    "itemid": "minecraft:skull",
+    "itemid": "minecraft:spawn_egg",
     "displayname": "§9Sherry (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"6dbe7d9f-0c7c-4301-b0f4-649b26660917\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTExMzY2MTZkOGM0YTg3YTU0Y2U3OGE5N2I1NTE2MTBjMmIyYzhmNmQ0MTBiYzM4Yjg1OGY5NzRiMTEzYjIwOCJ9fX0=\"}]}},display:{Lore:[0:\"\"],Name:\"§9Sherry (NPC)\"},ExtraAttributes:{id:\"SHERRY_NPC\"}}",
-    "damage": 3,
+    "nbttag": "{ExtraAttributes:{id:\"SHERRY_NPC\"},HideFlags:254,ItemModel:\"minecraft:snow_golem_spawn_egg\",display:{Lore:[0:\"\"],Name:\"§9Sherry (NPC)\"}}",
+    "damage": 97,
     "lore": [
       ""
     ],
     "internalname": "SHERRY_NPC",
     "clickcommand": "viewrecipe",
-    "modver": "2.1.0-REL",
-    "x": 6,
-    "y": 77,
-    "z": 95,
-    "island": "winter",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Sherry"
     ],
-    "crafttext": "",
+    "x": 6,
+    "y": 76,
+    "z": 95,
+    "island": "winter",
     "recipes": [
       {
         "type": "npc_shop",
@@ -252260,6 +252330,27 @@
       "https://hypixelskyblock.minecraft.wiki/w/Snowglobe"
     ]
   },
+  "SNOWGLOBE_GREENHOUSE_SKIN": {
+    "itemid": "minecraft:skull",
+    "displayname": "§6Snowglobe Greenhouse Skin",
+    "nbttag": "{ExtraAttributes:{id:\"SNOWGLOBE_GREENHOUSE_SKIN\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"77cf4513-9fa8-37b3-bea7-dee52d77bbd6\",Properties:{textures:[0:{Name:\"textures\",Signature:\"vtOcoXkh4Q/1zB3PrUlic89K/3Fl+s+W7jObvci/e7rpHuNUMOycQgOY+/Nfi/Z936+CCha+ypRh7hClaxFDglbghi7AIuYBAnizZrMehDLb6h7K4by2V4SLhxnjZ0u/Z4fY+CiWZn5fYbfG/sh3O0tnstcAcHtozulQZ3z9l0me52e+p59lcqJYYcsFR1AFch3tIYPfnw8VtF/1kn+/eL1wxNTx+TGc1VchI8k0vt2EzY+1MdObDUQSGTOzC0I6rf8gKYieMW4pmmIczYQyfPWQP99aEqGr+I12JBq0Op7jX1mE3cXhIF3AEjAa+gcClLVdM1Wq43rFc2Ne3qYuaRex1dL3t5Fqt1WR6pb2x1NLE//iFoanA42jcdlCy7zKdcHdZKwfYKLd1YiwfyXRfqUiSLUeXsfKcNbzQAeDeez9/KIlh5QKY/YTl1+EKZg/zv0vvnV4sN42XyOdAW7vk7vnqku80yHa/hsrCiO0kGL7nkP9O9l5A1wj+eLDhV+GVeR0aEulOt9Puqg/6meb7vsG6ODnl9GcEKTQOcgrtEKdi7top12RAfBivC7yt6jb/CYPsM5G+Kkl2kXvAUoytOhnVCyq8bpho1Hg0gF8Xd2ul7UHoL4GL+h0lfQ+0G/k1ZJEZ5J9N+Y0kdsYlhIgb6Qa3FWXN6vpBO1ibk+1BZI=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5Njg1Njk0OTY4NiwKICAicHJvZmlsZUlkIiA6ICI4ZGQ5OWEzMDEwMDA0NTRiYmYwNGU5Mjk3NGIzYWNmMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJQeXIwdGVjaG5payIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lZWNhNjY4NTllNzBmZGJmOWM5MmM0NTNjYTY2Y2MyMjUyYTYxMjJlYjM5NTUzZWQ3MmU2ZmViZjU3MDFjNzUyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Consume this item to unlock the\",1:\"§6Snowglobe Greenhouse Skin §7on §aThe\",2:\"§aGarden§7!\",3:\"\",4:\"§eClick to consume!\",5:\"\",6:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Snowglobe Greenhouse Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§7Consume this item to unlock the",
+      "§6Snowglobe Greenhouse Skin §7on §aThe",
+      "§aGarden§7!",
+      "",
+      "§eClick to consume!",
+      "",
+      "§6§lLEGENDARY COSMETIC"
+    ],
+    "internalname": "SNOWGLOBE_GREENHOUSE_SKIN",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": []
+  },
   "SNOWMAN": {
     "itemid": "minecraft:skull",
     "displayname": "§fDerpy Snowman",
@@ -257828,21 +257919,21 @@
   "SPIDER_TAMER_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Spider Tamer (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"SPIDER_TAMER_NPC\"},HideFlags:254,SkullOwner:{Id:\"da30a3a2-7278-213e-9573-178641837905\",Properties:{textures:[0:{Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY2ODAwNDQ4MzAyMiwKICAicHJvZmlsZUlkIiA6ICJkYmQyYjU4N2VjMWY0ZTgxYTNkOGFlODM5OWJiMDFjMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJjYXRzaW5zcGFjZWUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVmNDBhMzg3NDJkMThkMzMwNDFmYWUwZTQzYmIzNDA1YzIxZTU3NmY2MzIxYmJlZTA2MzZlNzIxNGQ2ZWZmMiIKICAgIH0KICB9Cn0=\"}]}},display:{Lore:[0:\"\"],Name:\"§9Spider Tamer (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SPIDER_TAMER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"ef658db5-7c56-2c06-bce2-abc0ef9ca35a\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVmNDBhMzg3NDJkMThkMzMwNDFmYWUwZTQzYmIzNDA1YzIxZTU3NmY2MzIxYmJlZTA2MzZlNzIxNGQ2ZWZmMiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlZjY1OGRiNTdjNTYyYzA2YmNlMmFiYzBlZjljYTM1YSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NjAzMDUxfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Spider Tamer (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "SPIDER_TAMER_NPC",
     "clickcommand": "viewrecipe",
-    "modver": "2.1.0-REL",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Spider_Tamer"
     ],
-    "crafttext": "",
     "x": -299,
-    "y": 64,
+    "y": 62,
     "z": -195,
     "island": "combat_1",
     "recipes": [
@@ -269754,7 +269845,7 @@
   "ST_JERRY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9St. Jerry (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"ST_JERRY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e6b188d4-e9a4-2539-9bc1-a237e53609b8\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE2OTJlNjJiNDExMTRjNWIxYTVlOWUzNmMwNjc5ODI3OGViNmE1MTI2ZGMyNmRkYjE2NmQyMDIxZmUwZmEwMGUiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiZTZiMTg4ZDRlOWE0MjUzOTliYzFhMjM3ZTUzNjA5YjgiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc4MTY3ODM1MzM1N30=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9St. Jerry (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ST_JERRY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"d22a4f5b-b194-29b8-ab14-7b7ce59d4bd0\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTY5MmU2MmI0MTExNGM1YjFhNWU5ZTM2YzA2Nzk4Mjc4ZWI2YTUxMjZkYzI2ZGRiMTY2ZDIwMjFmZTBmYTAwZSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkMjJhNGY1YmIxOTQyOWI4YWIxNDdiN2NlNTlkNGJkMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTgyOTk4fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9St. Jerry (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -269762,7 +269853,7 @@
     "internalname": "ST_JERRY_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc1.21.11+g6ee9ec8a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/St._Jerry"
@@ -275090,7 +275181,7 @@
   "TALBOT_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Talbot (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"TALBOT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"3bc91b3d-1dd9-2a10-873f-b7dd59a997bc\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVlNzhlNGI4ZTk4MGZiODY4YzdkOGJjNWI4YTlhZmQ1MjJlNjVhZmRlNWQ0NWRlMGRkNzU1MDhlYTVkOTE3OGQiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiM2JjOTFiM2QxZGQ5MmExMDg3M2ZiN2RkNTlhOTk3YmMiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc4MjUwNDA4NDgyN30=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Talbot (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TALBOT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"668a960d-4e6e-25f9-82d9-b8e4b6404fd5\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVlNzhlNGI4ZTk4MGZiODY4YzdkOGJjNWI4YTlhZmQ1MjJlNjVhZmRlNWQ0NWRlMGRkNzU1MDhlYTVkOTE3OGQiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiNjY4YTk2MGQ0ZTZlMjVmOTgyZDliOGU0YjY0MDRmZDUiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc5Njk1ODczNTQyMH0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Talbot (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -275098,7 +275189,7 @@
     "internalname": "TALBOT_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc1.21.11+g6ee9ec8a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Talbot"
@@ -275545,23 +275636,23 @@
   "TAMMY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Tammy (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"af776b0d-7032-2856-a887-3d3cc4733e98\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NlZGM2ZTc3MmQ1MGU2MzU1NmJmZGU5MTRlNzg1Yzc1NDg5MzYxZmNjNzk4NTE2NGM0MGIzMDBlN2Y5MWJjMDgifX19\"}]},Name:\"af776b0d-7032-2856-a887-3d3cc4733e98\"},display:{Lore:[0:\"\"],Name:\"§9Tammy (NPC)\"},ExtraAttributes:{id:\"TAMMY_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TAMMY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"5be845d4-b82a-2ed2-a477-78893d8e763b\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2VkYzZlNzcyZDUwZTYzNTU2YmZkZTkxNGU3ODVjNzU0ODkzNjFmY2M3OTg1MTY0YzQwYjMwMGU3ZjkxYmMwOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1YmU4NDVkNGI4MmEyZWQyYTQ3Nzc4ODkzZDhlNzYzYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzMyNjIyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Tammy (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "TAMMY_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": 285,
-    "y": 105,
-    "z": -544,
-    "island": "farming_1",
     "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Tammy"
-    ]
+    ],
+    "x": 284,
+    "y": 104,
+    "z": -545,
+    "island": "farming_1"
   },
   "TANK_DUNGEON_ABILITY_1": {
     "itemid": "minecraft:skull",
@@ -278271,7 +278362,7 @@
   "TERRY_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Terry (NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"TERRY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"5e61e049-6130-2f90-a26a-d1473583a733\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzljM2I3MjI0MmYzOGIxNWMxMzEyZmFjODRlN2NjNzMzMjkyMzZkMjAyMThlMGFiNzhkMDhlMmFjNDc4MDZhNDgiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiNWU2MWUwNDk2MTMwMmY5MGEyNmFkMTQ3MzU4M2E3MzMiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc3NDk3MTIxMTc3MX0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Terry (NPC)\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TERRY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"fc2f4c68-378e-278a-97e2-25490e8082c7\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWMzYjcyMjQyZjM4YjE1YzEzMTJmYWM4NGU3Y2M3MzMyOTIzNmQyMDIxOGUwYWI3OGQwOGUyYWM0NzgwNmE0OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmYzJmNGM2ODM3OGUyNzhhOTdlMjI1NDkwZTgwODJjNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTk0MDIyfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Terry (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -278279,7 +278370,7 @@
     "internalname": "TERRY_NPC",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.1.0-dev+mc1.21.11+g93cba9c6",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Terry"
@@ -283998,6 +284089,25 @@
       "https://hypixelskyblock.minecraft.wiki/w/Tom"
     ]
   },
+  "TONY_NPC": {
+    "itemid": "minecraft:skull",
+    "displayname": "§9Tony (NPC)",
+    "nbttag": "{ExtraAttributes:{id:\"TONY_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7290f81a-43b2-2326-bfa2-53e773b7d737\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWQzNGZjZjc3MjYzMWI4MThkMmM2YWZiODc4ZTM5MzM3NjcwN2EyYjU3MDE5YjVmZjg3MGQ2OTUyZmRkZDExYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3MjkwZjgxYTQzYjIyMzI2YmZhMjUzZTc3M2I3ZDczNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzM4NTc5fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Tony (NPC)\"}}",
+    "damage": 3,
+    "lore": [
+      ""
+    ],
+    "internalname": "TONY_NPC",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": [],
+    "island": "farming_1",
+    "x": 278,
+    "y": 104,
+    "z": -545
+  },
   "TONY_SHOP_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Tony (NPC)",
@@ -285531,22 +285641,23 @@
   "TREASURE_HUNTER_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Treasure Hunter (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"72e9b31a-8397-2428-8ddc-7841b2179c4f\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2VlYWY0M2M3NDc0OTdlMjBmZTA2NjdkNjc4MTBhYTFmM2NiMGFlYjk2ZmNjOTRiN2NlMThmNWQxNjVjODI4NGQifX19\"}]},Name:\"72e9b31a-8397-2428-8ddc-7841b2179c4f\"},display:{Lore:[0:\"\"],Name:\"§9Treasure Hunter (NPC)\"},ExtraAttributes:{id:\"TREASURE_HUNTER_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TREASURE_HUNTER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"93842316-8142-2c74-83f2-d92406a87192\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWVhZjQzYzc0NzQ5N2UyMGZlMDY2N2Q2NzgxMGFhMWYzY2IwYWViOTZmY2M5NGI3Y2UxOGY1ZDE2NWM4Mjg0ZCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI5Mzg0MjMxNjgxNDIyYzc0ODNmMmQ5MjQwNmE4NzE5MiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzEyMDQ3fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Treasure Hunter (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "TREASURE_HUNTER_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": 201,
-    "y": 93,
-    "z": -437,
-    "island": "farming_1",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Treasure_Hunter"
-    ]
+    ],
+    "x": 200,
+    "y": 92,
+    "z": -437,
+    "island": "farming_1"
   },
   "TREASURE_RING": {
     "itemid": "minecraft:skull",
@@ -285810,23 +285921,23 @@
   "TREVOR_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Trevor (NPC)",
-    "nbttag": "{HideFlags:254,SkullOwner:{Id:\"a862dcb2-8c40-27c9-8bcd-7e6a5a320f0e\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzYxMDJmODIxNDg0NjFjZWQxZjdiNjJlMzI2ZWIyZGIzYTk0YTMzY2JhODFkNDI4MTQ1MmFmNGQ4YWVjYTQ5OTEifX19\"}]},Name:\"a862dcb2-8c40-27c9-8bcd-7e6a5a320f0e\"},display:{Lore:[0:\"\"],Name:\"§9Trevor (NPC)\"},ExtraAttributes:{id:\"TREVOR_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TREVOR_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"20cbde9d-a36e-2b41-bd7c-ec9b43437cd9\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjEwMmY4MjE0ODQ2MWNlZDFmN2I2MmUzMjZlYjJkYjNhOTRhMzNjYmE4MWQ0MjgxNDUyYWY0ZDhhZWNhNDk5MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyMGNiZGU5ZGEzNmUyYjQxYmQ3Y2VjOWI0MzQzN2NkOSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzMwNzM2fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Trevor (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "TREVOR_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": 282,
-    "y": 105,
-    "z": -542,
-    "island": "farming_1",
     "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Trevor"
-    ]
+    ],
+    "x": 281,
+    "y": 104,
+    "z": -543,
+    "island": "farming_1"
   },
   "TRIBAL_SPEAR": {
     "itemid": "minecraft:stick",
@@ -290689,22 +290800,23 @@
   "TYZZO_NPC": {
     "itemid": "minecraft:skull",
     "displayname": "§9Tyzzo (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"023099d6-7bf0-2130-abbf-2d9d85bf49a8\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzYzYzRlZGQxYzI3ZGIzMTYyZTkyZjg3MDgxMGZjZTM2NDZkY2JmOGVmNWViYjQ2ZjJkZGFkNWQ4ODQyNWUyZWUifX19\"}]},Name:\"023099d6-7bf0-2130-abbf-2d9d85bf49a8\"},display:{Lore:[0:\"\"],Name:\"§9Tyzzo (NPC)\"},ExtraAttributes:{id:\"TYZZO_NPC\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TYZZO_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e7500a00-a476-2005-bc4b-3e5e8aa41902\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjNjNGVkZDFjMjdkYjMxNjJlOTJmODcwODEwZmNlMzY0NmRjYmY4ZWY1ZWJiNDZmMmRkYWQ1ZDg4NDI1ZTJlZSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlNzUwMGEwMGE0NzYyMDA1YmM0YjNlNWU4YWE0MTkwMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NDM2MTk4fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Tyzzo (NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
     ],
     "internalname": "TYZZO_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
-    "x": -597,
-    "y": 6,
-    "z": -272,
-    "island": "combat_3",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Tyzzo"
-    ]
+    ],
+    "x": -597,
+    "y": 5,
+    "z": -272,
+    "island": "combat_3"
   },
   "UBIKS_CUBE": {
     "itemid": "minecraft:skull",
@@ -303864,8 +303976,8 @@
   },
   "WEIRD_WIZARD_RIFT_NPC": {
     "itemid": "minecraft:skull",
-    "displayname": "§fWizard but §dWeird (Rift NPC)",
-    "nbttag": "{ExtraAttributes:{id:\"WEIRD_WIZARD_RIFT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"2f8793f6-329c-21ff-98fc-6b830e80f51c\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM4NTY0ZTI4YWJhOTgzMDFkYmRhNWZhZmQ4NmQxZGE0ZTJlYWVlZjEyZWE5NGRjZjQ0MGI4ODNlNTU5MzExYyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyZjg3OTNmNjMyOWMyMWZmOThmYzZiODMwZTgwZjUxYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk1MDUzNDIwMTU5fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§fWizard but §dWeird (Rift NPC)\"}}",
+    "displayname": "§fWizard But §dWeird (Rift NPC)",
+    "nbttag": "{ExtraAttributes:{id:\"WEIRD_WIZARD_RIFT_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"2f8793f6-329c-21ff-98fc-6b830e80f51c\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM4NTY0ZTI4YWJhOTgzMDFkYmRhNWZhZmQ4NmQxZGE0ZTJlYWVlZjEyZWE5NGRjZjQ0MGI4ODNlNTU5MzExYyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyZjg3OTNmNjMyOWMyMWZmOThmYzZiODMwZTgwZjUxYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk1MDUzNDIwMTU5fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§fWizard But §dWeird (Rift NPC)\"}}",
     "damage": 3,
     "lore": [
       ""
@@ -305676,18 +305788,23 @@
     ]
   },
   "WINDMILL_OPERATOR_NPC": {
-    "itemid": "minecraft:skull",
+    "itemid": "minecraft:spawn_egg",
     "displayname": "§9Windmill Operator (NPC)",
-    "nbttag": "{SkullOwner:{Id:\"c9540683-51e4-3942-ad17-4f2c3f3ae4b7\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgyMmQ4ZTc1MWM4ZjJmZDRjODk0MmM0NGJkYjJmNWNhNGQ4YWU4ZTU3NWVkM2ViMzRjMThhODZlOTNiIn19fQ==\"}]},Name:\"c9540683-51e4-3942-ad17-4f2c3f3ae4b7\"},display:{Lore:[0:\"\"],Name:\"§9Windmill Operator (NPC)\"},ExtraAttributes:{id:\"WINDMILL_OPERATOR_NPC\"}}",
-    "damage": 3,
+    "nbttag": "{ExtraAttributes:{id:\"WINDMILL_OPERATOR_NPC\"},HideFlags:254,ItemModel:\"minecraft:villager_spawn_egg\",display:{Lore:[0:\"\"],Name:\"§9Windmill Operator (NPC)\"}}",
+    "damage": 120,
     "lore": [
       ""
     ],
     "internalname": "WINDMILL_OPERATOR_NPC",
     "clickcommand": "",
-    "modver": "2.1.1-PRE",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Windmill_Operator"
+    ],
     "x": 102,
-    "y": 83,
+    "y": 82,
     "z": -283,
     "island": "farming_1",
     "recipes": [
@@ -305782,10 +305899,6 @@
         ],
         "result": "ROOKIE_HOE"
       }
-    ],
-    "infoType": "WIKI_URL",
-    "info": [
-      "https://hypixelskyblock.minecraft.wiki/w/Windmill_Operator"
     ]
   },
   "WIND_CHIMES": {
