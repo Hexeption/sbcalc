@@ -16,6 +16,7 @@ import {
   getIngredientsFromRecipe,
   getRecipe,
 } from "@/lib/recipe-utils";
+import { plainName } from "@/lib/skyblock-font";
 import type { ForgeRecipe, ForgeSettings } from "@/lib/types";
 import { getDisplayName } from "@/lib/utils";
 import { ItemImage } from "./item-image";
@@ -77,7 +78,7 @@ export function RecipeTree({
   const isExpanded = expandedItems.has(internalname);
 
   const displayName = getDisplayName(entry, internalname, itemsData);
-  const plainDisplayName = displayName.replace(/§./g, "");
+  const plainDisplayName = plainName(displayName);
 
   const isForgeRecipe = (recipe as ForgeRecipe)?.type === "forge";
   const rawForgeTime = isForgeRecipe
@@ -86,16 +87,18 @@ export function RecipeTree({
 
   const optimizedForgeTime =
     rawForgeTime !== undefined
-      ? calculateOptimalForgeTime(rawForgeTime, multiplier, forgeSettings)
+      ? calculateOptimalForgeTime(
+          rawForgeTime,
+          Math.ceil(multiplier / (Number(recipe?.count) || 1)),
+          forgeSettings,
+        )
       : undefined;
 
   const forgeTime =
     optimizedForgeTime !== undefined
       ? formatForgeTime(optimizedForgeTime)
       : undefined;
-  const recipeCount: number = !isForgeRecipe
-    ? Number((recipe as Record<string, string | number>)?.count) || 1
-    : 1;
+  const recipeCount = Number(recipe?.count) || 1;
   const actualMultiplier = Math.ceil(multiplier / recipeCount);
 
   const wikiUrl =

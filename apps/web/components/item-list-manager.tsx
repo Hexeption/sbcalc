@@ -10,15 +10,15 @@ import {
   useSensors,
 } from "@dnd-kit/core";
 import {
+  restrictToParentElement,
+  restrictToVerticalAxis,
+} from "@dnd-kit/modifiers";
+import {
   SortableContext,
   sortableKeyboardCoordinates,
   useSortable,
   verticalListSortingStrategy,
 } from "@dnd-kit/sortable";
-import {
-  restrictToParentElement,
-  restrictToVerticalAxis,
-} from "@dnd-kit/modifiers";
 import { CSS } from "@dnd-kit/utilities";
 import { Button } from "@workspace/ui/components/button";
 import { Input } from "@workspace/ui/components/input";
@@ -29,6 +29,7 @@ import { ItemImage } from "@/components/item-image";
 import { ItemSearch } from "@/components/item-search";
 import { MinecraftColoredText } from "@/components/minecraft-colored-text";
 import { useRecipeData } from "@/lib/recipe-data-context";
+import { plainName } from "@/lib/skyblock-font";
 import type { ItemListEntry } from "@/lib/types";
 import { getDisplayName } from "@/lib/utils";
 
@@ -68,7 +69,7 @@ function SortableItem({
 
   const entry = recipes[item.itemId];
   const displayName = getDisplayName(entry, item.itemId, itemsData);
-  const plainDisplayName = displayName.replace(/§./g, "");
+  const plainDisplayName = plainName(displayName);
 
   return (
     <div

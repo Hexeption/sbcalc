@@ -40,7 +40,15 @@ Install:
 pnpm install
 ```
 
-Development:
+### Optional SkyBlock profile lookup
+
+Set `HYPIXEL_API_KEY` in `apps/web/.env.local` or the server environment and restart the app. Keep the key server-side. Get a development key from the [Hypixel Developer Dashboard](https://developer.hypixel.net/).
+
+Enter a Minecraft username, choose a profile and enable **Missing only** to see the remaining quantities. Choose **Make parts** to use owned components before expanding the remaining recipes, or **Buy parts** to list direct ingredients. The requested quantity is the number of new items to craft. An **Owned** entry replaces the profile total for that item until cleared, the profile changes or the page reloads. It counts available inventory, Ender chest, backpack and sack data once across combined recipes. Enable Inventory API access in SkyBlock to share storage. Profile data can take a minute to refresh.
+
+The texture pack generator also reads the bitmap font providers and embeds their sprite sheets in `apps/web/data/skyblock-font.json`. Search and plain text labels omit private glyphs.
+
+### Development
 
 ```bash
 pnpm dev

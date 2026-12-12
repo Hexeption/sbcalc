@@ -1,11 +1,11 @@
 "use client";
 
+import { SiGithub } from "@icons-pack/react-simple-icons";
 import { Button } from "@workspace/ui/components/button";
-import { Moon, Sun } from "lucide-react";
+import { Blocks, Moon, Sun } from "lucide-react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
-import { SiGithub } from "@icons-pack/react-simple-icons";
 import { ChangelogDialog } from "@/components/changelog-dialog";
 
 export function HeaderBar() {
@@ -17,8 +17,9 @@ export function HeaderBar() {
   return (
     <header className="border-b border-border/60 bg-card/40 backdrop-blur-md sticky top-0 z-50">
       <div className="flex items-center justify-between px-4 md:px-6 h-14">
-        <h1 className="font-display text-lg font-semibold tracking-wide text-foreground">
-          Skyblock Calculator
+        <h1 className="flex gap-2.5 items-center font-display text-lg font-semibold tracking-tight text-foreground">
+          <Blocks className="size-8 rounded-lg bg-primary text-primary-foreground p-1.5" />
+          SkyBlock Calculator
         </h1>
 
         <div className="flex items-center gap-1.5">

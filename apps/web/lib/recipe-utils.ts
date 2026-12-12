@@ -37,6 +37,7 @@ export const getRecipe = (
     if (forgeRecipe) {
       return {
         type: "forge",
+        count: Number("count" in forgeRecipe ? forgeRecipe.count : 1) || 1,
         forge_time: forgeRecipe.duration || 0,
         forge_ingredients: (forgeRecipe.inputs || []).map((input: string) => {
           const [item, count] = input.split(":");

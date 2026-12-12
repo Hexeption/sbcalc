@@ -2,6 +2,7 @@
 export interface ForgeRecipe {
   type: "forge";
   forge_time: number;
+  count?: number;
   forge_ingredients: Array<{ item: string; count: number }>;
 }
 

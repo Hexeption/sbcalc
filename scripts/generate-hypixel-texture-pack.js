@@ -225,3 +225,24 @@ function createArchive() {
 
 ensureRepo();
 createArchive();
+
+// Keep bitmap font coordinates and their tiny sprite sheets together.
+const assets = join(REPO_DIR, "assets");
+const { providers } = JSON.parse(
+  readFileSync(join(assets, "minecraft/font/default.json"), "utf8"),
+);
+const sheets = providers
+  .filter(
+    (p) =>
+      p.type === "bitmap" &&
+      p.chars.some((row) => /[\ue000-\uf8ff]/u.test(row)),
+  )
+  .map(({ file, chars }) => {
+    const [namespace, path] = file.split(":");
+    const png = readFileSync(join(assets, namespace, "textures", path));
+    return { chars, src: `data:image/png;base64,${png.toString("base64")}` };
+  });
+writeFileSync(
+  join(ROOT_DIR, "apps/web/data/skyblock-font.json"),
+  JSON.stringify(sheets),
+);

@@ -4,7 +4,8 @@ import { Search } from "lucide-react";
 import { useMemo, useState } from "react";
 import { ItemImage } from "@/components/item-image";
 import { useRecipeData } from "@/lib/recipe-data-context";
-import { parseMinecraftColors } from "@/lib/utils";
+import { plainName } from "@/lib/skyblock-font";
+import { MinecraftColoredText } from "./minecraft-colored-text";
 
 export interface ItemSearchProps {
   onSelect?: (itemValue: string) => void;
@@ -30,20 +31,20 @@ export function ItemSearch({
           value.displayname?.replace(/{LVL}/g, "100") ||
           value.internalname ||
           key;
-        let searchLabel = label.replace(/§./g, "");
+        let searchLabel = plainName(label);
 
         if (value.itemid === "minecraft:enchanted_book") {
           const loreLine = value.lore?.[0];
           if (loreLine) {
             label = loreLine.replace(/{LVL}/g, "100");
-            searchLabel = label.replace(/§./g, "");
+            searchLabel = plainName(label);
           }
         }
 
         return {
           label,
           searchLabel,
-          displayNode: parseMinecraftColors(label),
+
           value: value.internalname || key,
         };
       }),
@@ -107,17 +108,14 @@ export function ItemSearch({
               <ItemImage
                 entry={recipes[item.value]}
                 internalname={item.value}
-                alt={item.label}
+                alt={item.searchLabel}
                 width={24}
                 height={24}
               />
-              <span className="text-sm truncate">
-                {item.displayNode.map((segment, idx) => (
-                  <span key={idx} style={{ color: segment.color }}>
-                    {segment.text}
-                  </span>
-                ))}
-              </span>
+              <MinecraftColoredText
+                className="text-sm truncate"
+                text={item.label}
+              />
             </div>
           ))}
         </div>

@@ -5,6 +5,7 @@ import { ChevronDown, ChevronUp, ListChecks, Wrench, X } from "lucide-react";
 import { MinecraftColoredText } from "@/components/minecraft-colored-text";
 import { RecipeTree } from "@/components/recipe-tree";
 import { useRecipeData } from "@/lib/recipe-data-context";
+import { plainName } from "@/lib/skyblock-font";
 import { getDisplayName } from "@/lib/utils";
 
 export function CraftingTreeMulti(props: {
@@ -49,7 +50,7 @@ export function CraftingTreeMulti(props: {
     selectedItemId,
     itemsData,
   );
-  const plainDisplayName = displayName.replace(/§./g, "");
+  const plainDisplayName = plainName(displayName);
 
   return (
     <div className="rounded-xl border border-border/60 bg-card/60 backdrop-blur-sm">

@@ -1,30 +1,30 @@
 "use client";
 
-import { Clipboard, Heart, Package, Search } from "lucide-react";
+import { Heart, Layers, PackageCheck, Timer } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { BaseRequirementsList } from "@/components/base-requirements-list";
 import { CombinedMaterialsList } from "@/components/combined-materials-list";
-import { CombinedSummaryCards } from "@/components/combined-summary-cards";
+
 import { CraftingTreeMulti } from "@/components/crafting-tree-multi";
 import { CraftingTreeSingle } from "@/components/crafting-tree-single";
 import { HeaderBar } from "@/components/header-bar";
 import { ModeSwitcher } from "@/components/mode-switcher";
 import { MultiItemPanel } from "@/components/multi-item-panel";
-import { RecipeSummaryCards } from "@/components/recipe-summary-cards";
+
 import { SingleItemPanel } from "@/components/single-item-panel";
 import { useCalculatorResults } from "@/hooks/use-calculator-results";
 import { useRecipeTreeExpansion } from "@/hooks/use-recipe-tree-expansion";
 import { useSharedRecipe } from "@/hooks/use-shared-recipe";
 import { useSharedRecipeLoader } from "@/hooks/use-shared-recipe-loader";
 import { useCalculatorStore } from "@/lib/calculator-store";
-import { BASE_MATERIALS } from "@/lib/constants";
+import { formatForgeTime } from "@/lib/forge-time-utils";
+import type { StorageSnapshot } from "@/lib/profile";
 import { useRecipeData } from "@/lib/recipe-data-context";
-import {
-  aggregateIngredients,
-  getIngredientsFromRecipe,
-  getRecipe,
-} from "@/lib/recipe-utils";
+import { plainName } from "@/lib/skyblock-font";
 import { getDisplayName } from "@/lib/utils";
+import { ItemImage } from "./item-image";
+import { MinecraftColoredText } from "./minecraft-colored-text";
+import { PlanParts } from "./plan-parts";
+import { ProfilePanel } from "./profile-panel";
 
 export function SkyblockCalculatorClient() {
   const {
@@ -81,7 +81,7 @@ export function SkyblockCalculatorClient() {
           selectedItem,
           itemsData,
         );
-        setSearchValue(displayNameColored.replace(/§./g, ""));
+        setSearchValue(plainName(displayNameColored));
       }
     }
   }, [selectedItem, mode, recipes, itemsData, setSearchValue]);
@@ -109,53 +109,44 @@ export function SkyblockCalculatorClient() {
     [settings.forgeSlots, settings.useMultipleSlots, settings.quickForgeLevel],
   );
 
-  const { baseRequirements, totalMaterials, totalForgeTime } =
-    useCalculatorResults(
-      mode,
-      selectedItem,
-      multiplier,
-      itemList,
-      forgeSettings,
-      materialDepth,
-      todoMode ? checkedItems : undefined,
-    );
-
-  const hasResults =
-    (mode === "single" && selectedItem) ||
-    (mode === "multi" && itemList.length > 0);
-
-  const handleToggleChecked = useCallback(
-    (itemName: string) => {
-      const getDescendants = (
-        name: string,
-        visited: Set<string> = new Set(),
-      ): string[] => {
-        if (visited.has(name)) return [];
-        visited.add(name);
-
-        const entry = recipes[name];
-        if (!entry) return [];
-
-        const recipe = getRecipe(entry);
-        if (!recipe) return [];
-
-        const ingredients = getIngredientsFromRecipe(recipe);
-        if (ingredients.length === 0 || BASE_MATERIALS.has(name)) return [];
-
-        const counts = aggregateIngredients(ingredients);
-        const result: string[] = [];
-        for (const child of Object.keys(counts)) {
-          result.push(child);
-          result.push(...getDescendants(child, visited));
-        }
-        return result;
-      };
-
-      toggleChecked(itemName, getDescendants(itemName));
-    },
-    [recipes, toggleChecked],
+  const [storage, setStorage] = useState<StorageSnapshot>();
+  const [manual, setManual] = useState<Record<string, number>>({});
+  const targets = useMemo(
+    () =>
+      mode === "multi"
+        ? itemList
+        : selectedItem
+          ? [{ itemId: selectedItem, quantity: multiplier }]
+          : [],
+    [mode, itemList, selectedItem, multiplier],
   );
+  const direct = Number.isFinite(materialDepth);
+  const { materials, steps, totalForgeTime, cycles } = useCalculatorResults(
+    targets,
+    forgeSettings,
+    storage,
+    manual,
+    todoMode ? checkedItems : undefined,
+    direct,
+  );
+  const hasResults = targets.length > 0;
+  const controls = {
+    manual,
+    storage,
+    edit: (id: string, value?: number) =>
+      setManual((prev) => {
+        const next = { ...prev };
+        if (value === undefined) delete next[id];
+        else next[id] = value;
+        return next;
+      }),
+  };
 
+  const title =
+    mode === "single" && selectedItem
+      ? getDisplayName(recipes[selectedItem], selectedItem, itemsData)
+      : `${itemList.length} recipes`;
+  const reused = steps.reduce((n, s) => n + s.used, 0);
   const [sidebarWidth, setSidebarWidth] = useState(340);
   const isResizing = useRef(false);
 
@@ -198,6 +189,15 @@ export function SkyblockCalculatorClient() {
           style={{ "--sidebar-w": `${sidebarWidth}px` } as React.CSSProperties}
         >
           <div className="p-4 space-y-4">
+            <ProfilePanel
+              onChange={(value) => {
+                setStorage(value);
+                setManual({});
+              }}
+            />
+            <h2 className="font-display font-semibold text-lg tracking-tight">
+              Recipe setup
+            </h2>
             <ModeSwitcher mode={mode} onSwitch={handleModeSwitch} />
 
             {mode === "single" && (
@@ -246,105 +246,172 @@ export function SkyblockCalculatorClient() {
         {/* Main content */}
         <main className="flex-1 min-w-0 overflow-y-auto overflow-x-hidden">
           {hasResults ? (
-            <div className="p-4 md:p-6 space-y-5">
-              {mode === "single" && selectedItem ? (
-                <RecipeSummaryCards
-                  selectedItem={selectedItem}
-                  multiplier={multiplier}
-                  totalMaterials={totalMaterials}
-                  totalForgeTime={totalForgeTime}
-                  forgeSlots={settings.forgeSlots}
-                  useMultipleSlots={settings.useMultipleSlots}
-                />
-              ) : (
-                <CombinedSummaryCards
-                  itemListCount={itemList.length}
-                  totalItemQuantity={itemList.reduce(
-                    (sum, item) => sum + item.quantity,
-                    0,
+            <div className="max-w-6xl mx-auto p-4 md:p-8 space-y-5">
+              <section className="rounded-2xl border border-primary/20 bg-linear-to-br from-primary/10 via-card to-card p-5 md:p-7">
+                <div className="flex items-center gap-4 flex-wrap">
+                  {mode === "single" && selectedItem && (
+                    <div className="p-3 border rounded-2xl bg-background/70">
+                      <ItemImage
+                        entry={recipes[selectedItem]}
+                        internalname={selectedItem}
+                        alt=""
+                        width={48}
+                        height={48}
+                      />
+                    </div>
                   )}
-                  totalMaterials={totalMaterials}
-                  totalForgeTimeSeconds={totalForgeTime}
-                  forgeSlots={settings.forgeSlots}
-                />
-              )}
-
-              {mode === "single" && selectedItem && (
-                <CraftingTreeSingle
-                  selectedItem={selectedItem}
-                  expandedItems={expandedItems}
-                  onExpandAll={handleExpandAll}
-                  onCollapseAll={handleCollapseAll}
-                  onToggleExpanded={handleToggleExpanded}
-                  multiplier={multiplier}
-                  forgeSettings={forgeSettings}
-                  todoMode={todoMode}
-                  onToggleTodoMode={toggleTodoMode}
-                  checkedItems={checkedItems}
-                  onToggleChecked={handleToggleChecked}
-                />
-              )}
-
-              {mode === "multi" && multiTreeSelectedItem && (
-                <CraftingTreeMulti
-                  selectedItemId={multiTreeSelectedItem}
-                  itemList={itemList}
-                  expandedItems={multiExpandedItems}
-                  onExpandAll={handleMultiExpandAll}
-                  onCollapseAll={handleMultiCollapseAll}
-                  onToggleExpanded={handleMultiToggleExpanded}
-                  onClose={() => setMultiTreeSelectedItem(null)}
-                  forgeSettings={forgeSettings}
-                  todoMode={todoMode}
-                  onToggleTodoMode={toggleTodoMode}
-                  checkedItems={checkedItems}
-                  onToggleChecked={handleToggleChecked}
-                />
-              )}
-
-              {mode === "single" && selectedItem ? (
-                <div className="rounded-xl border border-border/60 bg-card/60 backdrop-blur-sm">
-                  <div className="flex items-center gap-3 px-5 py-4 border-b border-border/40">
-                    <Clipboard className="w-4 h-4 text-primary" />
-                    <h3 className="font-semibold text-sm">Materials Needed</h3>
+                  <div className="flex-1 min-w-36">
+                    <p className="text-primary uppercase tracking-[.18em] text-[11px] font-semibold">
+                      Crafting plan
+                    </p>
+                    <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight">
+                      <MinecraftColoredText text={title} />
+                      {mode === "single" && ` × ${multiplier.toLocaleString()}`}
+                    </h2>
                   </div>
-                  <div className="p-5">
-                    <BaseRequirementsList
-                      internalname={selectedItem}
-                      multiplier={multiplier}
-                      checkedItems={todoMode ? checkedItems : undefined}
-                    />
+                  <div className="flex bg-background/80 border rounded-xl p-1">
+                    {["Make parts", "Buy parts"].map((label, i) => (
+                      <button
+                        type="button"
+                        key={label}
+                        aria-pressed={direct === Boolean(i)}
+                        className="rounded-lg px-3 py-2 text-xs font-medium aria-pressed:bg-primary aria-pressed:text-primary-foreground"
+                        onClick={() => setMaterialDepth(i ? 1 : Infinity)}
+                      >
+                        {label}
+                      </button>
+                    ))}
                   </div>
                 </div>
-              ) : (
-                <CombinedMaterialsList
-                  baseRequirements={baseRequirements}
-                  materialDepth={materialDepth}
-                  onMaterialDepthChange={setMaterialDepth}
-                  checkedItems={todoMode ? checkedItems : undefined}
-                />
+                <div className="mt-5 pt-4 border-t flex flex-wrap gap-x-7 gap-y-2 text-sm font-medium">
+                  <span className="flex items-center gap-2">
+                    <Layers className="size-4 text-primary" />
+                    {steps.filter((s) => s.remaining).length} steps left
+                  </span>
+                  <span className="flex items-center gap-2">
+                    <PackageCheck className="size-4 text-primary" />
+                    {reused.toLocaleString()} parts reused
+                  </span>
+                  <span className="flex items-center gap-2">
+                    <Timer className="size-4 text-primary" />
+                    {formatForgeTime(totalForgeTime)} forge time
+                  </span>
+                </div>
+                <p className="mt-3 text-xs text-muted-foreground">
+                  {direct
+                    ? "Buy missing direct ingredients and craft the final items."
+                    : "Use finished parts first, then make the rest from raw materials."}{" "}
+                  Goals are new crafts.
+                </p>
+                {Object.keys(manual).length > 0 && (
+                  <button
+                    type="button"
+                    className="mt-3 text-xs underline text-primary"
+                    onClick={() => setManual({})}
+                  >
+                    Reset manual quantities ({Object.keys(manual).length})
+                  </button>
+                )}
+                {cycles.length > 0 && (
+                  <p className="text-xs mt-2">
+                    Circular recipe detected. Check these items manually —{" "}
+                    {cycles.join(", ")}
+                  </p>
+                )}
+              </section>
+              <PlanParts steps={steps} {...controls} />
+              <CombinedMaterialsList
+                baseRequirements={materials}
+                {...controls}
+                singleItem={mode === "single" ? selectedItem : null}
+                multiplier={multiplier}
+              />
+              {(mode === "single" || multiTreeSelectedItem) && (
+                <div className="space-y-2">
+                  <h3 className="text-xs font-medium text-muted-foreground">
+                    Full recipe reference · Quantities before storage deductions
+                  </h3>
+                  {mode === "single" && selectedItem && (
+                    <CraftingTreeSingle
+                      selectedItem={selectedItem}
+                      expandedItems={expandedItems}
+                      onExpandAll={handleExpandAll}
+                      onCollapseAll={handleCollapseAll}
+                      onToggleExpanded={handleToggleExpanded}
+                      multiplier={multiplier}
+                      forgeSettings={forgeSettings}
+                      todoMode={todoMode}
+                      onToggleTodoMode={toggleTodoMode}
+                      checkedItems={checkedItems}
+                      onToggleChecked={toggleChecked}
+                    />
+                  )}
+
+                  {mode === "multi" && multiTreeSelectedItem && (
+                    <CraftingTreeMulti
+                      selectedItemId={multiTreeSelectedItem}
+                      itemList={itemList}
+                      expandedItems={multiExpandedItems}
+                      onExpandAll={handleMultiExpandAll}
+                      onCollapseAll={handleMultiCollapseAll}
+                      onToggleExpanded={handleMultiToggleExpanded}
+                      onClose={() => setMultiTreeSelectedItem(null)}
+                      forgeSettings={forgeSettings}
+                      todoMode={todoMode}
+                      onToggleTodoMode={toggleTodoMode}
+                      checkedItems={checkedItems}
+                      onToggleChecked={toggleChecked}
+                    />
+                  )}
+                </div>
               )}
             </div>
           ) : (
-            <div className="flex-1 flex items-center justify-center min-h-[60vh]">
-              <div className="text-center max-w-sm mx-auto px-4">
-                <div className="w-16 h-16 mx-auto mb-6 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center">
-                  {mode === "single" ? (
-                    <Search className="w-7 h-7 text-primary/60" />
-                  ) : (
-                    <Package className="w-7 h-7 text-primary/60" />
-                  )}
-                </div>
-                <h3 className="font-display text-xl font-semibold text-foreground mb-2">
-                  {mode === "single"
-                    ? "Search for an item"
-                    : "Add items to begin"}
-                </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  {mode === "single"
-                    ? "Select an item from the search to view its full crafting tree and material requirements."
-                    : "Add items to your list to calculate combined materials across multiple recipes."}
+            <div className="flex items-center justify-center min-h-[65vh] bg-[radial-gradient(ellipse_at_top,var(--accent),transparent_70%)] p-6">
+              <div className="text-center max-w-3xl">
+                <p className="uppercase tracking-[.2em] text-xs font-semibold text-primary mb-3">
+                  SkyBlock crafting
                 </p>
+                <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight mb-4">
+                  Plan your next craft
+                </h2>
+                <p className="text-muted-foreground text-sm leading-relaxed">
+                  Choose a recipe to plan your crafts. Connect a profile or
+                  enter what you own to skip finished parts.
+                </p>
+                <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  {[
+                    "ENCHANTED_DIAMOND_BLOCK",
+                    "ASPECT_OF_THE_END",
+                    "GOLDEN_PLATE",
+                  ].map((id) => {
+                    const entry = recipes[id];
+                    if (!entry) return null;
+                    return (
+                      <button
+                        type="button"
+                        key={id}
+                        onClick={() =>
+                          mode === "single"
+                            ? setSelectedItem(id)
+                            : setItemList([{ itemId: id, quantity: 1 }])
+                        }
+                        className="flex flex-col items-center justify-center gap-4 rounded-2xl bg-card border px-5 py-7 shadow-sm hover:border-primary hover:-translate-y-1 transition-all text-sm font-semibold"
+                      >
+                        <ItemImage
+                          entry={entry}
+                          internalname={id}
+                          alt=""
+                          width={48}
+                          height={48}
+                        />
+                        <MinecraftColoredText
+                          text={getDisplayName(entry, id, itemsData)}
+                        />
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
             </div>
           )}
