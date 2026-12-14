@@ -4336,7 +4336,7 @@
   "AMETHYST_GAUNTLET": {
     "itemid": "minecraft:paper",
     "displayname": "§5Amethyst Gauntlet",
-    "nbttag": "{ExtraAttributes:{id:\"AMETHYST_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/amethyst_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §5Amethyst§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC GLOVES\"],Name:\"§5Amethyst Gauntlet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"AMETHYST_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/amethyst_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §5Amethyst§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the  §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC GLOVES\"],Name:\"§5Amethyst Gauntlet\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -4347,7 +4347,7 @@
       "",
       "§6Full Set Bonus: Gemstone Gatherer §7(0/4)",
       "§7Grants §6+25 Mining Fortune §7while in",
-      "§7the §5Crystal Hollows§7.",
+      "§7the  §5Crystal Hollows§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -4358,7 +4358,7 @@
     "internalname": "AMETHYST_GAUNTLET",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 5",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Amethyst_Gauntlet"
@@ -4873,15 +4873,11 @@
   "ANGLER_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§fAngler Belt",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_belt\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel 0\",6:\"\",7:\"§eRight-click to equip!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§f§lCOMMON BELT\"],Name:\"§fAngler Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_belt\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§eRight-click to equip!\",4:\"\",5:\"§8This item can be reforged!\",6:\"§f§lCOMMON BELT\"],Name:\"§fAngler Belt\"}}",
     "damage": 0,
     "lore": [
       "§7Fishing Speed: §b+1",
       "§7Sea Creature Chance: §3+0.5%",
-      "",
-      "§8Tiered Bonus: Deepness Within (0/4)",
-      "§7Gain §c6❤ §7per Fishing level.",
-      "§7Fishing: §eLevel 0",
       "",
       "§eRight-click to equip!",
       "",
@@ -4891,7 +4887,7 @@
     "internalname": "ANGLER_BELT",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Angler_Belt"
@@ -4900,15 +4896,11 @@
   "ANGLER_BOOTS": {
     "itemid": "minecraft:leather_boots",
     "displayname": "§fAngler Boots",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BOOTS\"},HideFlags:254,ItemModel:\"minecraft:leather_boots\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+15\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel §k00\",6:\"\",7:\"§8This item can be reforged!\",8:\"§f§lCOMMON BOOTS\"],Name:\"§fAngler Boots\",color:720975}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BOOTS\"},HideFlags:254,ItemModel:\"minecraft:leather_boots\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+15\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8This item can be reforged!\",4:\"§f§lCOMMON BOOTS\"],Name:\"§fAngler Boots\",color:720975}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+15",
       "§7Sea Creature Chance: §3+1%",
-      "",
-      "§8Tiered Bonus: Deepness Within (0/4)",
-      "§7Gain §c6❤ §7per Fishing level.",
-      "§7Fishing: §eLevel §k00",
       "",
       "§8This item can be reforged!",
       "§f§lCOMMON BOOTS"
@@ -4916,7 +4908,7 @@
     "internalname": "ANGLER_BOOTS",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Angler_Boots"
@@ -4925,15 +4917,11 @@
   "ANGLER_BRACELET": {
     "itemid": "minecraft:paper",
     "displayname": "§fAngler Bracelet",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BRACELET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_bracelet\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel 0\",6:\"\",7:\"§eRight-click to equip!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§f§lCOMMON BRACELET\"],Name:\"§fAngler Bracelet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_BRACELET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_bracelet\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§eRight-click to equip!\",4:\"\",5:\"§8This item can be reforged!\",6:\"§f§lCOMMON BRACELET\"],Name:\"§fAngler Bracelet\"}}",
     "damage": 0,
     "lore": [
       "§7Fishing Speed: §b+1",
       "§7Sea Creature Chance: §3+0.5%",
-      "",
-      "§8Tiered Bonus: Deepness Within (0/4)",
-      "§7Gain §c6❤ §7per Fishing level.",
-      "§7Fishing: §eLevel 0",
       "",
       "§eRight-click to equip!",
       "",
@@ -4943,7 +4931,7 @@
     "internalname": "ANGLER_BRACELET",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Angler_Bracelet"
@@ -4952,15 +4940,11 @@
   "ANGLER_CHESTPLATE": {
     "itemid": "minecraft:leather_chestplate",
     "displayname": "§fAngler Chestplate",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_CHESTPLATE\"},HideFlags:254,ItemModel:\"minecraft:leather_chestplate\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+40\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel §k00\",6:\"\",7:\"§8This item can be reforged!\",8:\"§f§lCOMMON CHESTPLATE\"],Name:\"§fAngler Chestplate\",color:720975}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_CHESTPLATE\"},HideFlags:254,ItemModel:\"minecraft:leather_chestplate\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+40\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8This item can be reforged!\",4:\"§f§lCOMMON CHESTPLATE\"],Name:\"§fAngler Chestplate\",color:720975}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+40",
       "§7Sea Creature Chance: §3+1%",
-      "",
-      "§8Tiered Bonus: Deepness Within (0/4)",
-      "§7Gain §c6❤ §7per Fishing level.",
-      "§7Fishing: §eLevel §k00",
       "",
       "§8This item can be reforged!",
       "§f§lCOMMON CHESTPLATE"
@@ -4968,7 +4952,7 @@
     "internalname": "ANGLER_CHESTPLATE",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Angler_Chestplate"
@@ -4977,15 +4961,11 @@
   "ANGLER_CLOAK": {
     "itemid": "minecraft:paper",
     "displayname": "§fAngler Cloak",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_cloak\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel 0\",6:\"\",7:\"§eRight-click to equip!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§f§lCOMMON CLOAK\"],Name:\"§fAngler Cloak\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_cloak\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§eRight-click to equip!\",4:\"\",5:\"§8This item can be reforged!\",6:\"§f§lCOMMON CLOAK\"],Name:\"§fAngler Cloak\"}}",
     "damage": 0,
     "lore": [
       "§7Fishing Speed: §b+1",
       "§7Sea Creature Chance: §3+0.5%",
-      "",
-      "§8Tiered Bonus: Deepness Within (0/4)",
-      "§7Gain §c6❤ §7per Fishing level.",
-      "§7Fishing: §eLevel 0",
       "",
       "§eRight-click to equip!",
       "",
@@ -4995,7 +4975,7 @@
     "internalname": "ANGLER_CLOAK",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Angler_Cloak"
@@ -5030,15 +5010,11 @@
   "ANGLER_HELMET": {
     "itemid": "minecraft:diamond_helmet",
     "displayname": "§fAngler Helmet",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_HELMET\"},HideFlags:254,ItemModel:\"minecraft:diamond_helmet\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+20\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel §e§k00\",6:\"\",7:\"§8This item can be reforged!\",8:\"§f§lCOMMON HELMET\"],Name:\"§fAngler Helmet\"},ench:[]}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_HELMET\"},HideFlags:254,ItemModel:\"minecraft:diamond_helmet\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+20\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8This item can be reforged!\",4:\"§f§lCOMMON HELMET\"],Name:\"§fAngler Helmet\"},ench:[]}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+20",
       "§7Sea Creature Chance: §3+1%",
-      "",
-      "§8Tiered Bonus: Deepness Within (0/4)",
-      "§7Gain §c6❤ §7per Fishing level.",
-      "§7Fishing: §eLevel §e§k00",
       "",
       "§8This item can be reforged!",
       "§f§lCOMMON HELMET"
@@ -5046,7 +5022,7 @@
     "internalname": "ANGLER_HELMET",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+g64ef955",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Angler_Helmet"
@@ -5055,15 +5031,11 @@
   "ANGLER_LEGGINGS": {
     "itemid": "minecraft:leather_leggings",
     "displayname": "§fAngler Leggings",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:leather_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+30\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel §k00\",6:\"\",7:\"§8This item can be reforged!\",8:\"§f§lCOMMON LEGGINGS\"],Name:\"§fAngler Leggings\",color:720975}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:leather_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+30\",1:\"§7Sea Creature Chance: §3+1%\",2:\"\",3:\"§8This item can be reforged!\",4:\"§f§lCOMMON LEGGINGS\"],Name:\"§fAngler Leggings\",color:720975}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+30",
       "§7Sea Creature Chance: §3+1%",
-      "",
-      "§8Tiered Bonus: Deepness Within (0/4)",
-      "§7Gain §c6❤ §7per Fishing level.",
-      "§7Fishing: §eLevel §k00",
       "",
       "§8This item can be reforged!",
       "§f§lCOMMON LEGGINGS"
@@ -5071,7 +5043,7 @@
     "internalname": "ANGLER_LEGGINGS",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.1.0-dev+mc1.21.11+g3b06339",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Angler_Leggings"
@@ -5145,15 +5117,11 @@
   "ANGLER_NECKLACE": {
     "itemid": "minecraft:paper",
     "displayname": "§fAngler Necklace",
-    "nbttag": "{ExtraAttributes:{id:\"ANGLER_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_necklace\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§8Tiered Bonus: Deepness Within (0/4)\",4:\"§7Gain §c6❤ §7per Fishing level.\",5:\"§7Fishing: §eLevel 0\",6:\"\",7:\"§eRight-click to equip!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§f§lCOMMON NECKLACE\"],Name:\"§fAngler Necklace\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ANGLER_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/angler/angler_necklace\",display:{Lore:[0:\"§7Fishing Speed: §b+1\",1:\"§7Sea Creature Chance: §3+0.5%\",2:\"\",3:\"§eRight-click to equip!\",4:\"\",5:\"§8This item can be reforged!\",6:\"§f§lCOMMON NECKLACE\"],Name:\"§fAngler Necklace\"}}",
     "damage": 0,
     "lore": [
       "§7Fishing Speed: §b+1",
       "§7Sea Creature Chance: §3+0.5%",
-      "",
-      "§8Tiered Bonus: Deepness Within (0/4)",
-      "§7Gain §c6❤ §7per Fishing level.",
-      "§7Fishing: §eLevel 0",
       "",
       "§eRight-click to equip!",
       "",
@@ -5163,7 +5131,7 @@
     "internalname": "ANGLER_NECKLACE",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Angler_Necklace"
@@ -30005,7 +29973,7 @@
   "BLADE_OIL": {
     "itemid": "minecraft:paper",
     "displayname": "§9Blade Oil",
-    "nbttag": "{ExtraAttributes:{id:\"BLADE_OIL\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/reforge_stones/blade_oil\",display:{Lore:[0:\"§8Reforge Stone\",1:\"§8Combinable in Anvil\",2:\"\",3:\"§7Applies the §9Slippery §7reforge when\",4:\"§7combined with a §cMelee Weapon§7.\",5:\"\",6:\"§7Grants the following stats that scale\",7:\"§7with the item's rarity:\",8:\" §f Speed\",9:\" §3☯ Combat Wisdom\",10:\"\",11:\"§cSlippery Curse\",12:\"§3Combat XP §7gained while using this\",13:\"§7weapon doesn't count toward §4Slayer\",14:\"§4Quests§7.\",15:\"\",16:\"§eRight-click to view rarity scaling!\",17:\"\",18:\"§4❣ §cRequires §aMining Skill 15§c.\",19:\"\",20:\"§9§lRARE REFORGE STONE\"],Name:\"§9Blade Oil\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"BLADE_OIL\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/reforge_stones/blade_oil\",display:{Lore:[0:\"§8Reforge Stone\",1:\"§8Combinable in Anvil\",2:\"\",3:\"§7Applies the §9Slippery §7reforge when\",4:\"§7combined with a §cMelee Weapon§7.\",5:\"\",6:\"§7Grants the following stats that scale\",7:\"§7with the item's rarity:\",8:\" §f Speed\",9:\" §3☯ Combat Wisdom\",10:\"\",11:\"§9Slippery Bonus\",12:\"§7Grants §3+1% ☯ Combat Wisdom §7but\",13:\"§3Combat XP §7gained while using this\",14:\"§7doesn't count towards §cSlayer Quests§7.\",15:\"\",16:\"§eRight-click to view rarity scaling!\",17:\"\",18:\"§4❣ §cRequires §aMining Skill 15§c.\",19:\"\",20:\"§9§lRARE REFORGE STONE\"],Name:\"§9Blade Oil\"}}",
     "damage": 0,
     "lore": [
       "§8Reforge Stone",
@@ -30019,10 +29987,10 @@
       " §f Speed",
       " §3☯ Combat Wisdom",
       "",
-      "§cSlippery Curse",
+      "§9Slippery Bonus",
+      "§7Grants §3+1% ☯ Combat Wisdom §7but",
       "§3Combat XP §7gained while using this",
-      "§7weapon doesn't count toward §4Slayer",
-      "§4Quests§7.",
+      "§7doesn't count towards §cSlayer Quests§7.",
       "",
       "§eRight-click to view rarity scaling!",
       "",
@@ -30033,7 +30001,7 @@
     "internalname": "BLADE_OIL",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Blade_Oil"
@@ -97782,7 +97750,7 @@
     "internalname": "FISHING_ROD",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [],
     "vanilla": true,
@@ -117417,7 +117385,7 @@
   "GORDIAN_KNOT": {
     "itemid": "minecraft:paper",
     "displayname": "§9Gordian Knot",
-    "nbttag": "{ExtraAttributes:{id:\"GORDIAN_KNOT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/reforge_stones/gordian_knot\",display:{Lore:[0:\"§8Reforge Stone\",1:\"§8Combinable in Anvil\",2:\"\",3:\"§7Applies the §9Tangled §7reforge when\",4:\"§7combined with a §cBow§7.\",5:\"\",6:\"§7Grants the following stats that scale\",7:\"§7with the item's rarity:\",8:\" §3☯ Combat Wisdom\",9:\"\",10:\"§cTangled Curse\",11:\"§3Combat XP §7gained while using this\",12:\"§7weapon doesn't count toward §4Slayer\",13:\"§4Quests§7.\",14:\"\",15:\"§eRight-click to view rarity scaling!\",16:\"\",17:\"§4❣ §cRequires §aMining Skill 15§c.\",18:\"\",19:\"§9§lRARE REFORGE STONE\"],Name:\"§9Gordian Knot\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GORDIAN_KNOT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/reforge_stones/gordian_knot\",display:{Lore:[0:\"§8Reforge Stone\",1:\"§8Combinable in Anvil\",2:\"\",3:\"§7Applies the §9Tangled §7reforge when\",4:\"§7combined with a §cBow§7.\",5:\"\",6:\"§7Grants the following stats that scale\",7:\"§7with the item's rarity:\",8:\" §3☯ Combat Wisdom\",9:\"\",10:\"§9Tangled Bonus\",11:\"§7Grants §3+1% ☯ Combat Wisdom §7but\",12:\"§3Combat XP §7gained while using this\",13:\"§7doesn't count towards §cSlayer Quests§7.\",14:\"\",15:\"§eRight-click to view rarity scaling!\",16:\"\",17:\"§4❣ §cRequires §aMining Skill 15§c.\",18:\"\",19:\"§9§lRARE REFORGE STONE\"],Name:\"§9Gordian Knot\"}}",
     "damage": 0,
     "lore": [
       "§8Reforge Stone",
@@ -117430,10 +117398,10 @@
       "§7with the item's rarity:",
       " §3☯ Combat Wisdom",
       "",
-      "§cTangled Curse",
+      "§9Tangled Bonus",
+      "§7Grants §3+1% ☯ Combat Wisdom §7but",
       "§3Combat XP §7gained while using this",
-      "§7weapon doesn't count toward §4Slayer",
-      "§4Quests§7.",
+      "§7doesn't count towards §cSlayer Quests§7.",
       "",
       "§eRight-click to view rarity scaling!",
       "",
@@ -117444,7 +117412,7 @@
     "internalname": "GORDIAN_KNOT",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Gordian_Knot"
@@ -139704,7 +139672,7 @@
   "JADE_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§5Jade Belt",
-    "nbttag": "{ExtraAttributes:{id:\"JADE_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/jade_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §aJade§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC BELT\"],Name:\"§5Jade Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"JADE_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/jade_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §aJade§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the  §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC BELT\"],Name:\"§5Jade Belt\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -139715,7 +139683,7 @@
       "",
       "§6Full Set Bonus: Gemstone Gatherer §7(0/4)",
       "§7Grants §6+25 Mining Fortune §7while in",
-      "§7the §5Crystal Hollows§7.",
+      "§7the  §5Crystal Hollows§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -139726,7 +139694,7 @@
     "internalname": "JADE_BELT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 5",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Jade_Belt"
@@ -158215,22 +158183,27 @@
     "internalname": "MAGMA_LORD_BOOTS",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Boots"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "",
-      "C2": "",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "",
+        "C2": "",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_BOOTS"
+      }
+    ]
   },
   "MAGMA_LORD_CHESTPLATE": {
     "itemid": "minecraft:leather_chestplate",
@@ -158265,22 +158238,27 @@
     "internalname": "MAGMA_LORD_CHESTPLATE",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Chestplate"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "MAGMA_LORD_FRAGMENT:1",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "MAGMA_LORD_FRAGMENT:1",
-      "C2": "MAGMA_LORD_FRAGMENT:1",
-      "C3": "MAGMA_LORD_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "MAGMA_LORD_FRAGMENT:1",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "MAGMA_LORD_FRAGMENT:1",
+        "C2": "MAGMA_LORD_FRAGMENT:1",
+        "C3": "MAGMA_LORD_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_CHESTPLATE"
+      }
+    ]
   },
   "MAGMA_LORD_FRAGMENT": {
     "itemid": "minecraft:paper",
@@ -158334,22 +158312,27 @@
     "internalname": "MAGMA_LORD_GAUNTLET",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Necklace"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "MAGMA_LORD_FRAGMENT:1",
-      "A3": "",
-      "B1": "",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "MAGMA_LORD_FRAGMENT:1",
-      "C2": "MAGMA_LORD_FRAGMENT:1",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "",
+        "C2": "MAGMA_LORD_FRAGMENT:1",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_GAUNTLET"
+      }
+    ]
   },
   "MAGMA_LORD_HELMET": {
     "itemid": "minecraft:skull",
@@ -158384,22 +158367,27 @@
     "internalname": "MAGMA_LORD_HELMET",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Helmet"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "MAGMA_LORD_FRAGMENT:1",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "",
-      "C2": "",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "MAGMA_LORD_FRAGMENT:1",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "",
+        "C2": "",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_HELMET"
+      }
+    ]
   },
   "MAGMA_LORD_LEGGINGS": {
     "itemid": "minecraft:leather_leggings",
@@ -158434,22 +158422,27 @@
     "internalname": "MAGMA_LORD_LEGGINGS",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Leggings"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "MAGMA_LORD_FRAGMENT:1",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "MAGMA_LORD_FRAGMENT:1",
-      "C2": "",
-      "C3": "MAGMA_LORD_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "MAGMA_LORD_FRAGMENT:1",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "MAGMA_LORD_FRAGMENT:1",
+        "C2": "",
+        "C3": "MAGMA_LORD_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_LEGGINGS"
+      }
+    ]
   },
   "MAGMA_LORD_RAGNAROK": {
     "itemid": "minecraft:skull",
@@ -165891,7 +165884,7 @@
     "internalname": "MINNOW_BAIT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: Raw Cod II",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Basic_Bait"
@@ -175935,11 +175928,11 @@
   "NOISY_PEARL": {
     "itemid": "minecraft:ender_pearl",
     "displayname": "§cNoisy Pearl",
-    "nbttag": "{ExtraAttributes:{id:\"NOISY_PEARL\"},HideFlags:254,ItemModel:\"minecraft:ender_pearl\",display:{Lore:[0:\"§7Lets you take pearl damage and\",1:\"§7spawns Endermen when thrown on\",2:\"§dThe End§7.\",3:\"\",4:\"§7Obtained from the §dA Honk and Seek\",5:\"§dAdventure §7event during April Fools.\",6:\"\",7:\"§8§oIt's the background noise when you\",8:\"§8§otalk on your Abiphone.\",9:\"\",10:\"§c§lSPECIAL\"],Name:\"§cNoisy Pearl\"},ench:[]}",
+    "nbttag": "{ExtraAttributes:{id:\"NOISY_PEARL\"},HideFlags:254,ItemModel:\"minecraft:ender_pearl\",display:{Lore:[0:\"§7Lets you take pearl damage and\",1:\"§7spawns Endermen when thrown on \",2:\"§dThe End§7.\",3:\"\",4:\"§7Obtained from the §dA Honk and Seek\",5:\"§dAdventure §7event during April Fools.\",6:\"\",7:\"§8§oIt's the background noise when you\",8:\"§8§otalk on your Abiphone.\",9:\"\",10:\"§c§lSPECIAL\"],Name:\"§cNoisy Pearl\"},ench:[]}",
     "damage": 0,
     "lore": [
       "§7Lets you take pearl damage and",
-      "§7spawns Endermen when thrown on",
+      "§7spawns Endermen when thrown on ",
       "§dThe End§7.",
       "",
       "§7Obtained from the §dA Honk and Seek",
@@ -175953,7 +175946,7 @@
     "internalname": "NOISY_PEARL",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+g64ef955",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Noisy_Pearl"
@@ -176223,11 +176216,11 @@
   "NOVICE_SKULL": {
     "itemid": "minecraft:skull",
     "displayname": "§cNovice Skull",
-    "nbttag": "{ExtraAttributes:{id:\"NOVICE_SKULL\"},HideFlags:254,ItemModel:\"minecraft:wither_skeleton_skull\",display:{Lore:[0:\"§7Grants §a+2% §c Health §7and §c\",1:\"§cStrength §7while in the §cDungeon Hub§7.\",2:\"\",3:\"§7Obtained from the §dA Honk and Seek\",4:\"§dAdventure §7event during April Fools.\",5:\"\",6:\"§8This item can be reforged!\",7:\"§c§lSPECIAL HELMET\"],Name:\"§cNovice Skull\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"NOVICE_SKULL\"},HideFlags:254,ItemModel:\"minecraft:wither_skeleton_skull\",display:{Lore:[0:\"§7Grants §a+2% §c Health §7and §c\",1:\"§cStrength §7while in the §7 §cDungeon Hub§7.\",2:\"\",3:\"§7Obtained from the §dA Honk and Seek\",4:\"§dAdventure §7event during April Fools.\",5:\"\",6:\"§8This item can be reforged!\",7:\"§c§lSPECIAL HELMET\"],Name:\"§cNovice Skull\"}}",
     "damage": 1,
     "lore": [
       "§7Grants §a+2% §c Health §7and §c",
-      "§cStrength §7while in the §cDungeon Hub§7.",
+      "§cStrength §7while in the §7 §cDungeon Hub§7.",
       "",
       "§7Obtained from the §dA Honk and Seek",
       "§dAdventure §7event during April Fools.",
@@ -183942,13 +183935,12 @@
   "PELT_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§5Pelt Belt",
-    "nbttag": "{ExtraAttributes:{id:\"PELT_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/farming_1/pelt_belt\",display:{Lore:[0:\"§7Speed: §f+30\",1:\"§7Farming Wisdom: §3+1\",2:\"\",3:\"§7Gain §f+30 Speed §7while in the\",4:\"§eMushroom Desert§7.\",5:\"§7Earn §5+1 pelt §7from tracker quests.\",6:\"\",7:\"§eRight-click to equip!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§5§lEPIC BELT\"],Name:\"§5Pelt Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"PELT_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/farming_1/pelt_belt\",display:{Lore:[0:\"§7Farming Wisdom: §3+1\",1:\"\",2:\"§7Gain §f+30 Speed §7while in the \",3:\"§eMushroom Desert§7.\",4:\"§7Earn §5+1 pelt §7from tracker quests.\",5:\"\",6:\"§eRight-click to equip!\",7:\"\",8:\"§8This item can be reforged!\",9:\"§5§lEPIC BELT\"],Name:\"§5Pelt Belt\"}}",
     "damage": 0,
     "lore": [
-      "§7Speed: §f+30",
       "§7Farming Wisdom: §3+1",
       "",
-      "§7Gain §f+30 Speed §7while in the",
+      "§7Gain §f+30 Speed §7while in the ",
       "§eMushroom Desert§7.",
       "§7Earn §5+1 pelt §7from tracker quests.",
       "",
@@ -183960,7 +183952,7 @@
     "internalname": "PELT_BELT",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Pelt_Belt"
@@ -188284,7 +188276,7 @@
   "PET_ITEM_COMBAT_SKILL_BOOST_COMMON": {
     "itemid": "minecraft:iron_sword",
     "displayname": "§fCommon Combat Growth Boost",
-    "nbttag": "{ExtraAttributes:{id:\"PET_ITEM_COMBAT_SKILL_BOOST_COMMON\"},HideFlags:254,ItemModel:\"minecraft:iron_sword\",Unbreakable:1B,display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§aPet Items §7can boost pets in many\",3:\"§7powerful ways! A pet can only hold\",4:\"§7one §aPet Item§7, but you can §eswap §7it at\",5:\"§7any time!\",6:\"§8The pet must be visible to apply the item!\",7:\"\",8:\"§7Grants §d+10 Pet Growth§7 from §cCombat§7.\",9:\"\",10:\"§eRight-click on your summoned pet to\",11:\"§egive it this item!\",12:\"\",13:\"§f§lCOMMON PET ITEM\"],Name:\"§fCommon Combat Growth Boost\"},ench:[]}",
+    "nbttag": "{ExtraAttributes:{id:\"PET_ITEM_COMBAT_SKILL_BOOST_COMMON\"},HideFlags:254,ItemModel:\"minecraft:iron_sword\",Unbreakable:1B,display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§aPet Items §7can boost pets in many\",3:\"§7powerful ways! A pet can only hold\",4:\"§7one §aPet Item§7, but you can §eswap §7it at\",5:\"§7any time!\",6:\"§8The pet must be visible to apply the item!\",7:\"\",8:\"§7Grants §d+15 Pet Growth§7 from §cCombat§7.\",9:\"\",10:\"§eRight-click on your summoned pet to\",11:\"§egive it this item!\",12:\"\",13:\"§f§lCOMMON PET ITEM\"],Name:\"§fCommon Combat Growth Boost\"},ench:[]}",
     "damage": 0,
     "lore": [
       "§8Consumed on use",
@@ -188295,7 +188287,7 @@
       "§7any time!",
       "§8The pet must be visible to apply the item!",
       "",
-      "§7Grants §d+10 Pet Growth§7 from §cCombat§7.",
+      "§7Grants §d+15 Pet Growth§7 from §cCombat§7.",
       "",
       "§eRight-click on your summoned pet to",
       "§egive it this item!",
@@ -188305,7 +188297,7 @@
     "internalname": "PET_ITEM_COMBAT_SKILL_BOOST_COMMON",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Common_Combat_Growth_Boost"
@@ -188374,7 +188366,7 @@
   "PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON": {
     "itemid": "minecraft:iron_sword",
     "displayname": "§aUncommon Combat Growth Boost",
-    "nbttag": "{ExtraAttributes:{id:\"PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON\"},HideFlags:254,ItemModel:\"minecraft:iron_sword\",Unbreakable:1B,display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§aPet Items §7can boost pets in many\",3:\"§7powerful ways! A pet can only hold\",4:\"§7one §aPet Item§7, but you can §eswap §7it at\",5:\"§7any time!\",6:\"§8The pet must be visible to apply the item!\",7:\"\",8:\"§7Grants §d+20 Pet Growth§7 from §cCombat§7.\",9:\"\",10:\"§eRight-click on your summoned pet to\",11:\"§egive it this item!\",12:\"\",13:\"§a§lUNCOMMON PET ITEM\"],Name:\"§aUncommon Combat Growth Boost\"},ench:[]}",
+    "nbttag": "{ExtraAttributes:{id:\"PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON\"},HideFlags:254,ItemModel:\"minecraft:iron_sword\",Unbreakable:1B,display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§aPet Items §7can boost pets in many\",3:\"§7powerful ways! A pet can only hold\",4:\"§7one §aPet Item§7, but you can §eswap §7it at\",5:\"§7any time!\",6:\"§8The pet must be visible to apply the item!\",7:\"\",8:\"§7Grants §d+30 Pet Growth§7 from §cCombat§7.\",9:\"\",10:\"§eRight-click on your summoned pet to\",11:\"§egive it this item!\",12:\"\",13:\"§a§lUNCOMMON PET ITEM\"],Name:\"§aUncommon Combat Growth Boost\"},ench:[]}",
     "damage": 0,
     "lore": [
       "§8Consumed on use",
@@ -188385,7 +188377,7 @@
       "§7any time!",
       "§8The pet must be visible to apply the item!",
       "",
-      "§7Grants §d+20 Pet Growth§7 from §cCombat§7.",
+      "§7Grants §d+30 Pet Growth§7 from §cCombat§7.",
       "",
       "§eRight-click on your summoned pet to",
       "§egive it this item!",
@@ -188395,7 +188387,7 @@
     "internalname": "PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Combat_Growth_Boost"
@@ -188467,7 +188459,7 @@
   "PET_ITEM_FARMING_SKILL_BOOST_COMMON": {
     "itemid": "minecraft:iron_hoe",
     "displayname": "§fCommon Farming Growth Boost",
-    "nbttag": "{ExtraAttributes:{id:\"PET_ITEM_FARMING_SKILL_BOOST_COMMON\"},HideFlags:254,ItemModel:\"minecraft:iron_hoe\",Unbreakable:1B,display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§aPet Items §7can boost pets in many\",3:\"§7powerful ways! A pet can only hold\",4:\"§7one §aPet Item§7, but you can §eswap §7it at\",5:\"§7any time!\",6:\"§8The pet must be visible to apply the item!\",7:\"\",8:\"§7Grants §d+10 Pet Growth§7 from\",9:\"§aFarming§7.\",10:\"\",11:\"§eRight-click on your summoned pet to\",12:\"§egive it this item!\",13:\"\",14:\"§f§lCOMMON PET ITEM\"],Name:\"§fCommon Farming Growth Boost\"},ench:[]}",
+    "nbttag": "{ExtraAttributes:{id:\"PET_ITEM_FARMING_SKILL_BOOST_COMMON\"},HideFlags:254,ItemModel:\"minecraft:iron_hoe\",Unbreakable:1B,display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§aPet Items §7can boost pets in many\",3:\"§7powerful ways! A pet can only hold\",4:\"§7one §aPet Item§7, but you can §eswap §7it at\",5:\"§7any time!\",6:\"§8The pet must be visible to apply the item!\",7:\"\",8:\"§7Grants §d+15 Pet Growth§7 from\",9:\"§aFarming§7.\",10:\"\",11:\"§eRight-click on your summoned pet to\",12:\"§egive it this item!\",13:\"\",14:\"§f§lCOMMON PET ITEM\"],Name:\"§fCommon Farming Growth Boost\"},ench:[]}",
     "damage": 0,
     "lore": [
       "§8Consumed on use",
@@ -188478,7 +188470,7 @@
       "§7any time!",
       "§8The pet must be visible to apply the item!",
       "",
-      "§7Grants §d+10 Pet Growth§7 from",
+      "§7Grants §d+15 Pet Growth§7 from",
       "§aFarming§7.",
       "",
       "§eRight-click on your summoned pet to",
@@ -188489,7 +188481,7 @@
     "internalname": "PET_ITEM_FARMING_SKILL_BOOST_COMMON",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Common_Farming_Growth_Boost"
@@ -204527,10 +204519,10 @@
   "PORTABLE_CAMPFIRE": {
     "itemid": "minecraft:furnace",
     "displayname": "§9Portable Campfire",
-    "nbttag": "{ExtraAttributes:{id:\"PORTABLE_CAMPFIRE\"},HideFlags:254,ItemModel:\"minecraft:furnace\",display:{Lore:[0:\"§7Can be placed down in the §bGlacite\",1:\"§bTunnels§7.\",2:\"\",3:\"§7Interacting with a campfire belonging\",4:\"§7to you or another player will reduce\",5:\"§7your §b❄ Cold §7by §a50§7.\",6:\"\",7:\"§7Each campfire can only be\",8:\"§7interacted with once, and you can\",9:\"§7only place one campfire every §a5\",10:\"§aminutes§7.\",11:\"\",12:\"§cConsumed on use!\",13:\"\",14:\"§9§lRARE\"],Name:\"§9Portable Campfire\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"PORTABLE_CAMPFIRE\"},HideFlags:254,ItemModel:\"minecraft:furnace\",display:{Lore:[0:\"§7Can be placed down in the  §bGlacite\",1:\"§bTunnels§7.\",2:\"\",3:\"§7Interacting with a campfire belonging\",4:\"§7to you or another player will reduce\",5:\"§7your §b❄ Cold §7by §a50§7.\",6:\"\",7:\"§7Each campfire can only be\",8:\"§7interacted with once, and you can\",9:\"§7only place one campfire every §a5\",10:\"§aminutes§7.\",11:\"\",12:\"§cConsumed on use!\",13:\"\",14:\"§9§lRARE\"],Name:\"§9Portable Campfire\"}}",
     "damage": 0,
     "lore": [
-      "§7Can be placed down in the §bGlacite",
+      "§7Can be placed down in the  §bGlacite",
       "§bTunnels§7.",
       "",
       "§7Interacting with a campfire belonging",
@@ -204549,7 +204541,7 @@
     "internalname": "PORTABLE_CAMPFIRE",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 8",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+gb028db5",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Portable_Campfire"
@@ -211726,7 +211718,7 @@
   "PRIMORDIAL_HUNTER": {
     "itemid": "minecraft:skull",
     "displayname": "§dHunter Skin",
-    "nbttag": "{ExtraAttributes:{id:\"PRIMORDIAL_HUNTER\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c50541a2-f458-33de-97b2-3b17b6d768f4\",Properties:{textures:[0:{Name:\"textures\",Signature:\"jkXWnCQGme/F7yuetrdK/iRMm+5iIgM4XM2G+a24+R+pP0eb6PKyNk4eDq6LNgP9ZZwNA2aUIiA+b5aHk0WZWaqCBxAcY/YEwZ8ocZ0QPMkJ+1qgFZOIz2LtbA6yq46cNFjzH7fSFupal/qjVoyRZbu2LrHC2ywhx6LXASTBHw0KO4HhTlUbIPhA94I65S6t72bphYv1S9DToLRbejIiSwB6RvIhG3+0aA1uQyzfGkpR4gn6P+n85gR65iAIvYTvv+nkfqcWpmULPuW+cQxEkubQGousceyGxaInMbUTna3QoKaAuINBgrrRM9V5SoxfN09O0Mx+Dxwe4Gw+h5ifTC2D4t+6C8k39Aya9h4FEO6rLr4UhNMr2qmVgf3IoMRfVAQ5iDziI/K5SXQTAAovX4Zzj8Z/tfRwCXLKj8YzzlcowRVitNgwzgkBVdvVj/LmUKLovslBTqh6R5D2D2KZnfQPW5oGi7gTEselr3woyiBNYga11AWjfTyepMIWJ1mD64B1CH69f6jQtAYYItvfLNabSk2Z4WU0B6u4DJ2sdzSRrQ9OtIsOkPA6eH/ZcRGPANwXm5qLLZWT0MquRqkZKG6wOnt9agpqrTgLrEwKSTVBDQCOURVTMekv1xIxcr64cLQuvjt6pIW1CxqkmbUp6zjsfcGbSbF9ES5n5QViPVY=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4ODE2MjM5MzYwMiwKICAicHJvZmlsZUlkIiA6ICI3MzFiOTdlYTI1MWM0ZjNmYTk0OTEwY2RkMmQwOTU4YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJJbU5vdEFDYXQ2IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M4MjM4NjBlZWI2ODE4MGI5OTE2NDhkMDIxODIwZTRjZDgxYjc0MmE3N2RkYThkMTI1YzA3ZTNhZDI1MTM2NjUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Primordial\",7:\"§6Helmet§7.\",8:\"\",9:\"§aThis skin will allow you to swap\",10:\"§abetween 21 favorite hunted versions!\",11:\"\",12:\"§d§lMYTHIC COSMETIC\"],Name:\"§dHunter Skin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"PRIMORDIAL_HUNTER\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c50541a2-f458-33de-97b2-3b17b6d768f4\",Properties:{textures:[0:{Name:\"textures\",Signature:\"jkXWnCQGme/F7yuetrdK/iRMm+5iIgM4XM2G+a24+R+pP0eb6PKyNk4eDq6LNgP9ZZwNA2aUIiA+b5aHk0WZWaqCBxAcY/YEwZ8ocZ0QPMkJ+1qgFZOIz2LtbA6yq46cNFjzH7fSFupal/qjVoyRZbu2LrHC2ywhx6LXASTBHw0KO4HhTlUbIPhA94I65S6t72bphYv1S9DToLRbejIiSwB6RvIhG3+0aA1uQyzfGkpR4gn6P+n85gR65iAIvYTvv+nkfqcWpmULPuW+cQxEkubQGousceyGxaInMbUTna3QoKaAuINBgrrRM9V5SoxfN09O0Mx+Dxwe4Gw+h5ifTC2D4t+6C8k39Aya9h4FEO6rLr4UhNMr2qmVgf3IoMRfVAQ5iDziI/K5SXQTAAovX4Zzj8Z/tfRwCXLKj8YzzlcowRVitNgwzgkBVdvVj/LmUKLovslBTqh6R5D2D2KZnfQPW5oGi7gTEselr3woyiBNYga11AWjfTyepMIWJ1mD64B1CH69f6jQtAYYItvfLNabSk2Z4WU0B6u4DJ2sdzSRrQ9OtIsOkPA6eH/ZcRGPANwXm5qLLZWT0MquRqkZKG6wOnt9agpqrTgLrEwKSTVBDQCOURVTMekv1xIxcr64cLQuvjt6pIW1CxqkmbUp6zjsfcGbSbF9ES5n5QViPVY=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4ODE2MjM5MzYwMiwKICAicHJvZmlsZUlkIiA6ICI3MzFiOTdlYTI1MWM0ZjNmYTk0OTEwY2RkMmQwOTU4YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJJbU5vdEFDYXQ2IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M4MjM4NjBlZWI2ODE4MGI5OTE2NDhkMDIxODIwZTRjZDgxYjc0MmE3N2RkYThkMTI1YzA3ZTNhZDI1MTM2NjUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Primordial\",7:\"§6Helmet§7 and §6 Primordial Helmet§7.\",8:\"\",9:\"§aThis skin will allow you to swap\",10:\"§abetween 21 favorite hunted versions!\",11:\"\",12:\"§d§lMYTHIC COSMETIC\"],Name:\"§dHunter Skin\"}}",
     "damage": 3,
     "lore": [
       "§8Combinable in Anvil",
@@ -211736,7 +211728,7 @@
       "§7enchant book using the anvil.",
       "",
       "§7This skin can be applied to §6Primordial",
-      "§6Helmet§7.",
+      "§6Helmet§7 and §6 Primordial Helmet§7.",
       "",
       "§aThis skin will allow you to swap",
       "§abetween 21 favorite hunted versions!",
@@ -219966,18 +219958,18 @@
   "RAT_JETPACK": {
     "itemid": "minecraft:skull",
     "displayname": "§dRat Jetpack",
-    "nbttag": "{ExtraAttributes:{id:\"RAT_JETPACK\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"aba89b92-bf39-3566-b7ba-68ea6ae0991c\",Properties:{textures:[0:{Name:\"textures\",Signature:\"OiF1uITtgBw76F+msguOGwHs63j7yePKGB/ML3n3/j4M+FQ1693RvpzZeyCvkwqwAsowa522GiQCKAVBvcqN61u2OmB0czGiNxmbbk4miZ6Pxc2+prNpqlWgNRwccoBzBOZz4F30Azpy1+e4fl+w8GenbOMDTtHMDpDHJY7/YEj1UsAB53QvTXLXQcFEygCxU0HWV4pYrv9u2ujg0XOrnVKotDPt9gXM4THOuITgaIMPFzdduu8106LCQ/tk6UyMIhSUwGaGf6m8zwyvaGDgaB/56QCtlFDgCg7Ay2Efv2xR/6z9vXuL9MIb6e6yDJFI9ild8Ro7no0nACnfllcpSDfgYzUz2h5Kfd1S/Qf2kJgxNJUoeD0zOHOAZgkc7cLdTI1WuIpDRwKy0eiQacFtFWOzpEoau/p7WBSG9SUG65Eqk4jEHgJ+r0T+9uGJ8kcV/ipdNOl/p8q0ZlA4q9ogcFZGqo9MCuckbviHvphJwgWLiplg82w3trV+b1try/4bQw71+rajRZjOshtcDB80Zn4Jr1eBQN6zrCp5mQLRbWJqjGdIIhL6VvfZBZn/4VCTXFal05p87XfYaUXZt4Q1sMj5m22IKnFUse2uk/msdauwgv3vYO+ea2OlQ6hzl/MGCtsbj54kpHc/jsHvDqk6uKVpDaUhRxlCnznhQp828jc=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY1ODE4NTUwMjg3NywKICAicHJvZmlsZUlkIiA6ICJlM2I0NDVjODQ3ZjU0OGZiOGM4ZmEzZjFmN2VmYmE4ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaW5pRGlnZ2VyVGVzdCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yNTBkZTcwOTdkOTM5ZTQ0N2NhMmQzOTg0NDFjYmExZDJhNWUxYTY5MDUyYWM5OWMxOWZmMjBhZDVhM2YwMWFiIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Use at §bKat §7to upgrade §eRat Pets §7to\",1:\"§dMythic §7rarity.\",2:\"\",3:\"§d§lMYTHIC\"],Name:\"§dRat Jetpack\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"RAT_JETPACK\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"aba89b92-bf39-3566-b7ba-68ea6ae0991c\",Properties:{textures:[0:{Name:\"textures\",Signature:\"OiF1uITtgBw76F+msguOGwHs63j7yePKGB/ML3n3/j4M+FQ1693RvpzZeyCvkwqwAsowa522GiQCKAVBvcqN61u2OmB0czGiNxmbbk4miZ6Pxc2+prNpqlWgNRwccoBzBOZz4F30Azpy1+e4fl+w8GenbOMDTtHMDpDHJY7/YEj1UsAB53QvTXLXQcFEygCxU0HWV4pYrv9u2ujg0XOrnVKotDPt9gXM4THOuITgaIMPFzdduu8106LCQ/tk6UyMIhSUwGaGf6m8zwyvaGDgaB/56QCtlFDgCg7Ay2Efv2xR/6z9vXuL9MIb6e6yDJFI9ild8Ro7no0nACnfllcpSDfgYzUz2h5Kfd1S/Qf2kJgxNJUoeD0zOHOAZgkc7cLdTI1WuIpDRwKy0eiQacFtFWOzpEoau/p7WBSG9SUG65Eqk4jEHgJ+r0T+9uGJ8kcV/ipdNOl/p8q0ZlA4q9ogcFZGqo9MCuckbviHvphJwgWLiplg82w3trV+b1try/4bQw71+rajRZjOshtcDB80Zn4Jr1eBQN6zrCp5mQLRbWJqjGdIIhL6VvfZBZn/4VCTXFal05p87XfYaUXZt4Q1sMj5m22IKnFUse2uk/msdauwgv3vYO+ea2OlQ6hzl/MGCtsbj54kpHc/jsHvDqk6uKVpDaUhRxlCnznhQp828jc=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY1ODE4NTUwMjg3NywKICAicHJvZmlsZUlkIiA6ICJlM2I0NDVjODQ3ZjU0OGZiOGM4ZmEzZjFmN2VmYmE4ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaW5pRGlnZ2VyVGVzdCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yNTBkZTcwOTdkOTM5ZTQ0N2NhMmQzOTg0NDFjYmExZDJhNWUxYTY5MDUyYWM5OWMxOWZmMjBhZDVhM2YwMWFiIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Use at §bKat §7to upgrade §eRat Pets §7to\",1:\"§d§lMYTHIC §7rarity.\",2:\"\",3:\"§d§lMYTHIC\"],Name:\"§dRat Jetpack\"}}",
     "damage": 3,
     "lore": [
       "§7Use at §bKat §7to upgrade §eRat Pets §7to",
-      "§dMythic §7rarity.",
+      "§d§lMYTHIC §7rarity.",
       "",
       "§d§lMYTHIC"
     ],
     "internalname": "RAT_JETPACK",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.0.1+mc1.21.11",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Rat_Jetpack"
@@ -220106,7 +220098,7 @@
     "internalname": "RAW_FISH",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Raw_Cod"
@@ -220335,7 +220327,7 @@
   "REAPER_BLUE_ONI_MASK": {
     "itemid": "minecraft:skull",
     "displayname": "§5Blue Oni Reaper Mask Skin",
-    "nbttag": "{ExtraAttributes:{id:\"REAPER_BLUE_ONI_MASK\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e52ed0c8-ad14-3a72-b2e6-73fc6bc95c6d\",Properties:{textures:[0:{Name:\"textures\",Signature:\"gfuFnH6Qj3vFF0RoccMB/nV9uXysNmxL8cAygortH14osNlCQRthGQ1GlaxDEOdbeRzmYyAyE4pow0sTzT6/IsZ8BCGQdKZphruktFlWgGAv/kUzX5ec3MtzP8puWw7P8QXWp2pf9GUnHnhg9Y5C2CrboVtjvr1Wv6AwTJJD49AMHVz7CRnBlhCMm8sF28kP4dE1nfXLZDch6PTMhH6JDwQn6MZuk/XSYj4n41FHlHoZqE8KHrnajJ+mNhWoEi9Nu4NTGDT6F0cMjH7tVQT2V2m/btGE8etQ6MV60OWY6Q59JtbUQoLirIAX5Mr/5bRDM8IU7ysaK9G0F6TVgC7KxlJREPI0/NTEGa6W12LoAO+cpyPVd/grQ0hyLUV6hyqXRhb3HtJLsvtFflaeONfwyvLMMGr7gBimiF2zaBLzIp6RZflbMPisvyWfigCkgS23lxRHSsmvfhOwe/BC1nJU68T2pD/JdyIIi4I8EU+FiG+xUefNdvIPp64lo3wB1rGsT3V+QgidropyQM4fFENDyHNZXClhJI/GI/JwrWgcdGWfRKdczoLm2rjDP/0vheCGoFifLlhxX539h42bwKpP6JXHvjjruuOg6T/SF5a4f4gS+sbITJ9BGGvzDHYubR85cah/km+QpZZ7iQPTm1+VXrZ+t2x9JceyiaY4Uam1ORU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY5Mjc3ODg2ODMxMSwKICAicHJvZmlsZUlkIiA6ICIzYTJjNmQ2MmU2ZDg0MGMzYTY3MzA2MzA2NzNjMzQ3NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTczU2IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5OWUyMzlmMjdmMzU3NjFiNTcyNmRjNzdiNmI1YTNkYjM3N2QyNWY3ZTRlZjg0NmRhYWVjNzZlMzVjYmEzNzMiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Reaper\",7:\"§6Mask§7.\",8:\"\",9:\"§5§lEPIC COSMETIC\"],Name:\"§5Blue Oni Reaper Mask Skin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"REAPER_BLUE_ONI_MASK\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e52ed0c8-ad14-3a72-b2e6-73fc6bc95c6d\",Properties:{textures:[0:{Name:\"textures\",Signature:\"gfuFnH6Qj3vFF0RoccMB/nV9uXysNmxL8cAygortH14osNlCQRthGQ1GlaxDEOdbeRzmYyAyE4pow0sTzT6/IsZ8BCGQdKZphruktFlWgGAv/kUzX5ec3MtzP8puWw7P8QXWp2pf9GUnHnhg9Y5C2CrboVtjvr1Wv6AwTJJD49AMHVz7CRnBlhCMm8sF28kP4dE1nfXLZDch6PTMhH6JDwQn6MZuk/XSYj4n41FHlHoZqE8KHrnajJ+mNhWoEi9Nu4NTGDT6F0cMjH7tVQT2V2m/btGE8etQ6MV60OWY6Q59JtbUQoLirIAX5Mr/5bRDM8IU7ysaK9G0F6TVgC7KxlJREPI0/NTEGa6W12LoAO+cpyPVd/grQ0hyLUV6hyqXRhb3HtJLsvtFflaeONfwyvLMMGr7gBimiF2zaBLzIp6RZflbMPisvyWfigCkgS23lxRHSsmvfhOwe/BC1nJU68T2pD/JdyIIi4I8EU+FiG+xUefNdvIPp64lo3wB1rGsT3V+QgidropyQM4fFENDyHNZXClhJI/GI/JwrWgcdGWfRKdczoLm2rjDP/0vheCGoFifLlhxX539h42bwKpP6JXHvjjruuOg6T/SF5a4f4gS+sbITJ9BGGvzDHYubR85cah/km+QpZZ7iQPTm1+VXrZ+t2x9JceyiaY4Uam1ORU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY5Mjc3ODg2ODMxMSwKICAicHJvZmlsZUlkIiA6ICIzYTJjNmQ2MmU2ZDg0MGMzYTY3MzA2MzA2NzNjMzQ3NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTczU2IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5OWUyMzlmMjdmMzU3NjFiNTcyNmRjNzdiNmI1YTNkYjM3N2QyNWY3ZTRlZjg0NmRhYWVjNzZlMzVjYmEzNzMiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Reaper\",7:\"§6Mask§7 and §6 Reaper Mask§7.\",8:\"\",9:\"§5§lEPIC COSMETIC\"],Name:\"§5Blue Oni Reaper Mask Skin\"}}",
     "damage": 3,
     "lore": [
       "§8Combinable in Anvil",
@@ -220345,14 +220337,14 @@
       "§7enchant book using the anvil.",
       "",
       "§7This skin can be applied to §6Reaper",
-      "§6Mask§7.",
+      "§6Mask§7 and §6 Reaper Mask§7.",
       "",
       "§5§lEPIC COSMETIC"
     ],
     "internalname": "REAPER_BLUE_ONI_MASK",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+g9791477",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Blue_Oni_Reaper_Mask_Skin"
@@ -220653,7 +220645,7 @@
   "REAPER_ONI_MASK": {
     "itemid": "minecraft:skull",
     "displayname": "§dOni Reaper Mask Skin",
-    "nbttag": "{ExtraAttributes:{id:\"REAPER_ONI_MASK\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"dc880ecd-d858-3909-9315-aa4b44e5051c\",Properties:{textures:[0:{Name:\"textures\",Signature:\"nLCP/mPTADkr5Hojo9V2eGNeDGGMWGZW7VGdeRsbMzWgrPbHpyFOsJGYlhazoBMY+JrxusAFhQu3xc6+OD2Wkrsx2BlVBDLDapHcD0pq1zyTX1EaFUG2O6sE8gE6s3sduX0sW3NhMqCdWD7qokgTN8XO+B9Hkl/Gayk1yGo+Z3mZMNSQXGPHK+4i8up9rIvhAgfEwGQzyqq0agknJ8F9Yg1G+ca/wbjUC5U39H/P0JF2BxNdQhYa4etltxqUi+sTPblLW55ztPhz+kDl7kMusI3ckXsB9nMQaMCELhA+fSdDLocqdoFLqhgzyKhI4ATSwyKgOcAQddnOaMZ1zL26pP9KwrHEIxhr6fNS5qVn+0cAeb3+lyt+YMTuv3GStMpNhsSICwA7F8/iNgB3KmuL3r9VK3NaCswIwYWXNdik5WVZyvVjfp7Amo6GO/dAVLsKERb3suXX0GRarCpkf0T+LR1kbOvUX46XM9uctFVyrIXrAzE0yPDyNUU0F2qjq8YAvLS4nD3KIhibuSQqOeYhmrZinixaTPcHB+ie3SJvawFiKm9x8Qjmk6Y4otAij12aikU2eH9EorpN1jdQG6O1xBo+CGiXn1kN1u3TkAr8DutmHwavFRhnU6+bsoPqSluK3uwVx5vWc8lJ1c6ZUzsd7XyFCzJJI5L5P/bHj3AMRhU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY5Mjc4NTI5NTExMSwKICAicHJvZmlsZUlkIiA6ICIxYmY4ZjBiZDRkZjc0Njg1ODQwNjU2NDc2ZGU0NmNmMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJDcnV6YWRhMjIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTZmZjgxNThmMjE4Zjc2ODMyNjI0NDNkYjVhZDQzOGQxOWQ5YmJjNWQ0NWQ2YzQ1Y2U1NDNjOGE0NzNhYWRmZiIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Reaper\",7:\"§6Mask§7.\",8:\"\",9:\"§aThis skin is animated!\",10:\"\",11:\"§d§lMYTHIC COSMETIC\"],Name:\"§dOni Reaper Mask Skin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"REAPER_ONI_MASK\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"dc880ecd-d858-3909-9315-aa4b44e5051c\",Properties:{textures:[0:{Name:\"textures\",Signature:\"nLCP/mPTADkr5Hojo9V2eGNeDGGMWGZW7VGdeRsbMzWgrPbHpyFOsJGYlhazoBMY+JrxusAFhQu3xc6+OD2Wkrsx2BlVBDLDapHcD0pq1zyTX1EaFUG2O6sE8gE6s3sduX0sW3NhMqCdWD7qokgTN8XO+B9Hkl/Gayk1yGo+Z3mZMNSQXGPHK+4i8up9rIvhAgfEwGQzyqq0agknJ8F9Yg1G+ca/wbjUC5U39H/P0JF2BxNdQhYa4etltxqUi+sTPblLW55ztPhz+kDl7kMusI3ckXsB9nMQaMCELhA+fSdDLocqdoFLqhgzyKhI4ATSwyKgOcAQddnOaMZ1zL26pP9KwrHEIxhr6fNS5qVn+0cAeb3+lyt+YMTuv3GStMpNhsSICwA7F8/iNgB3KmuL3r9VK3NaCswIwYWXNdik5WVZyvVjfp7Amo6GO/dAVLsKERb3suXX0GRarCpkf0T+LR1kbOvUX46XM9uctFVyrIXrAzE0yPDyNUU0F2qjq8YAvLS4nD3KIhibuSQqOeYhmrZinixaTPcHB+ie3SJvawFiKm9x8Qjmk6Y4otAij12aikU2eH9EorpN1jdQG6O1xBo+CGiXn1kN1u3TkAr8DutmHwavFRhnU6+bsoPqSluK3uwVx5vWc8lJ1c6ZUzsd7XyFCzJJI5L5P/bHj3AMRhU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY5Mjc4NTI5NTExMSwKICAicHJvZmlsZUlkIiA6ICIxYmY4ZjBiZDRkZjc0Njg1ODQwNjU2NDc2ZGU0NmNmMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJDcnV6YWRhMjIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTZmZjgxNThmMjE4Zjc2ODMyNjI0NDNkYjVhZDQzOGQxOWQ5YmJjNWQ0NWQ2YzQ1Y2U1NDNjOGE0NzNhYWRmZiIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Reaper\",7:\"§6Mask§7 and §6 Reaper Mask§7.\",8:\"\",9:\"§aThis skin is animated!\",10:\"\",11:\"§d§lMYTHIC COSMETIC\"],Name:\"§dOni Reaper Mask Skin\"}}",
     "damage": 3,
     "lore": [
       "§8Combinable in Anvil",
@@ -220663,7 +220655,7 @@
       "§7enchant book using the anvil.",
       "",
       "§7This skin can be applied to §6Reaper",
-      "§6Mask§7.",
+      "§6Mask§7 and §6 Reaper Mask§7.",
       "",
       "§aThis skin is animated!",
       "",
@@ -220672,7 +220664,7 @@
     "internalname": "REAPER_ONI_MASK",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+g9791477",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Oni_Reaper_Mask_Skin"
@@ -237585,7 +237577,7 @@
   "SENTINEL_WARDEN": {
     "itemid": "minecraft:skull",
     "displayname": "§4Sentinel Warden Skin",
-    "nbttag": "{ExtraAttributes:{id:\"SENTINEL_WARDEN\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7e052ea3-136f-3668-9feb-4317c2cf5991\",Properties:{textures:[0:{Name:\"textures\",Signature:\"eWFmBvFA+C7MqvopNhVluUu1UiICzyWkrUhF3fql/vTcKWL/sCGU+G0Vl+892Z7UPm15eMzRJfXgtUUCgNDrVjSj2RIdlD+hOXci+i0JW3iMwGxe54ZKXxWKLwrE27B2/JrNCddqhWzgu8/M328q9obB7po+DSWoXBErAbrFsZnb8yiUb6kW8UpcAyI2N5wp4OJvnNb4/M1y9xyOGebEis5O5NVIlegnW8LMDF07KLkqBUKDmNbR/1bBDwokZbmSEQwVu1GO4W6OtgYAd9l4z6b0j7Y4Vp/vyVhsniukkd/CbXjaKNE8OO6zfYA8kxuuUlxxHJMGJEyOs7ZkSgmUKBgnR6zMYgJjLZnxN83QjlDZl3PeW9J2touLF6P2mKbiYWWh4w0UcpYGGiQZvBAwHoruXWbR+xLa/mosbSe+5YzF2hyoZa/l1XiSCAU2zeeSNarSdOy2fY5kCAH1Z0t6U4M4c6i1jPHzLLKfPFNtOlnehPrrVp4yEGcIcA4vwaNgbJD3uNBTzmnsTfDfvURC1KEldkBZWSkQMTaJff1SirsDhPJ+FEwrPeo631JXOQ1D1B9cb3LP1XyUuCdWUweJ0YpZS5SKQEU7ePBzYuKPChLepAXM/0rpzOkh4RBmIfWgyU0SDFbPUqDhMFpfQ7KV641mz65HCV1uITrJ+qM55HU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY5NzYyNzM1MDg1NSwKICAicHJvZmlsZUlkIiA6ICIxMzEzZGFmMDc2OGQ0YmQ5Yjc1ODJkMGI1NWUwZGQxNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJMZW50aWNjaGllIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U5YzU4OGE4YjYyYWZmZDc0NjQzZTBkNjY0MWJkYTNhMDc4NGEzMDRjNTc5YzA2N2ZhNDk1ZTJjNDNlYzk0NjIiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Warden\",7:\"§6Helmet§7.\",8:\"\",9:\"§aFeatures!\",10:\"§8▶ §7This skin is swappable between 8\",11:\"§7variants, unlocked from §4Revenant\",12:\"§4Horror §7Slayer XP!\",13:\"§8▶ §7Modifies the look of your\",14:\"§4Revenant Horror §7Boss.\",15:\"\",16:\"§4§lULTIMATE COSMETIC\"],Name:\"§4Sentinel Warden Skin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SENTINEL_WARDEN\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7e052ea3-136f-3668-9feb-4317c2cf5991\",Properties:{textures:[0:{Name:\"textures\",Signature:\"eWFmBvFA+C7MqvopNhVluUu1UiICzyWkrUhF3fql/vTcKWL/sCGU+G0Vl+892Z7UPm15eMzRJfXgtUUCgNDrVjSj2RIdlD+hOXci+i0JW3iMwGxe54ZKXxWKLwrE27B2/JrNCddqhWzgu8/M328q9obB7po+DSWoXBErAbrFsZnb8yiUb6kW8UpcAyI2N5wp4OJvnNb4/M1y9xyOGebEis5O5NVIlegnW8LMDF07KLkqBUKDmNbR/1bBDwokZbmSEQwVu1GO4W6OtgYAd9l4z6b0j7Y4Vp/vyVhsniukkd/CbXjaKNE8OO6zfYA8kxuuUlxxHJMGJEyOs7ZkSgmUKBgnR6zMYgJjLZnxN83QjlDZl3PeW9J2touLF6P2mKbiYWWh4w0UcpYGGiQZvBAwHoruXWbR+xLa/mosbSe+5YzF2hyoZa/l1XiSCAU2zeeSNarSdOy2fY5kCAH1Z0t6U4M4c6i1jPHzLLKfPFNtOlnehPrrVp4yEGcIcA4vwaNgbJD3uNBTzmnsTfDfvURC1KEldkBZWSkQMTaJff1SirsDhPJ+FEwrPeo631JXOQ1D1B9cb3LP1XyUuCdWUweJ0YpZS5SKQEU7ePBzYuKPChLepAXM/0rpzOkh4RBmIfWgyU0SDFbPUqDhMFpfQ7KV641mz65HCV1uITrJ+qM55HU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY5NzYyNzM1MDg1NSwKICAicHJvZmlsZUlkIiA6ICIxMzEzZGFmMDc2OGQ0YmQ5Yjc1ODJkMGI1NWUwZGQxNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJMZW50aWNjaGllIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U5YzU4OGE4YjYyYWZmZDc0NjQzZTBkNjY0MWJkYTNhMDc4NGEzMDRjNTc5YzA2N2ZhNDk1ZTJjNDNlYzk0NjIiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Warden\",7:\"§6Helmet§7 and §6 Warden Helmet§7.\",8:\"\",9:\"§aFeatures!\",10:\"§8▶ §7This skin is swappable between 8\",11:\"§7variants, unlocked from §4Revenant\",12:\"§4Horror §7Slayer XP!\",13:\"§8▶ §7Modifies the look of your\",14:\"§4Revenant Horror §7Boss.\",15:\"\",16:\"§4§lULTIMATE COSMETIC\"],Name:\"§4Sentinel Warden Skin\"}}",
     "damage": 3,
     "lore": [
       "§8Combinable in Anvil",
@@ -237595,7 +237587,7 @@
       "§7enchant book using the anvil.",
       "",
       "§7This skin can be applied to §6Warden",
-      "§6Helmet§7.",
+      "§6Helmet§7 and §6 Warden Helmet§7.",
       "",
       "§aFeatures!",
       "§8▶ §7This skin is swappable between 8",
@@ -237609,7 +237601,7 @@
     "internalname": "SENTINEL_WARDEN",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.7.1-dev+mc1.21.5+g19c6b28",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Sentinel_Warden_Skin"
@@ -283010,7 +283002,7 @@
   "TITANIUM_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Belt",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE BELT\"],Name:\"§9Titanium Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE BELT\"],Name:\"§9Titanium Belt\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -283021,8 +283013,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -283033,7 +283025,7 @@
     "internalname": "TITANIUM_BELT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Belt"
@@ -283055,7 +283047,7 @@
   "TITANIUM_CLOAK": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Cloak",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_cloak\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE CLOAK\"],Name:\"§9Titanium Cloak\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_cloak\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE CLOAK\"],Name:\"§9Titanium Cloak\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -283066,8 +283058,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -283078,7 +283070,7 @@
     "internalname": "TITANIUM_CLOAK",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Cloak"
@@ -283412,7 +283404,7 @@
   "TITANIUM_GAUNTLET": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Gauntlet",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE GLOVES\"],Name:\"§9Titanium Gauntlet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE GLOVES\"],Name:\"§9Titanium Gauntlet\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -283423,8 +283415,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -283435,7 +283427,7 @@
     "internalname": "TITANIUM_GAUNTLET",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Gauntlet"
@@ -283502,7 +283494,7 @@
   "TITANIUM_NECKLACE": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Necklace",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_necklace\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE NECKLACE\"],Name:\"§9Titanium Necklace\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_necklace\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE NECKLACE\"],Name:\"§9Titanium Necklace\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -283513,8 +283505,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -283525,7 +283517,7 @@
     "internalname": "TITANIUM_NECKLACE",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Necklace"
@@ -287194,7 +287186,7 @@
   "TRUE_WARDEN": {
     "itemid": "minecraft:skull",
     "displayname": "§dTrue Warden Skin",
-    "nbttag": "{ExtraAttributes:{id:\"TRUE_WARDEN\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"11bc9124-7c0b-3fff-aaa0-4502a328aa7a\",Properties:{textures:[0:{Name:\"textures\",Signature:\"pE4OiSsiOGv/CfwXUcr0wLY5NLaf/RlhIk//tpq5qDC6W/j5o+LCvyVvyQ/2kvphyIR32Ve6egoFmzXVxzb5YptqihveJZlQZDYC0Fo8xgAl0hadSN3NhAqFlGUzb/DBcLS0oTd74NCY0+DH4sEimIZcS6cvWjCc+cXNNf5Y3WPj0n793Z2dRoWbxheMIRsBzxEJSSKDmQNiB/2YuuwEh6DMeiu4/nz80r5uzWBhuVFg2Nq+sPmAE5sl0bLFt9fRsISkzrK1Kst9LgNkHZU7Ail3NvK1nS1Qu3ns6bfdqWA3svJSjMLQ/J2bZxuXKvvAB03q1Xk+KD+spt6xMywpdaBvyaVTO9GckiYGQ5427oOM1OuaQo0qCyZT2mfXf84WLPY4CzFP/E2VMeqqRXdd1h4pP/bdJmgKzfr72kR3bmwI3q0s4XUgk1T/Q7XUhNtcVS9xnQTQlTdksuW12dhuNvSYtnkWdvQVxXL0ZoN/H8Igmils9Wg0gUsrerXFW2yZ33CblrwefSKh88/NWehIz7P73jIYumk6FdBpSWRdgIYeE3b0+sUJsn4vAVTwyEFGo8bG3KQMBMWNe7J9otXOijLm+3xBU/uo3towuKyDtvQkaA5bOf1wQ0qlYRzXiJJ4R3zoRQT9P4r+Qx6LF/SWMobhndPF/RNJdK0u3nPhZL8=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY0NjM0MjA2MDY1MCwKICAicHJvZmlsZUlkIiA6ICI0NGNlMmMwZTFjNTM0ZDhmYmExNmNkNDhlYjkyYTUxZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ4WGlyYW56dThYeCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xY2FmZTg0OGZkNzU1ZDk5OGEwNmE1ODMyMTkxMjI0NGNmNzZlZWYxY2U3OGE1MTIyOGZkZDEwMjBhYjczYTY4IgogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Warden\",7:\"§6Helmet§7.\",8:\"\",9:\"§aThis skin is animated!\",10:\"\",11:\"§d§lMYTHIC COSMETIC\"],Name:\"§dTrue Warden Skin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TRUE_WARDEN\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"11bc9124-7c0b-3fff-aaa0-4502a328aa7a\",Properties:{textures:[0:{Name:\"textures\",Signature:\"pE4OiSsiOGv/CfwXUcr0wLY5NLaf/RlhIk//tpq5qDC6W/j5o+LCvyVvyQ/2kvphyIR32Ve6egoFmzXVxzb5YptqihveJZlQZDYC0Fo8xgAl0hadSN3NhAqFlGUzb/DBcLS0oTd74NCY0+DH4sEimIZcS6cvWjCc+cXNNf5Y3WPj0n793Z2dRoWbxheMIRsBzxEJSSKDmQNiB/2YuuwEh6DMeiu4/nz80r5uzWBhuVFg2Nq+sPmAE5sl0bLFt9fRsISkzrK1Kst9LgNkHZU7Ail3NvK1nS1Qu3ns6bfdqWA3svJSjMLQ/J2bZxuXKvvAB03q1Xk+KD+spt6xMywpdaBvyaVTO9GckiYGQ5427oOM1OuaQo0qCyZT2mfXf84WLPY4CzFP/E2VMeqqRXdd1h4pP/bdJmgKzfr72kR3bmwI3q0s4XUgk1T/Q7XUhNtcVS9xnQTQlTdksuW12dhuNvSYtnkWdvQVxXL0ZoN/H8Igmils9Wg0gUsrerXFW2yZ33CblrwefSKh88/NWehIz7P73jIYumk6FdBpSWRdgIYeE3b0+sUJsn4vAVTwyEFGo8bG3KQMBMWNe7J9otXOijLm+3xBU/uo3towuKyDtvQkaA5bOf1wQ0qlYRzXiJJ4R3zoRQT9P4r+Qx6LF/SWMobhndPF/RNJdK0u3nPhZL8=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY0NjM0MjA2MDY1MCwKICAicHJvZmlsZUlkIiA6ICI0NGNlMmMwZTFjNTM0ZDhmYmExNmNkNDhlYjkyYTUxZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ4WGlyYW56dThYeCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xY2FmZTg0OGZkNzU1ZDk5OGEwNmE1ODMyMTkxMjI0NGNmNzZlZWYxY2U3OGE1MTIyOGZkZDEwMjBhYjczYTY4IgogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Warden\",7:\"§6Helmet§7 and §6 Warden Helmet§7.\",8:\"\",9:\"§aThis skin is animated!\",10:\"\",11:\"§d§lMYTHIC COSMETIC\"],Name:\"§dTrue Warden Skin\"}}",
     "damage": 3,
     "lore": [
       "§8Combinable in Anvil",
@@ -287204,7 +287196,7 @@
       "§7enchant book using the anvil.",
       "",
       "§7This skin can be applied to §6Warden",
-      "§6Helmet§7.",
+      "§6Helmet§7 and §6 Warden Helmet§7.",
       "",
       "§aThis skin is animated!",
       "",
@@ -287213,7 +287205,7 @@
     "internalname": "TRUE_WARDEN",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+g9791477",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/True_Warden_Skin"
@@ -302568,7 +302560,7 @@
   "WARDEN_SPARTAN": {
     "itemid": "minecraft:skull",
     "displayname": "§4Spartan Warden Helmet Skin",
-    "nbttag": "{ExtraAttributes:{id:\"WARDEN_SPARTAN\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"21ce2dbd-464a-35e7-a41f-e0b6fa836414\",Properties:{textures:[0:{Name:\"textures\",Signature:\"uTPPuEWBCqCm9dTT3/RYd3n1VQB/OlIb3egPujUOs2JeZBWoU+6SfCyjxZ1g4j5xNIcMn0zRN0nWtxUdJ6XVbyyBjT6az/eP8CQVpvbW0J8XN7t1I0jdre3NP6fJ/oZr0X9m4OO3ZObNvQ1qjkzGS6hcWcH79iXH++pgFl0Zw0hNc4SKYDsc+YmtDScndWJ4rF7eDGZZ964fj+Uoa2KYkYDqANsJgfLD2BzznsAnjGL8M7RBpAW+oYb1luAUzQnnxAnweZ4NryuEqAuBb8WHdQshqk1l5hCwQpMkR2hCQUKSi4Pcr7vhgPYCWODXqQqexaT/YJhZkeVkRLYqCFX1AhkK3xqDgZ79o42d4ZtSII5SI78b8UXSlJTIDvw9eGFr54Wbcj1I30J/oztK1NlpnS3PlnDtlV1N6e/8XD1SiIPVgOJLHuZGBhAPGB85OUvV8J/kTG8xiN3adfofT35YUTh49eW8CioD5+IZpQZ7nT/mtt+NJQmsRYGuhnFlj5qXnzi/QfvqwZwdSSUp2CzLuPJv09gKLhTj7PLbE9ioJjSd07whuJKa0WSASQx6lOC5/AbvlWsT7gB9QmGssddUeKhTnoqSrgtSFjjaORTcmw1Wpkj4Rw1I+3UtwOxUZ+YQlBTp/f0nq+FtsuW2HOjD7LdQ71AHdsCxFFO65bMkjTw=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MTA5Mjg4NDYyOSwKICAicHJvZmlsZUlkIiA6ICJhODEzMzJmNjA5MmE0NDQ1Yjk1YzVhZGFjNDA2OTQzYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTbmFwcHliM2FzdCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hMjU2OTM2ZTdkMzc5ZmI0OWJkZjEzNGRiNzlkNzcwZGQ1YjRiNTVkOTUxOWYyNGIzYTQ2YzUyNGYzNjY0NDViIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Warden\",7:\"§6Helmet§7.\",8:\"\",9:\"§aFeatures!\",10:\"§8▶ §7This skin is swappable between\",11:\"§a320 §7Spartan variants.\",12:\"§8▶ §7Keeps track of §fdistance walked\",13:\"§7while wearing this skin.\",14:\"\",15:\"§4§lULTIMATE COSMETIC\"],Name:\"§4Spartan Warden Helmet Skin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"WARDEN_SPARTAN\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"21ce2dbd-464a-35e7-a41f-e0b6fa836414\",Properties:{textures:[0:{Name:\"textures\",Signature:\"uTPPuEWBCqCm9dTT3/RYd3n1VQB/OlIb3egPujUOs2JeZBWoU+6SfCyjxZ1g4j5xNIcMn0zRN0nWtxUdJ6XVbyyBjT6az/eP8CQVpvbW0J8XN7t1I0jdre3NP6fJ/oZr0X9m4OO3ZObNvQ1qjkzGS6hcWcH79iXH++pgFl0Zw0hNc4SKYDsc+YmtDScndWJ4rF7eDGZZ964fj+Uoa2KYkYDqANsJgfLD2BzznsAnjGL8M7RBpAW+oYb1luAUzQnnxAnweZ4NryuEqAuBb8WHdQshqk1l5hCwQpMkR2hCQUKSi4Pcr7vhgPYCWODXqQqexaT/YJhZkeVkRLYqCFX1AhkK3xqDgZ79o42d4ZtSII5SI78b8UXSlJTIDvw9eGFr54Wbcj1I30J/oztK1NlpnS3PlnDtlV1N6e/8XD1SiIPVgOJLHuZGBhAPGB85OUvV8J/kTG8xiN3adfofT35YUTh49eW8CioD5+IZpQZ7nT/mtt+NJQmsRYGuhnFlj5qXnzi/QfvqwZwdSSUp2CzLuPJv09gKLhTj7PLbE9ioJjSd07whuJKa0WSASQx6lOC5/AbvlWsT7gB9QmGssddUeKhTnoqSrgtSFjjaORTcmw1Wpkj4Rw1I+3UtwOxUZ+YQlBTp/f0nq+FtsuW2HOjD7LdQ71AHdsCxFFO65bMkjTw=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MTA5Mjg4NDYyOSwKICAicHJvZmlsZUlkIiA6ICJhODEzMzJmNjA5MmE0NDQ1Yjk1YzVhZGFjNDA2OTQzYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTbmFwcHliM2FzdCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hMjU2OTM2ZTdkMzc5ZmI0OWJkZjEzNGRiNzlkNzcwZGQ1YjRiNTVkOTUxOWYyNGIzYTQ2YzUyNGYzNjY0NDViIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Warden\",7:\"§6Helmet§7 and §6 Warden Helmet§7.\",8:\"\",9:\"§aFeatures!\",10:\"§8▶ §7This skin is swappable between\",11:\"§a320 §7Spartan variants.\",12:\"§8▶ §7Keeps track of §fdistance walked\",13:\"§7while wearing this skin.\",14:\"\",15:\"§4§lULTIMATE COSMETIC\"],Name:\"§4Spartan Warden Helmet Skin\"}}",
     "damage": 3,
     "lore": [
       "§8Combinable in Anvil",
@@ -302578,7 +302570,7 @@
       "§7enchant book using the anvil.",
       "",
       "§7This skin can be applied to §6Warden",
-      "§6Helmet§7.",
+      "§6Helmet§7 and §6 Warden Helmet§7.",
       "",
       "§aFeatures!",
       "§8▶ §7This skin is swappable between",
@@ -302591,7 +302583,7 @@
     "internalname": "WARDEN_SPARTAN",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc1.21.11+g6ee9ec8a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Spartan_Warden_Helmet_Skin"

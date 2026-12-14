@@ -1691,7 +1691,7 @@
   "AMETHYST_GAUNTLET": {
     "itemid": "minecraft:paper",
     "displayname": "§5Amethyst Gauntlet",
-    "nbttag": "{ExtraAttributes:{id:\"AMETHYST_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/amethyst_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §5Amethyst§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC GLOVES\"],Name:\"§5Amethyst Gauntlet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"AMETHYST_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/amethyst_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §5Amethyst§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the  §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC GLOVES\"],Name:\"§5Amethyst Gauntlet\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -1702,7 +1702,7 @@
       "",
       "§6Full Set Bonus: Gemstone Gatherer §7(0/4)",
       "§7Grants §6+25 Mining Fortune §7while in",
-      "§7the §5Crystal Hollows§7.",
+      "§7the  §5Crystal Hollows§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -1713,7 +1713,7 @@
     "internalname": "AMETHYST_GAUNTLET",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 5",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Amethyst_Gauntlet"
@@ -34399,7 +34399,7 @@
     "internalname": "FISHING_ROD",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [],
     "vanilla": true,
@@ -49928,7 +49928,7 @@
   "JADE_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§5Jade Belt",
-    "nbttag": "{ExtraAttributes:{id:\"JADE_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/jade_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §aJade§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC BELT\"],Name:\"§5Jade Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"JADE_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/jade_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §aJade§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the  §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC BELT\"],Name:\"§5Jade Belt\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -49939,7 +49939,7 @@
       "",
       "§6Full Set Bonus: Gemstone Gatherer §7(0/4)",
       "§7Grants §6+25 Mining Fortune §7while in",
-      "§7the §5Crystal Hollows§7.",
+      "§7the  §5Crystal Hollows§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -49950,7 +49950,7 @@
     "internalname": "JADE_BELT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 5",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Jade_Belt"
@@ -56129,22 +56129,27 @@
     "internalname": "MAGMA_LORD_BOOTS",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Boots"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "",
-      "C2": "",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "",
+        "C2": "",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_BOOTS"
+      }
+    ]
   },
   "MAGMA_LORD_CHESTPLATE": {
     "itemid": "minecraft:leather_chestplate",
@@ -56179,22 +56184,27 @@
     "internalname": "MAGMA_LORD_CHESTPLATE",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Chestplate"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "MAGMA_LORD_FRAGMENT:1",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "MAGMA_LORD_FRAGMENT:1",
-      "C2": "MAGMA_LORD_FRAGMENT:1",
-      "C3": "MAGMA_LORD_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "MAGMA_LORD_FRAGMENT:1",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "MAGMA_LORD_FRAGMENT:1",
+        "C2": "MAGMA_LORD_FRAGMENT:1",
+        "C3": "MAGMA_LORD_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_CHESTPLATE"
+      }
+    ]
   },
   "MAGMA_LORD_GAUNTLET": {
     "itemid": "minecraft:paper",
@@ -56229,22 +56239,27 @@
     "internalname": "MAGMA_LORD_GAUNTLET",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Necklace"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "MAGMA_LORD_FRAGMENT:1",
-      "A3": "",
-      "B1": "",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "MAGMA_LORD_FRAGMENT:1",
-      "C2": "MAGMA_LORD_FRAGMENT:1",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "",
+        "C2": "MAGMA_LORD_FRAGMENT:1",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_GAUNTLET"
+      }
+    ]
   },
   "MAGMA_LORD_HELMET": {
     "itemid": "minecraft:skull",
@@ -56279,22 +56294,27 @@
     "internalname": "MAGMA_LORD_HELMET",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Helmet"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "MAGMA_LORD_FRAGMENT:1",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "",
-      "C2": "",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "MAGMA_LORD_FRAGMENT:1",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "",
+        "C2": "",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_HELMET"
+      }
+    ]
   },
   "MAGMA_LORD_LEGGINGS": {
     "itemid": "minecraft:leather_leggings",
@@ -56329,22 +56349,27 @@
     "internalname": "MAGMA_LORD_LEGGINGS",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Leggings"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "MAGMA_LORD_FRAGMENT:1",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "MAGMA_LORD_FRAGMENT:1",
-      "C2": "",
-      "C3": "MAGMA_LORD_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "MAGMA_LORD_FRAGMENT:1",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "MAGMA_LORD_FRAGMENT:1",
+        "C2": "",
+        "C3": "MAGMA_LORD_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_LEGGINGS"
+      }
+    ]
   },
   "MAGMA_NECKLACE": {
     "itemid": "minecraft:paper",
@@ -59473,7 +59498,7 @@
     "internalname": "MINNOW_BAIT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: Raw Cod II",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Basic_Bait"
@@ -70127,10 +70152,10 @@
   "PORTABLE_CAMPFIRE": {
     "itemid": "minecraft:furnace",
     "displayname": "§9Portable Campfire",
-    "nbttag": "{ExtraAttributes:{id:\"PORTABLE_CAMPFIRE\"},HideFlags:254,ItemModel:\"minecraft:furnace\",display:{Lore:[0:\"§7Can be placed down in the §bGlacite\",1:\"§bTunnels§7.\",2:\"\",3:\"§7Interacting with a campfire belonging\",4:\"§7to you or another player will reduce\",5:\"§7your §b❄ Cold §7by §a50§7.\",6:\"\",7:\"§7Each campfire can only be\",8:\"§7interacted with once, and you can\",9:\"§7only place one campfire every §a5\",10:\"§aminutes§7.\",11:\"\",12:\"§cConsumed on use!\",13:\"\",14:\"§9§lRARE\"],Name:\"§9Portable Campfire\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"PORTABLE_CAMPFIRE\"},HideFlags:254,ItemModel:\"minecraft:furnace\",display:{Lore:[0:\"§7Can be placed down in the  §bGlacite\",1:\"§bTunnels§7.\",2:\"\",3:\"§7Interacting with a campfire belonging\",4:\"§7to you or another player will reduce\",5:\"§7your §b❄ Cold §7by §a50§7.\",6:\"\",7:\"§7Each campfire can only be\",8:\"§7interacted with once, and you can\",9:\"§7only place one campfire every §a5\",10:\"§aminutes§7.\",11:\"\",12:\"§cConsumed on use!\",13:\"\",14:\"§9§lRARE\"],Name:\"§9Portable Campfire\"}}",
     "damage": 0,
     "lore": [
-      "§7Can be placed down in the §bGlacite",
+      "§7Can be placed down in the  §bGlacite",
       "§bTunnels§7.",
       "",
       "§7Interacting with a campfire belonging",
@@ -70149,7 +70174,7 @@
     "internalname": "PORTABLE_CAMPFIRE",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 8",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+gb028db5",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Portable_Campfire"
@@ -100513,7 +100538,7 @@
   "TITANIUM_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Belt",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE BELT\"],Name:\"§9Titanium Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE BELT\"],Name:\"§9Titanium Belt\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -100524,8 +100549,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -100536,7 +100561,7 @@
     "internalname": "TITANIUM_BELT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Belt"
@@ -100558,7 +100583,7 @@
   "TITANIUM_CLOAK": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Cloak",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_cloak\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE CLOAK\"],Name:\"§9Titanium Cloak\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_cloak\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE CLOAK\"],Name:\"§9Titanium Cloak\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -100569,8 +100594,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -100581,7 +100606,7 @@
     "internalname": "TITANIUM_CLOAK",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Cloak"
@@ -100915,7 +100940,7 @@
   "TITANIUM_GAUNTLET": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Gauntlet",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE GLOVES\"],Name:\"§9Titanium Gauntlet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE GLOVES\"],Name:\"§9Titanium Gauntlet\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -100926,8 +100951,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -100938,7 +100963,7 @@
     "internalname": "TITANIUM_GAUNTLET",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Gauntlet"
@@ -101005,7 +101030,7 @@
   "TITANIUM_NECKLACE": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Necklace",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_necklace\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE NECKLACE\"],Name:\"§9Titanium Necklace\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_necklace\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE NECKLACE\"],Name:\"§9Titanium Necklace\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -101016,8 +101041,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -101028,7 +101053,7 @@
     "internalname": "TITANIUM_NECKLACE",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Necklace"
