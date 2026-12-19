@@ -118628,11 +118628,11 @@
             "chance": "5%"
           },
           {
-            "id": "CARROT",
+            "id": "CARROT_ITEM",
             "chance": "2.5%"
           },
           {
-            "id": "POTATO",
+            "id": "POTATO_ITEM",
             "chance": "2.5%"
           }
         ]
@@ -315010,11 +315010,11 @@
             "chance": "5%"
           },
           {
-            "id": "CARROT",
+            "id": "CARROT_ITEM",
             "chance": "2.5%"
           },
           {
-            "id": "POTATO",
+            "id": "POTATO_ITEM",
             "chance": "2.5%"
           }
         ]
@@ -315494,11 +315494,11 @@
             "chance": "5%"
           },
           {
-            "id": "CARROT",
+            "id": "CARROT_ITEM",
             "chance": "2.5%"
           },
           {
-            "id": "POTATO",
+            "id": "POTATO_ITEM",
             "chance": "2.5%"
           }
         ]
