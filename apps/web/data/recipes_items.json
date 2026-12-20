@@ -9140,7 +9140,8 @@
         "C3": "DESIGNER_COFFEE_BEANS:8",
         "type": "crafting",
         "count": 1,
-        "overrideOutputId": "BUG_BLENDER;1"
+        "overrideOutputId": "BUG_BLENDER;1",
+        "overrideRecipeId": "BUG_BLENDER"
       }
     ]
   },
@@ -51360,7 +51361,7 @@
   "LAPIS_ARMOR_BOOTS": {
     "itemid": "minecraft:leather_boots",
     "displayname": "§aLapis Boots",
-    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_BOOTS\"},HideFlags:254,ItemModel:\"minecraft:leather_boots\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+20\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§a§lUNCOMMON BOOTS\"],Name:\"§aLapis Boots\",color:255}}",
+    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_BOOTS\"},HideFlags:254,ItemModel:\"minecraft:leather_boots\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+20\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§4❣ §cRequires §aMining Skill 5§c.\",9:\"§a§lUNCOMMON BOOTS\"],Name:\"§aLapis Boots\",color:255}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+20",
@@ -51371,12 +51372,13 @@
       "§7Earn §a+50% XP Orbs §7from mining.",
       "",
       "§8This item can be reforged!",
+      "§4❣ §cRequires §aMining Skill 5§c.",
       "§a§lUNCOMMON BOOTS"
     ],
     "internalname": "LAPIS_ARMOR_BOOTS",
     "clickcommand": "",
     "crafttext": "Requires: Lapis Lazuli III",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lapis_Boots"
@@ -51401,7 +51403,7 @@
   "LAPIS_ARMOR_CHESTPLATE": {
     "itemid": "minecraft:leather_chestplate",
     "displayname": "§aLapis Chestplate",
-    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_CHESTPLATE\"},HideFlags:254,ItemModel:\"minecraft:leather_chestplate\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+40\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§a§lUNCOMMON CHESTPLATE\"],Name:\"§aLapis Chestplate\",color:255}}",
+    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_CHESTPLATE\"},HideFlags:254,ItemModel:\"minecraft:leather_chestplate\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+40\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§4❣ §cRequires §aMining Skill 5§c.\",9:\"§a§lUNCOMMON CHESTPLATE\"],Name:\"§aLapis Chestplate\",color:255}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+40",
@@ -51412,12 +51414,13 @@
       "§7Earn §a+50% XP Orbs §7from mining.",
       "",
       "§8This item can be reforged!",
+      "§4❣ §cRequires §aMining Skill 5§c.",
       "§a§lUNCOMMON CHESTPLATE"
     ],
     "internalname": "LAPIS_ARMOR_CHESTPLATE",
     "clickcommand": "",
     "crafttext": "Requires: Lapis Lazuli III",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Chestplate"
@@ -51442,7 +51445,7 @@
   "LAPIS_ARMOR_HELMET": {
     "itemid": "minecraft:sea_lantern",
     "displayname": "§aLapis Helmet",
-    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_HELMET\"},HideFlags:254,ItemModel:\"minecraft:sea_lantern\",display:{Lore:[0:\"§7Defense: §a+25\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§a§lUNCOMMON HELMET\"],Name:\"§aLapis Helmet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_HELMET\"},HideFlags:254,ItemModel:\"minecraft:sea_lantern\",display:{Lore:[0:\"§7Defense: §a+25\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§4❣ §cRequires §aMining Skill 5§c.\",9:\"§a§lUNCOMMON HELMET\"],Name:\"§aLapis Helmet\"}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+25",
@@ -51453,12 +51456,13 @@
       "§7Earn §a+50% XP Orbs §7from mining.",
       "",
       "§8This item can be reforged!",
+      "§4❣ §cRequires §aMining Skill 5§c.",
       "§a§lUNCOMMON HELMET"
     ],
     "internalname": "LAPIS_ARMOR_HELMET",
     "clickcommand": "",
     "crafttext": "Requires: Lapis Lazuli III",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Helmet"
@@ -51483,7 +51487,7 @@
   "LAPIS_ARMOR_LEGGINGS": {
     "itemid": "minecraft:leather_leggings",
     "displayname": "§aLapis Leggings",
-    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:leather_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+35\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§a§lUNCOMMON LEGGINGS\"],Name:\"§aLapis Leggings\",color:255}}",
+    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:leather_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+35\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§4❣ §cRequires §aMining Skill 5§c.\",9:\"§a§lUNCOMMON LEGGINGS\"],Name:\"§aLapis Leggings\",color:255}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+35",
@@ -51494,12 +51498,13 @@
       "§7Earn §a+50% XP Orbs §7from mining.",
       "",
       "§8This item can be reforged!",
+      "§4❣ §cRequires §aMining Skill 5§c.",
       "§a§lUNCOMMON LEGGINGS"
     ],
     "internalname": "LAPIS_ARMOR_LEGGINGS",
     "clickcommand": "",
     "crafttext": "Requires: Lapis Lazuli III",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Leggings"
@@ -60963,7 +60968,8 @@
         "C3": "ENCHANTED_MYCELIUM:1",
         "type": "crafting",
         "count": 1,
-        "overrideOutputId": "MOOSHROOM_COW;0"
+        "overrideOutputId": "MOOSHROOM_COW;0",
+        "overrideRecipeId": "MUSHROOM_COW"
       }
     ]
   },
@@ -94669,6 +94675,54 @@
       "C3": "COVEN_SEAL:3"
     }
   },
+  "STEALTH;1": {
+    "itemid": "minecraft:enchanted_book",
+    "displayname": "§fEnchanted Book",
+    "nbttag": "{ExtraAttributes:{enchantments:{stealth:1},id:\"STEALTH;1\"},HideFlags:254,ItemModel:\"minecraft:enchanted_book\",display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§9Stealth I\",3:\"§e Timid §7mobs have a §a10% §7chance to\",4:\"§7remain still instead of fleeing.\",5:\"\",6:\"§6Sources:\",7:\" §7- Chillblade and Chillshot (§aI§7)\",8:\" §7- Bazaar (§aI-V§7)\",9:\" §7- Distant Echo (§aVI§7)\",10:\"\",11:\"§6Applied To:\",12:\" §7- §fBoots\",13:\"\",14:\"§f§lCOMMON\"],Name:\"§fEnchanted Book\"}}",
+    "damage": 0,
+    "lore": [
+      "§8Combinable in Anvil",
+      "",
+      "§9Stealth I",
+      "§e Timid §7mobs have a §a10% §7chance to",
+      "§7remain still instead of fleeing.",
+      "",
+      "§6Sources:",
+      " §7- Chillblade and Chillshot (§aI§7)",
+      " §7- Bazaar (§aI-V§7)",
+      " §7- Distant Echo (§aVI§7)",
+      "",
+      "§6Applied To:",
+      " §7- §fBoots",
+      "",
+      "§f§lCOMMON"
+    ],
+    "internalname": "STEALTH;1",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament nogitversion+mc26.2",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Stealth"
+    ],
+    "recipes": [
+      {
+        "A1": "",
+        "A2": "",
+        "A3": "",
+        "B1": "",
+        "B2": "PAPER:1",
+        "B3": "PAPER:1",
+        "C1": "",
+        "C2": "PAPER:1",
+        "C3": "MANGCORE:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STEALTH;1",
+        "overrideRecipeId": "ENCHANTED_BOOK_STEALTH"
+      }
+    ]
+  },
   "STEP-1": {
     "itemid": "minecraft:stone_slab",
     "displayname": "§fSandstone Slab",
@@ -101225,7 +101279,7 @@
   "TITAN_LINE": {
     "itemid": "minecraft:paper",
     "displayname": "§6Titan Line",
-    "nbttag": "{ExtraAttributes:{id:\"TITAN_LINE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/rod_part/line/titan_line\",display:{Lore:[0:\"§7Grants §9+2 Double Hook Chance§7.\",1:\"\",2:\"§7Talk to §2Roddy §7in the  §2Backwater\",3:\"§2Bayou §7to apply this §9Line §7to a Fishing\",4:\"§7Rod.\",5:\"\",6:\"§6§lLEGENDARY ROD PART\"],Name:\"§6Titan Line\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITAN_LINE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/rod_part/line/titan_line\",display:{Lore:[0:\"§7Grants §9+2 Double Hook Chance§7.\",1:\"\",2:\"§7Talk to §2Roddy §7in the  §2Backwater\",3:\"§2Bayou §7to apply this §9Line §7to a Fishing\",4:\"§7Rod.\",5:\"\",6:\"§4❣ §cRequires §aFishing Skill 30§c.\",7:\"§6§lLEGENDARY ROD PART\"],Name:\"§6Titan Line\"}}",
     "damage": 0,
     "lore": [
       "§7Grants §9+2 Double Hook Chance§7.",
@@ -101234,12 +101288,13 @@
       "§2Bayou §7to apply this §9Line §7to a Fishing",
       "§7Rod.",
       "",
+      "§4❣ §cRequires §aFishing Skill 30§c.",
       "§6§lLEGENDARY ROD PART"
     ],
     "internalname": "TITAN_LINE",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: Fishing XXXV",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titan_Line"
