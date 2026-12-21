@@ -17444,13 +17444,13 @@
   "ATTRIBUTE_SHARD_SPLENDOR;1": {
     "itemid": "minecraft:skull",
     "displayname": "§6Macaw Shard",
-    "nbttag": "{ExtraAttributes:{attributes:{splendor:1},id:\"ATTRIBUTE_SHARD_SPLENDOR;1\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"8f502d26-0fe9-36cf-98a4-f83842f0f701\",Properties:{textures:[0:{Name:\"textures\",Signature:\"IZrGfI8FiEJvSvNklLCq9wBfEnKb85uvPysEq3qiB5s8WT50h6EOkk0oiK06+Xeb/Yrs33kD5rNOO2YPFdYh1HDjOTSjw2pAcMXWbVaZqwm8SFzLJ5jJ34VcOl6/ugd+Hux8g64td8X4IGDzj25x8dXSEjIVYzqNqSlWoFQLJCUmHYwIYupbv51XF04BvIGpPK+6JCDOu2km7CUv93jdQwc9ZXMl08holarl5I7yC+dzlS5H8Jf3QHNwRtJ+gFMHxBl4HV4Q5PPWmJWmeDB4fC1CVOsxjV3oLOMu3wpERNQQmzH+IxZ5LtU5KNInIgFw1qoCoFgWKH8ZvWX0FSAi5WJBOhjTWMOTewy8dS28kw9bNuR1AgChIET29K20ZFVRq7BR4WsSLTj1IsWIIcHer/SvDk+W34w5q9DasldRXHkRs/eUS8VWuxAQdH+PwviL4cXT5l77vd8KR7ZP74WKF2Ogn6Jetrg5vnpjGuGl/jTYLCvunDlESFwYVcy7wZwKLt1GXQUUwA6iXM22ielPfXAirxP6vseDrq26u49yKd7aSY4oy7pyBrHqCSL503TI+OD5J6lK0WY74vaz24IU2u6l722c387ng/Yep3Enoo2S9orhj4amVSNgf9RyIVuASMx3+yeUGMBpvCQx+KtLNq/ndSYRxQedF4gL182+oYo=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MjgzMjk3Mzg2NCwKICAicHJvZmlsZUlkIiA6ICI1Y2YzMDFmZDdkM2I0MGI5YjliMjYyNDQxN2Y4ZDZkOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJIZXl6ZXluIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FkN2FjYmQ5Y2Q2ZmQ2ZWM3NWViZTJlN2MyYjQyZDRiYjBkZWRmOWZiYmQzYzZmNWEyYTkzM2RiMzg3MGUwZDMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§6Splendor I\",1:\"§7Grants a §6+2.5%§7 chance to get a\",2:\"§7bonus §5Rainbow Feather§7 when §ehunting\",3:\"§7a §6§lSPARKLING §a Critter§7 in the\",4:\"§2Critter Safari§7.\",5:\"\",6:\"§7You can Syphon this shard from\",7:\"§7your §aHunting Box§7.\",8:\"\",9:\"§eRight-click to send to Hunting Box!\",10:\"§eShift Right-click to move all!\",11:\"\",12:\"§4❣ §cRequires §aHunting Skill 20§c.\",13:\"§6§lLEGENDARY FOREST SHARD §8(ID L22)\"],Name:\"§6Macaw Shard\"}}",
+    "nbttag": "{ExtraAttributes:{attributes:{splendor:1},id:\"ATTRIBUTE_SHARD_SPLENDOR;1\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"8f502d26-0fe9-36cf-98a4-f83842f0f701\",Properties:{textures:[0:{Name:\"textures\",Signature:\"IZrGfI8FiEJvSvNklLCq9wBfEnKb85uvPysEq3qiB5s8WT50h6EOkk0oiK06+Xeb/Yrs33kD5rNOO2YPFdYh1HDjOTSjw2pAcMXWbVaZqwm8SFzLJ5jJ34VcOl6/ugd+Hux8g64td8X4IGDzj25x8dXSEjIVYzqNqSlWoFQLJCUmHYwIYupbv51XF04BvIGpPK+6JCDOu2km7CUv93jdQwc9ZXMl08holarl5I7yC+dzlS5H8Jf3QHNwRtJ+gFMHxBl4HV4Q5PPWmJWmeDB4fC1CVOsxjV3oLOMu3wpERNQQmzH+IxZ5LtU5KNInIgFw1qoCoFgWKH8ZvWX0FSAi5WJBOhjTWMOTewy8dS28kw9bNuR1AgChIET29K20ZFVRq7BR4WsSLTj1IsWIIcHer/SvDk+W34w5q9DasldRXHkRs/eUS8VWuxAQdH+PwviL4cXT5l77vd8KR7ZP74WKF2Ogn6Jetrg5vnpjGuGl/jTYLCvunDlESFwYVcy7wZwKLt1GXQUUwA6iXM22ielPfXAirxP6vseDrq26u49yKd7aSY4oy7pyBrHqCSL503TI+OD5J6lK0WY74vaz24IU2u6l722c387ng/Yep3Enoo2S9orhj4amVSNgf9RyIVuASMx3+yeUGMBpvCQx+KtLNq/ndSYRxQedF4gL182+oYo=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MjgzMjk3Mzg2NCwKICAicHJvZmlsZUlkIiA6ICI1Y2YzMDFmZDdkM2I0MGI5YjliMjYyNDQxN2Y4ZDZkOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJIZXl6ZXluIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FkN2FjYmQ5Y2Q2ZmQ2ZWM3NWViZTJlN2MyYjQyZDRiYjBkZWRmOWZiYmQzYzZmNWEyYTkzM2RiMzg3MGUwZDMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§6Splendor I\",1:\"§7Grants a §6+2.5%§7 chance to get a\",2:\"§7bonus §5Rainbow Feather§7 when §ehunting\",3:\"§7a §6§lSPARKLING §a Critter§7 in the \",4:\"§2Critter Safari§7.\",5:\"\",6:\"§7You can Syphon this shard from\",7:\"§7your §aHunting Box§7.\",8:\"\",9:\"§eRight-click to send to Hunting Box!\",10:\"§eShift Right-click to move all!\",11:\"\",12:\"§4❣ §cRequires §aHunting Skill 20§c.\",13:\"§6§lLEGENDARY FOREST SHARD §8(ID L22)\"],Name:\"§6Macaw Shard\"}}",
     "damage": 3,
     "lore": [
       "§6Splendor I",
       "§7Grants a §6+2.5%§7 chance to get a",
       "§7bonus §5Rainbow Feather§7 when §ehunting",
-      "§7a §6§lSPARKLING §a Critter§7 in the",
+      "§7a §6§lSPARKLING §a Critter§7 in the ",
       "§2Critter Safari§7.",
       "",
       "§7You can Syphon this shard from",
@@ -17465,7 +17465,7 @@
     "internalname": "ATTRIBUTE_SHARD_SPLENDOR;1",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Macaw_Shard"
@@ -20811,7 +20811,7 @@
   "BAG_OF_SEEDS": {
     "itemid": "minecraft:paper",
     "displayname": "§eBag of Seeds",
-    "nbttag": "{ExtraAttributes:{id:\"BAG_OF_SEEDS\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/quest/bag_of_seeds\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Can be placed in the §eBirdfeeder§7 to\",3:\"§7attract §eBirds§7.\",4:\"\",5:\"§8§oA small bag containing a large\",6:\"§8§oamount of birdseed.\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §2Critter\",10:\"§2Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§eBag of Seeds\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"BAG_OF_SEEDS\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/quest/bag_of_seeds\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Can be placed in the §eBirdfeeder§7 to\",3:\"§7attract §eBirds§7.\",4:\"\",5:\"§8§oA small bag containing a large\",6:\"§8§oamount of birdseed.\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §7\",10:\"§2Critter Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§eBag of Seeds\"}}",
     "damage": 0,
     "lore": [
       "§8Quest Item",
@@ -20823,15 +20823,15 @@
       "§8§oamount of birdseed.",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "BAG_OF_SEEDS",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Bag_of_Seeds"
@@ -24922,7 +24922,7 @@
     "internalname": "BAYOU_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Bayou_Water_Orb"
@@ -24932,9 +24932,9 @@
         "A1": "BUSTED_BELT_BUCKLE:8",
         "A2": "OLD_LEATHER_BOOT:1",
         "A3": "ALLIGATOR_SKIN:8",
-        "B1": "BRONZE_BOWL:16",
+        "B1": "BRONZE_BOWL:32",
         "B2": "WATER_ORB:1",
-        "B3": "TORN_CLOTH:16",
+        "B3": "TORN_CLOTH:32",
         "C1": "CONDENSED_WATER_LILY:1",
         "C2": "RUSTY_COIN:64",
         "C3": "POISON_SAMPLE:1",
@@ -57853,7 +57853,7 @@
   "CRITTER_CAPSULE": {
     "itemid": "minecraft:paper",
     "displayname": "§cCritter Capsule",
-    "nbttag": "{ExtraAttributes:{id:\"CRITTER_CAPSULE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/critter_capsule\",display:{Lore:[0:\"§8Hunting Tool\",1:\"\",2:\"§6Ability: Capture §e§lRIGHT CLICK\",3:\"§7Throw your §cCritter Capsule§7 in the\",4:\"§7direction you're facing. If it hits a §a\",5:\"§aCritter§7, the capsule will attempt to\",6:\"§7catch them. Critters that drop a\",7:\"§7more valuable §3Shard§7 are less likely\",8:\"§7to be caught.\",9:\"\",10:\"§6This item will vanish from your\",11:\"§6inventory after leaving the §2Critter\",12:\"§2Safari§6!\",13:\"\",14:\"§c§lSPECIAL CAPSULE\"],Name:\"§cCritter Capsule\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"CRITTER_CAPSULE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/critter_capsule\",display:{Lore:[0:\"§8Hunting Tool\",1:\"\",2:\"§6Ability: Capture §e§lRIGHT CLICK\",3:\"§7Throw your §cCritter Capsule§7 in the\",4:\"§7direction you're facing. If it hits a §a\",5:\"§aCritter§7, the capsule will attempt to\",6:\"§7catch them. Critters that drop a\",7:\"§7more valuable §3Shard§7 are less likely\",8:\"§7to be caught.\",9:\"\",10:\"§6This item will vanish from your\",11:\"§6inventory after leaving the §7\",12:\"§2Critter Safari§6!\",13:\"\",14:\"§c§lSPECIAL CAPSULE\"],Name:\"§cCritter Capsule\"}}",
     "damage": 0,
     "lore": [
       "§8Hunting Tool",
@@ -57867,15 +57867,15 @@
       "§7to be caught.",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL CAPSULE"
     ],
     "internalname": "CRITTER_CAPSULE",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Critter_Capsule"
@@ -67115,11 +67115,13 @@
     "recipes": [
       {
         "type": "katgrade",
-        "coins": 100000,
-        "time": 86400,
+        "coins": 100,
+        "time": 30,
         "input": "DOLPHIN;0",
         "output": "DOLPHIN;1",
-        "items": []
+        "items": [
+          "SMALL_DOLPHIN_CHARM:1"
+        ]
       }
     ]
   },
@@ -67159,11 +67161,13 @@
     "recipes": [
       {
         "type": "katgrade",
-        "coins": 1000000,
-        "time": 172800,
+        "coins": 1000,
+        "time": 60,
         "input": "DOLPHIN;1",
         "output": "DOLPHIN;2",
-        "items": []
+        "items": [
+          "MEDIUM_DOLPHIN_CHARM:1"
+        ]
       }
     ]
   },
@@ -67203,11 +67207,13 @@
     "recipes": [
       {
         "type": "katgrade",
-        "coins": 10000000,
-        "time": 604800,
+        "coins": 10000,
+        "time": 150,
         "input": "DOLPHIN;2",
         "output": "DOLPHIN;3",
-        "items": []
+        "items": [
+          "LARGE_DOLPHIN_CHARM:1"
+        ]
       }
     ]
   },
@@ -67252,12 +67258,12 @@
     "recipes": [
       {
         "type": "katgrade",
-        "coins": 50000000,
-        "time": 1209600,
+        "coins": 50000,
+        "time": 300,
         "input": "DOLPHIN;3",
         "output": "DOLPHIN;4",
         "items": [
-          "ENCHANTED_RAW_FISH:16"
+          "GIANT_DOLPHIN_CHARM:1"
         ]
       }
     ]
@@ -67302,6 +67308,18 @@
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Dolphin_Pet"
+    ],
+    "recipes": [
+      {
+        "type": "katgrade",
+        "coins": 100000,
+        "time": 600,
+        "input": "DOLPHIN;4",
+        "output": "DOLPHIN;5",
+        "items": [
+          "MASSIVE_DOLPHIN_CHARM:1"
+        ]
+      }
     ]
   },
   "DORY_NPC": {
@@ -71754,7 +71772,7 @@
   "EAGLE;4": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §6Eagle",
-    "nbttag": "{ExtraAttributes:{id:\"EAGLE;4\",petInfo:\"{\\\"type\\\":\\\"EAGLE\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"4c071f94-64a7-33e6-8f10-f40e58317f50\",Properties:{textures:[0:{Name:\"textures\",Signature:\"HvIEk4F1kdfTSG2Mq96aMHDpqMaiFMC4Xo/etM1n1xdYe/L1ZArz9bW3aZCaIiXu16l4y0okn5B7ihX4u+SBrsS0QpZkWIriZGrMjSzAVXdxqOf/k4kGC6lYVIN8/j/3V4qeFY9kjCM0SW/i3eVUzPA4QQ8SkvV66WXZ9sJOk6cBL/bLw8RczvgqBAZJkCFud6PNoZ5zgSgEXTk6yGkODFvTi7+/8AEw1T9wH4xWwBE79lnUisHt43B0xc/xTUbZXmSA5JvgVDjJpHUK2TEOzn6tH1xLMy7Eg4a8JZKKRFpOl3y+5pgarq/ipUh0UZFmToe75sMvRjXrwpuU3rpyYnhbtqGQ8Z9/nkWPQuznZoWTncq9onl4bRx1fRw8RVusSO21fcted+xvRcRnFkEvvnkbNNEf62wlrN2IMNPRfZ1a9Umzl/jGcBeXdG/zXAquaI01qjcyQxy61DQFNgPOjtu5Grzxfa2egSJrQZO1rSGS1SbbgtFVc0kbsjPH3K2GvRYtC8sLVdrCvEcYkMf8TGqGFh1nILZl5pNbgwu5T2oEIe3aIQw1z7fzypXXKZfZNgNVCNuU7RgA+VFg7KCaxr72BZD2Nh/sEeCR3nAZYwlZvfrKhVdM9zu/GJPBxcfVpkA+rTwt56afGkZP7RTudXZvaV7jYTZFPApmVHLOaDU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTYzODg0MzE3MDIyNSwKICAicHJvZmlsZUlkIiA6ICI5N2ViMDJkMWY5YmI0NjUwYmNmNzE2MTEzYjUzYjY4ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTQmNhY3R1cyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81YWNkYTJlNWRjMDA3MGFmZmI0ODRhNmRiZGVhNWZjY2I1YjJmNjc5MGViZTVkYzIzZDg1YWViM2NhMzQ5MDNjIgogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Hunting Pet\",1:\"\",2:\"§7Health: §c+25\",3:\"§7Speed: §f+50\",4:\"§7Hunting Wisdom: §3+30\",5:\"\",6:\"§6Critter Capturer\",7:\"§7Your §cCritter Capsules §7are §a50% §7more\",8:\"§7likely to catch §a Critters§7.\",9:\"\",10:\"§6Seer of the Skies\",11:\"§7Grants §3+30☯ Hunting Wisdom§7 while in\",12:\"§7the §2Critter Safari§7.\",13:\"\",14:\"§6Flock Mentality\",15:\"§7Grants §d+2.5 Hunting Fortune §7for\",16:\"§7every §eEagle Pet §7in the §2Critter Safari§7.\",17:\"\",18:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Eagle\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"EAGLE;4\",petInfo:\"{\\\"type\\\":\\\"EAGLE\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"4c071f94-64a7-33e6-8f10-f40e58317f50\",Properties:{textures:[0:{Name:\"textures\",Signature:\"HvIEk4F1kdfTSG2Mq96aMHDpqMaiFMC4Xo/etM1n1xdYe/L1ZArz9bW3aZCaIiXu16l4y0okn5B7ihX4u+SBrsS0QpZkWIriZGrMjSzAVXdxqOf/k4kGC6lYVIN8/j/3V4qeFY9kjCM0SW/i3eVUzPA4QQ8SkvV66WXZ9sJOk6cBL/bLw8RczvgqBAZJkCFud6PNoZ5zgSgEXTk6yGkODFvTi7+/8AEw1T9wH4xWwBE79lnUisHt43B0xc/xTUbZXmSA5JvgVDjJpHUK2TEOzn6tH1xLMy7Eg4a8JZKKRFpOl3y+5pgarq/ipUh0UZFmToe75sMvRjXrwpuU3rpyYnhbtqGQ8Z9/nkWPQuznZoWTncq9onl4bRx1fRw8RVusSO21fcted+xvRcRnFkEvvnkbNNEf62wlrN2IMNPRfZ1a9Umzl/jGcBeXdG/zXAquaI01qjcyQxy61DQFNgPOjtu5Grzxfa2egSJrQZO1rSGS1SbbgtFVc0kbsjPH3K2GvRYtC8sLVdrCvEcYkMf8TGqGFh1nILZl5pNbgwu5T2oEIe3aIQw1z7fzypXXKZfZNgNVCNuU7RgA+VFg7KCaxr72BZD2Nh/sEeCR3nAZYwlZvfrKhVdM9zu/GJPBxcfVpkA+rTwt56afGkZP7RTudXZvaV7jYTZFPApmVHLOaDU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTYzODg0MzE3MDIyNSwKICAicHJvZmlsZUlkIiA6ICI5N2ViMDJkMWY5YmI0NjUwYmNmNzE2MTEzYjUzYjY4ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTQmNhY3R1cyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81YWNkYTJlNWRjMDA3MGFmZmI0ODRhNmRiZGVhNWZjY2I1YjJmNjc5MGViZTVkYzIzZDg1YWViM2NhMzQ5MDNjIgogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Hunting Pet\",1:\"\",2:\"§7Health: §c+25\",3:\"§7Speed: §f+50\",4:\"§7Hunting Wisdom: §3+30\",5:\"\",6:\"§6Critter Capturer\",7:\"§7Your §cCritter Capsules §7are §a50% §7more\",8:\"§7likely to catch §a Critters§7.\",9:\"\",10:\"§6Seer of the Skies\",11:\"§7Grants §3+30☯ Hunting Wisdom§7 while in\",12:\"§7the §2Critter Safari§7.\",13:\"\",14:\"§6Flock Mentality\",15:\"§7Grants §d+2.5 Hunting Fortune §7for\",16:\"§7every §eEagle Pet §7in the  §2Critter Safari§7.\",17:\"\",18:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Eagle\"}}",
     "damage": 3,
     "lore": [
       "§8Hunting Pet",
@@ -71773,7 +71791,7 @@
       "",
       "§6Flock Mentality",
       "§7Grants §d+2.5 Hunting Fortune §7for",
-      "§7every §eEagle Pet §7in the §2Critter Safari§7.",
+      "§7every §eEagle Pet §7in the  §2Critter Safari§7.",
       "",
       "§6§lLEGENDARY PET"
     ],
@@ -98900,7 +98918,7 @@
   "FLAVOR_PACKED_FISH": {
     "itemid": "minecraft:fish",
     "displayname": "§bFlavor-packed Fish",
-    "nbttag": "{ExtraAttributes:{id:\"FLAVOR_PACKED_FISH\"},HideFlags:254,ItemModel:\"minecraft:cod\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Looks flavorsome. Perhaps a certain\",3:\"§a Critter§7 would like it?\",4:\"\",5:\"§8§oIts use is unclear. Perhaps some of\",6:\"§8§othe other Hunters might know?\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §2Critter\",10:\"§2Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§bFlavor-packed Fish\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"FLAVOR_PACKED_FISH\"},HideFlags:254,ItemModel:\"minecraft:cod\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Looks flavorsome. Perhaps a certain\",3:\"§a Critter§7 would like it?\",4:\"\",5:\"§8§oIts use is unclear. Perhaps some of\",6:\"§8§othe other Hunters might know?\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §7\",10:\"§2Critter Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§bFlavor-packed Fish\"}}",
     "damage": 0,
     "lore": [
       "§8Quest Item",
@@ -98912,15 +98930,15 @@
       "§8§othe other Hunters might know?",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "FLAVOR_PACKED_FISH",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Flavor-packed_Fish"
@@ -108570,8 +108588,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Ghoul_Pet"
+    ],
     "recipes": [
       {
         "type": "katgrade",
@@ -129811,7 +129831,7 @@
     "internalname": "HOTSPOT_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Hotspot_Water_Orb"
@@ -132840,7 +132860,7 @@
   "ICEBREAKER": {
     "itemid": "minecraft:diamond_pickaxe",
     "displayname": "§cIcebreaker",
-    "nbttag": "{ExtraAttributes:{id:\"ICEBREAKER\"},HideFlags:254,ItemModel:\"minecraft:diamond_pickaxe\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §9Icy Biome§7. Perhaps it\",3:\"§7has a use there?\",4:\"\",5:\"§6This item will vanish from your\",6:\"§6inventory after leaving the §2Critter\",7:\"§2Safari§6!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§c§lSPECIAL PICKAXE\"],Name:\"§cIcebreaker\"},ench:[]}",
+    "nbttag": "{ExtraAttributes:{id:\"ICEBREAKER\"},HideFlags:254,ItemModel:\"minecraft:diamond_pickaxe\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §9Icy Biome§7. Perhaps it\",3:\"§7has a use there?\",4:\"\",5:\"§6This item will vanish from your\",6:\"§6inventory after leaving the §7\",7:\"§2Critter Safari§6!\",8:\"\",9:\"§8This item can be reforged!\",10:\"§c§lSPECIAL PICKAXE\"],Name:\"§cIcebreaker\"},ench:[]}",
     "damage": 0,
     "lore": [
       "§8Quest Item",
@@ -132849,8 +132869,8 @@
       "§7has a use there?",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§8This item can be reforged!",
       "§c§lSPECIAL PICKAXE"
@@ -132858,7 +132878,7 @@
     "internalname": "ICEBREAKER",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Icebreaker"
@@ -149004,7 +149024,7 @@
     "internalname": "LAVA_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lava_Water_Orb"
@@ -151472,7 +151492,7 @@
   "LIME_GEM": {
     "itemid": "minecraft:skull",
     "displayname": "§aLime Gem",
-    "nbttag": "{ExtraAttributes:{id:\"LIME_GEM\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"cf60a5da-e643-3e0e-a466-9ca6a80051e3\",Properties:{textures:[0:{Name:\"textures\",Signature:\"U2ghkqOVwA5GUGNcHu41nlBnd+lxQ/wjDxO8hLsp6rYPlm0NMRwufMJbv3BfIfA9d/IbqbCtPfkp4ij/ICUoHOFGO54Sc1KCnJDiIwviHGnJ0b2Wu/k5A5ucNlhcwsA6CkYtqjPBKFpqFRyMIva0X2FuCfO306CsnAWQa5RWyRrO3Q1YK8rDyIdEAYELfVqSQplZbqGIWL+Jbq9jwBVBD1bKwoyrV2+COxURb37i83rfo1lD8ozIgHZhRZcOdh32ORz5O+AenjmkabHnGTSUwqnP39piW/2Cs5lBcR/0c+Vlg9xFnncqow5s0ix9/s7LqzsvwNkGqzc3Sn4EplVjEfa9YKLd5syO1xS5cfBs6OfKaB61cCA7bIdZxzefv1JkcYvjgZ3S2qiFktZHEU5ykSagr6itA1LymixVBAEkMLaAzSEaF8J/Qkg55NtFIgHnyC2vj1Y8blrFnRsBUI+noX9w3ojZ6QN0BFCJjUGmRkHTzD60dz9hKewI+/jB55TZsMVjQn7LMWDaQDKPjq17KfzrsYVU80AHPfu8AuUMDCkIixL+JEJ6sXFvghld0+JNkpfUh7ilHsRHVg5oBOoIb0FDL5VXbW6X9j7XpDyAGz9G/TT4jv9LAzzxiv//wAHun5l9KvTg5uD4Ee5qCzRth2PiuwnUy1hWcQg3KBJbsew=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA1NTE5MSwKICAicHJvZmlsZUlkIiA6ICJkM2VmYjJmMThjMDU0YmRhYTE0OTVlZTY0ZDgxZjdlOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNTEsxNSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83ZmI5OGY1YjkyNzY4NjI3ZTlmM2U0MjYwOTU2MWNjYjQ2MzhhZDlkNzZkZjk3NjE2NzRiMjdmNjgyMGZkYzA5IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §6Cavern Biome§7. Perhaps\",3:\"§7it has a use there?\",4:\"\",5:\"§8A fabulous lime gem. It reminds you\",6:\"§8of a meadow.\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §2Critter\",10:\"§2Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§aLime Gem\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"LIME_GEM\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"cf60a5da-e643-3e0e-a466-9ca6a80051e3\",Properties:{textures:[0:{Name:\"textures\",Signature:\"U2ghkqOVwA5GUGNcHu41nlBnd+lxQ/wjDxO8hLsp6rYPlm0NMRwufMJbv3BfIfA9d/IbqbCtPfkp4ij/ICUoHOFGO54Sc1KCnJDiIwviHGnJ0b2Wu/k5A5ucNlhcwsA6CkYtqjPBKFpqFRyMIva0X2FuCfO306CsnAWQa5RWyRrO3Q1YK8rDyIdEAYELfVqSQplZbqGIWL+Jbq9jwBVBD1bKwoyrV2+COxURb37i83rfo1lD8ozIgHZhRZcOdh32ORz5O+AenjmkabHnGTSUwqnP39piW/2Cs5lBcR/0c+Vlg9xFnncqow5s0ix9/s7LqzsvwNkGqzc3Sn4EplVjEfa9YKLd5syO1xS5cfBs6OfKaB61cCA7bIdZxzefv1JkcYvjgZ3S2qiFktZHEU5ykSagr6itA1LymixVBAEkMLaAzSEaF8J/Qkg55NtFIgHnyC2vj1Y8blrFnRsBUI+noX9w3ojZ6QN0BFCJjUGmRkHTzD60dz9hKewI+/jB55TZsMVjQn7LMWDaQDKPjq17KfzrsYVU80AHPfu8AuUMDCkIixL+JEJ6sXFvghld0+JNkpfUh7ilHsRHVg5oBOoIb0FDL5VXbW6X9j7XpDyAGz9G/TT4jv9LAzzxiv//wAHun5l9KvTg5uD4Ee5qCzRth2PiuwnUy1hWcQg3KBJbsew=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA1NTE5MSwKICAicHJvZmlsZUlkIiA6ICJkM2VmYjJmMThjMDU0YmRhYTE0OTVlZTY0ZDgxZjdlOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNTEsxNSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83ZmI5OGY1YjkyNzY4NjI3ZTlmM2U0MjYwOTU2MWNjYjQ2MzhhZDlkNzZkZjk3NjE2NzRiMjdmNjgyMGZkYzA5IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §6Cavern Biome§7. Perhaps\",3:\"§7it has a use there?\",4:\"\",5:\"§8A fabulous lime gem. It reminds you\",6:\"§8of a meadow.\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §7\",10:\"§2Critter Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§aLime Gem\"}}",
     "damage": 3,
     "lore": [
       "§8Quest Item",
@@ -151484,15 +151504,15 @@
       "§8of a meadow.",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "LIME_GEM",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lime_Gem"
@@ -153816,7 +153836,7 @@
     "internalname": "LOTUS_WATER_ORB",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lotus_Water_Orb"
@@ -155563,7 +155583,7 @@
   "LUSH_LILY_PAD": {
     "itemid": "minecraft:waterlily",
     "displayname": "§2Lush Lily Pad",
-    "nbttag": "{ExtraAttributes:{id:\"LUSH_LILY_PAD\"},HideFlags:254,ItemModel:\"minecraft:lily_pad\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Looks scrumptious. Perhaps a\",3:\"§7certain §a Critter§7 would like it?\",4:\"\",5:\"§8§oIts use is unclear. Perhaps some of\",6:\"§8§othe other Hunters might know?\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §2Critter\",10:\"§2Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§2Lush Lily Pad\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"LUSH_LILY_PAD\"},HideFlags:254,ItemModel:\"minecraft:lily_pad\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Looks scrumptious. Perhaps a\",3:\"§7certain §a Critter§7 would like it?\",4:\"\",5:\"§8§oIts use is unclear. Perhaps some of\",6:\"§8§othe other Hunters might know?\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §7\",10:\"§2Critter Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§2Lush Lily Pad\"}}",
     "damage": 0,
     "lore": [
       "§8Quest Item",
@@ -155575,15 +155595,15 @@
       "§8§othe other Hunters might know?",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "LUSH_LILY_PAD",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lush_Lily_Pad"
@@ -160754,7 +160774,7 @@
   "MASTERFUL_CRITTER_CAPSULE": {
     "itemid": "minecraft:paper",
     "displayname": "§cMasterful Critter Capsule",
-    "nbttag": "{ExtraAttributes:{id:\"MASTERFUL_CRITTER_CAPSULE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/masterful_critter_capsule\",display:{Lore:[0:\"§8Hunting Tool\",1:\"\",2:\"§6Ability: Certain Capture §e§lRIGHT CLICK\",3:\"§7Throw your §cMasterful Critter\",4:\"§cCapsule§7 in the direction you're\",5:\"§7facing. If it hits a §a Critter§7, it will\",6:\"§7catch them.\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §2Critter\",10:\"§2Safari§6!\",11:\"\",12:\"§c§lSPECIAL CAPSULE\"],Name:\"§cMasterful Critter Capsule\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MASTERFUL_CRITTER_CAPSULE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/masterful_critter_capsule\",display:{Lore:[0:\"§8Hunting Tool\",1:\"\",2:\"§6Ability: Certain Capture §e§lRIGHT CLICK\",3:\"§7Throw your §cMasterful Critter\",4:\"§cCapsule§7 in the direction you're\",5:\"§7facing. If it hits a §a Critter§7, it will\",6:\"§7catch them.\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §7\",10:\"§2Critter Safari§6!\",11:\"\",12:\"§c§lSPECIAL CAPSULE\"],Name:\"§cMasterful Critter Capsule\"}}",
     "damage": 0,
     "lore": [
       "§8Hunting Tool",
@@ -160766,15 +160786,15 @@
       "§7catch them.",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL CAPSULE"
     ],
     "internalname": "MASTERFUL_CRITTER_CAPSULE",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Masterful_Critter_Capsule"
@@ -180349,7 +180369,7 @@
   "ORANGE_GEM": {
     "itemid": "minecraft:skull",
     "displayname": "§6Orange Gem",
-    "nbttag": "{ExtraAttributes:{id:\"ORANGE_GEM\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c808cbed-19cc-3b5d-99dc-291dd43a0aba\",Properties:{textures:[0:{Name:\"textures\",Signature:\"ZjvP2dazviuhtJbkOCQX+a4u7Rm8CHVa3eradSmq5MwkpYW6hiVbiyXIDUl2WtGYfIvBsBsYlasbI4HQrGrsregu3VT6YCHrH3IMLLNZco1Jx8uBn7r4AIljyAoOKObMycKemFLqkZIByKlCylftQK/pPQd7KRFYUrqubMLyG9qhnGnTLPCQ7I2dEpJXCGNy2iidZGxieJWI8ZMVucHGaZQ+AdJyaUgH2PRWG9uVhKutU9KqjhaPuHZG0Bsk4lPYcyxQ/VFVkh1ICVl+N7tSBodcOZQ+Tx0aVFQIJUeJr297DcYARjxgyYiwtPQYj7uMib1fhvOvd/87boMddWj2c670XDRGzLUjdfdXPeNRNKwq0iOOiZVnzD6soYAGF+LOlTQ16jLmTsQPULr9zF12wth372MIPoWXRpc+7Y/sjIBR8kryuYN4wXzNwg8ULDEg7Ri7MXNXgX6Xn4bb9l0BEJi9bMvsK28zDQhdJJE2tyc7QbBqHmOvEUqrzwnO//dU5vmZkxpCnmA/3DG1J2cwSBvw8aW/IeZKYABMNpG5nrV9EgOiet7DVwQbuj27wLTPjnNd6h5wCtgQBi045S+QSF9OTZf1GIqirWktjyan6L3IAut/8v3hYAgAL9KAUEmjDcwA+47cKtE6vTDLpm/PdiRo79V3W9bfTSJUzzNrdyA=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA1NjE4OSwKICAicHJvZmlsZUlkIiA6ICJjYmNkNDQzZGE1NTI0OGU3ODM3NWNmZjYwMmQzZWI0NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJPX1JlaSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lZmI2MDMwM2E4OGYxYTJhMDg4MTBiYTVhNjhlNTFhYTA4MDM2MjQwMDRiY2U2MGY0MzE0YTYxY2FjZjcyNThmIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §6Cavern Biome§7. Perhaps\",3:\"§7it has a use there?\",4:\"\",5:\"§8A shiny orange gem that glows faintly.\",6:\"\",7:\"§6This item will vanish from your\",8:\"§6inventory after leaving the §2Critter\",9:\"§2Safari§6!\",10:\"\",11:\"§c§lSPECIAL\"],Name:\"§6Orange Gem\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"ORANGE_GEM\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c808cbed-19cc-3b5d-99dc-291dd43a0aba\",Properties:{textures:[0:{Name:\"textures\",Signature:\"ZjvP2dazviuhtJbkOCQX+a4u7Rm8CHVa3eradSmq5MwkpYW6hiVbiyXIDUl2WtGYfIvBsBsYlasbI4HQrGrsregu3VT6YCHrH3IMLLNZco1Jx8uBn7r4AIljyAoOKObMycKemFLqkZIByKlCylftQK/pPQd7KRFYUrqubMLyG9qhnGnTLPCQ7I2dEpJXCGNy2iidZGxieJWI8ZMVucHGaZQ+AdJyaUgH2PRWG9uVhKutU9KqjhaPuHZG0Bsk4lPYcyxQ/VFVkh1ICVl+N7tSBodcOZQ+Tx0aVFQIJUeJr297DcYARjxgyYiwtPQYj7uMib1fhvOvd/87boMddWj2c670XDRGzLUjdfdXPeNRNKwq0iOOiZVnzD6soYAGF+LOlTQ16jLmTsQPULr9zF12wth372MIPoWXRpc+7Y/sjIBR8kryuYN4wXzNwg8ULDEg7Ri7MXNXgX6Xn4bb9l0BEJi9bMvsK28zDQhdJJE2tyc7QbBqHmOvEUqrzwnO//dU5vmZkxpCnmA/3DG1J2cwSBvw8aW/IeZKYABMNpG5nrV9EgOiet7DVwQbuj27wLTPjnNd6h5wCtgQBi045S+QSF9OTZf1GIqirWktjyan6L3IAut/8v3hYAgAL9KAUEmjDcwA+47cKtE6vTDLpm/PdiRo79V3W9bfTSJUzzNrdyA=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA1NjE4OSwKICAicHJvZmlsZUlkIiA6ICJjYmNkNDQzZGE1NTI0OGU3ODM3NWNmZjYwMmQzZWI0NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJPX1JlaSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lZmI2MDMwM2E4OGYxYTJhMDg4MTBiYTVhNjhlNTFhYTA4MDM2MjQwMDRiY2U2MGY0MzE0YTYxY2FjZjcyNThmIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §6Cavern Biome§7. Perhaps\",3:\"§7it has a use there?\",4:\"\",5:\"§8A shiny orange gem that glows faintly.\",6:\"\",7:\"§6This item will vanish from your\",8:\"§6inventory after leaving the §7\",9:\"§2Critter Safari§6!\",10:\"\",11:\"§c§lSPECIAL\"],Name:\"§6Orange Gem\"}}",
     "damage": 3,
     "lore": [
       "§8Quest Item",
@@ -180360,15 +180380,15 @@
       "§8A shiny orange gem that glows faintly.",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "ORANGE_GEM",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Orange_Gem"
@@ -216464,7 +216484,7 @@
   "PURPLE_GEM": {
     "itemid": "minecraft:skull",
     "displayname": "§5Purple Gem",
-    "nbttag": "{ExtraAttributes:{id:\"PURPLE_GEM\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"2e9ba9e8-d243-3d61-a781-046fa5218884\",Properties:{textures:[0:{Name:\"textures\",Signature:\"goqeoFlK/K4kRnrE2FGpEubB0wWZMa50XFFkTIWC8FsLhS2KVccPKJuVhJ4rnjmt8bbi8rD/pemXrsosnqHsWd8MXIW5toLz3Dd4u5bkEk7CLPO3eSVj6GZXf246mIGDh5mOd3guE/bb4z4UB3ypOPPIph3UC7Z0iZpJ4nX3e0PscDELdle1mF8Kov1VVrKNlLCxiCjGfDZUTnxeWi/qGznHo3IwP5oprvbi/GXj9FaqjpTdrnhbt0KX6DzUmpbFr6C+jjPJMgTI0SC/whGBThSidCbNWVbKhOXoNx60+mnlr9L/Fe3t3bm5u+HB+KVi3Br2pUkoALBAnqwSxQJdHABw6e5TzXN0KRZMGmbB7rQTvmz7N68JtL7R5U55NwqMAXJSSzojhpRYdR9brUmxkBwp1ob9flwu+9sOsvNHM9OFLl1CYwcOgmZPlxiLzCrts170OYm8QIcVOGWhauu7Ltx3Bj+yQunZrr1EGFj67Aiuf5TsdjBKshOPu6EErAfv8hf+HuYRxGQ6NwAW+G+PpDIf+Claw/Hgh7fqWLEVCIY632dV3643vpI8RyAaTjlsFtW0/3DQSD5AfeWJmDt4k0Ng0eRN1N3KXTHhgvti+K8RHbdmFZPCHIs8ou01bedYxk+xZy/ZPtDon9HHrO5vaAsYe5Wu2gijFD719+cMBkU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA1NjU5NywKICAicHJvZmlsZUlkIiA6ICJjNGU0ZDY2MWRkMDQ0MDE3ODNhZDM5NGEzMDBjOTFjNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJSNTBrIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg1N2I1NzhlN2U2NzM2ZGVkOWI0ZWMwNTE2MjU1NjA1MzMyMzljZWY4MThkZDI4ZDZhNGM0OTYwNGFiMjViNCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §6Cavern Biome§7. Perhaps\",3:\"§7it has a use there?\",4:\"\",5:\"§8A brilliant purple gem glowing like a\",6:\"§8crystal from the depths.\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §2Critter\",10:\"§2Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§5Purple Gem\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"PURPLE_GEM\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"2e9ba9e8-d243-3d61-a781-046fa5218884\",Properties:{textures:[0:{Name:\"textures\",Signature:\"goqeoFlK/K4kRnrE2FGpEubB0wWZMa50XFFkTIWC8FsLhS2KVccPKJuVhJ4rnjmt8bbi8rD/pemXrsosnqHsWd8MXIW5toLz3Dd4u5bkEk7CLPO3eSVj6GZXf246mIGDh5mOd3guE/bb4z4UB3ypOPPIph3UC7Z0iZpJ4nX3e0PscDELdle1mF8Kov1VVrKNlLCxiCjGfDZUTnxeWi/qGznHo3IwP5oprvbi/GXj9FaqjpTdrnhbt0KX6DzUmpbFr6C+jjPJMgTI0SC/whGBThSidCbNWVbKhOXoNx60+mnlr9L/Fe3t3bm5u+HB+KVi3Br2pUkoALBAnqwSxQJdHABw6e5TzXN0KRZMGmbB7rQTvmz7N68JtL7R5U55NwqMAXJSSzojhpRYdR9brUmxkBwp1ob9flwu+9sOsvNHM9OFLl1CYwcOgmZPlxiLzCrts170OYm8QIcVOGWhauu7Ltx3Bj+yQunZrr1EGFj67Aiuf5TsdjBKshOPu6EErAfv8hf+HuYRxGQ6NwAW+G+PpDIf+Claw/Hgh7fqWLEVCIY632dV3643vpI8RyAaTjlsFtW0/3DQSD5AfeWJmDt4k0Ng0eRN1N3KXTHhgvti+K8RHbdmFZPCHIs8ou01bedYxk+xZy/ZPtDon9HHrO5vaAsYe5Wu2gijFD719+cMBkU=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA1NjU5NywKICAicHJvZmlsZUlkIiA6ICJjNGU0ZDY2MWRkMDQ0MDE3ODNhZDM5NGEzMDBjOTFjNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJSNTBrIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg1N2I1NzhlN2U2NzM2ZGVkOWI0ZWMwNTE2MjU1NjA1MzMyMzljZWY4MThkZDI4ZDZhNGM0OTYwNGFiMjViNCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §6Cavern Biome§7. Perhaps\",3:\"§7it has a use there?\",4:\"\",5:\"§8A brilliant purple gem glowing like a\",6:\"§8crystal from the depths.\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §7\",10:\"§2Critter Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§5Purple Gem\"}}",
     "damage": 3,
     "lore": [
       "§8Quest Item",
@@ -216476,15 +216496,15 @@
       "§8crystal from the depths.",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "PURPLE_GEM",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Purple_Gem"
@@ -234707,8 +234727,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Scatha_Pet"
+    ],
     "recipes": [
       {
         "type": "katgrade",
@@ -239220,7 +239242,7 @@
     "internalname": "SHARK_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Shark_Water_Orb"
@@ -240931,7 +240953,7 @@
   "SHINING_COIN": {
     "itemid": "minecraft:paper",
     "displayname": "§6Shining Coin",
-    "nbttag": "{ExtraAttributes:{id:\"SHINING_COIN\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/shining_coin\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §5Haunted Biome§7. Perhaps\",3:\"§7it has a use there?\",4:\"\",5:\"§8§oThrowing coins into fountains and\",6:\"§8§oother bodies of water it said to\",7:\"§8§obring good luck in some cultures.\",8:\"\",9:\"§6This item will vanish from your\",10:\"§6inventory after leaving the §2Critter\",11:\"§2Safari§6!\",12:\"\",13:\"§c§lSPECIAL\"],Name:\"§6Shining Coin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SHINING_COIN\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/shining_coin\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §5Haunted Biome§7. Perhaps\",3:\"§7it has a use there?\",4:\"\",5:\"§8§oThrowing coins into fountains and\",6:\"§8§oother bodies of water is said to\",7:\"§8§obring good luck in some cultures.\",8:\"\",9:\"§6This item will vanish from your\",10:\"§6inventory after leaving the §7\",11:\"§2Critter Safari§6!\",12:\"\",13:\"§c§lSPECIAL\"],Name:\"§6Shining Coin\"}}",
     "damage": 0,
     "lore": [
       "§8Quest Item",
@@ -240940,19 +240962,19 @@
       "§7it has a use there?",
       "",
       "§8§oThrowing coins into fountains and",
-      "§8§oother bodies of water it said to",
+      "§8§oother bodies of water is said to",
       "§8§obring good luck in some cultures.",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "SHINING_COIN",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Shining_Coin"
@@ -254006,7 +254028,7 @@
   "SOOTHING_INCENSE": {
     "itemid": "minecraft:paper",
     "displayname": "§5Soothing Incense",
-    "nbttag": "{ExtraAttributes:{id:\"SOOTHING_INCENSE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/soothing_incense\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §5Haunted Biome§7. Perhaps\",3:\"§7it has a use there?\",4:\"\",5:\"§8§oA stick of a sweet-smelling incense.\",6:\"§8§oIt makes you feel at ease.\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §2Critter\",10:\"§2Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§5Soothing Incense\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SOOTHING_INCENSE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/soothing_incense\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Found in the §5Haunted Biome§7. Perhaps\",3:\"§7it has a use there?\",4:\"\",5:\"§8§oA stick of a sweet-smelling incense.\",6:\"§8§oIt makes you feel at ease.\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §7\",10:\"§2Critter Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§5Soothing Incense\"}}",
     "damage": 0,
     "lore": [
       "§8Quest Item",
@@ -254018,15 +254040,15 @@
       "§8§oIt makes you feel at ease.",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "SOOTHING_INCENSE",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Soothing_Incense"
@@ -260460,7 +260482,7 @@
     "internalname": "SPOOKY_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Spooky_Water_Orb"
@@ -276544,8 +276566,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Pet"
+    ],
     "recipes": [
       {
         "type": "katgrade",
@@ -303559,7 +303583,7 @@
     "internalname": "WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Water_Orb"
@@ -303567,7 +303591,7 @@
     "recipes": [
       {
         "A1": "ENCHANTED_COOKED_FISH:1",
-        "A2": "ENCHANTED_SPONGE:8",
+        "A2": "ENCHANTED_SPONGE:16",
         "A3": "ENCHANTED_RAW_SALMON:16",
         "B1": "ENCHANTED_PRISMARINE_SHARD:16",
         "B2": "ENCHANTED_WATER_LILY:16",
@@ -305920,7 +305944,7 @@
   "WHOLESALE_WHEAT": {
     "itemid": "minecraft:wheat",
     "displayname": "§6Wholesale Wheat",
-    "nbttag": "{ExtraAttributes:{id:\"WHOLESALE_WHEAT\"},HideFlags:254,ItemModel:\"minecraft:wheat\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Looks delicious. Perhaps a certain §a\",3:\"§aCritter§7 would like it?\",4:\"\",5:\"§8§oIts use is unclear. Perhaps some of\",6:\"§8§othe other Hunters might know?\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §2Critter\",10:\"§2Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§6Wholesale Wheat\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"WHOLESALE_WHEAT\"},HideFlags:254,ItemModel:\"minecraft:wheat\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Looks delicious. Perhaps a certain §a\",3:\"§aCritter§7 would like it?\",4:\"\",5:\"§8§oIts use is unclear. Perhaps some of\",6:\"§8§othe other Hunters might know?\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §7\",10:\"§2Critter Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§6Wholesale Wheat\"}}",
     "damage": 0,
     "lore": [
       "§8Quest Item",
@@ -305932,15 +305956,15 @@
       "§8§othe other Hunters might know?",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "WHOLESALE_WHEAT",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Wholesale_Wheat"
@@ -306663,7 +306687,7 @@
     "internalname": "WINTER_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Winter_Water_Orb"
@@ -312011,7 +312035,7 @@
   "WRIGGLEWORM": {
     "itemid": "minecraft:paper",
     "displayname": "§6Wriggleworm",
-    "nbttag": "{ExtraAttributes:{id:\"WRIGGLEWORM\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/quest/wriggleworm\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Can be placed in the §eBirdfeeder§7 to\",3:\"§7attract §eBirds§7.\",4:\"\",5:\"§8§oSome odd-looking worm, and it's still\",6:\"§8§oalive!\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §2Critter\",10:\"§2Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§6Wriggleworm\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"WRIGGLEWORM\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/quest/wriggleworm\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Can be placed in the §eBirdfeeder§7 to\",3:\"§7attract §eBirds§7.\",4:\"\",5:\"§8§oSome odd-looking worm, and it's still\",6:\"§8§oalive!\",7:\"\",8:\"§6This item will vanish from your\",9:\"§6inventory after leaving the §7\",10:\"§2Critter Safari§6!\",11:\"\",12:\"§c§lSPECIAL\"],Name:\"§6Wriggleworm\"}}",
     "damage": 0,
     "lore": [
       "§8Quest Item",
@@ -312023,15 +312047,15 @@
       "§8§oalive!",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "WRIGGLEWORM",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Wriggleworm"
@@ -312573,7 +312597,7 @@
   "YOGI_BERRY": {
     "itemid": "minecraft:paper",
     "displayname": "§bYogi Berry",
-    "nbttag": "{ExtraAttributes:{id:\"YOGI_BERRY\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/quest/yogi_berry\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Can be placed in the §eBirdfeeder§7 to\",3:\"§7attract §eBirds§7.\",4:\"\",5:\"§8§oA large, tasty berry. Whatever\",6:\"§8§ocritter eats this won't be hungry\",7:\"§8§oanytime soon.\",8:\"\",9:\"§6This item will vanish from your\",10:\"§6inventory after leaving the §2Critter\",11:\"§2Safari§6!\",12:\"\",13:\"§c§lSPECIAL\"],Name:\"§bYogi Berry\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"YOGI_BERRY\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/safari/quest/yogi_berry\",display:{Lore:[0:\"§8Quest Item\",1:\"\",2:\"§7Can be placed in the §eBirdfeeder§7 to\",3:\"§7attract §eBirds§7.\",4:\"\",5:\"§8§oA large, tasty berry. Whatever\",6:\"§8§ocritter eats this won't be hungry\",7:\"§8§oanytime soon.\",8:\"\",9:\"§6This item will vanish from your\",10:\"§6inventory after leaving the §7\",11:\"§2Critter Safari§6!\",12:\"\",13:\"§c§lSPECIAL\"],Name:\"§bYogi Berry\"}}",
     "damage": 0,
     "lore": [
       "§8Quest Item",
@@ -312586,15 +312610,15 @@
       "§8§oanytime soon.",
       "",
       "§6This item will vanish from your",
-      "§6inventory after leaving the §2Critter",
-      "§2Safari§6!",
+      "§6inventory after leaving the §7",
+      "§2Critter Safari§6!",
       "",
       "§c§lSPECIAL"
     ],
     "internalname": "YOGI_BERRY",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Yogi_Berry"
