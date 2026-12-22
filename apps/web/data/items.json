@@ -6002,14 +6002,14 @@
       "§f§lCOMMON"
     ],
     "internalname": "ANVIL",
-    "vanilla": true,
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 42.0.0+mc1.21.7",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Anvil"
     ],
+    "vanilla": true,
     "recipes": [
       {
         "type": "trade",
@@ -66170,6 +66170,33 @@
       }
     ]
   },
+  "DIVAN_CURSED_SKULL": {
+    "itemid": "minecraft:skull",
+    "displayname": "§dCursed Skull Skin",
+    "nbttag": "{ExtraAttributes:{id:\"DIVAN_CURSED_SKULL\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"227f213e-99e4-3621-8369-2eb9df78e292\",Properties:{textures:[0:{Name:\"textures\",Signature:\"xuM14OBLow1LSYl7hmIB6ln9hVFmR93MAtJopm7jtfMrB2f0g1nsn9VmgRwGsG8gb9b1wkDUCRoBa4oCsGr1+RWQLkNpr8+kDPAJl2GKYOGysE0OrSFk3uQmO/GyyneYBxmdLojb87UIZnbHra9pJXXltoHpKwPoNhM3iM7zuknvErlsz5XF5KN6zF59GqJ3JP9I6Y/5AKHXgmLS+yLHYVkPrpu7sMAWrf1xdFXmFDmVcG6R2yxojCMPPV55v+w/bCbUeUV45nhBGxqjwr54aoAzfjz2zals4m2nyowbQx//tY2FxXWR/WYk1+mub40IWyxoVEYXuCh7L1MpsIBC5pZWLW0MKhB8T8kYRWXSWLTB0UuoDM2nESBp3MWKELrh7bY5D3UW9lwax1qvTwnMTPmNySUTtafR6bKursBlCiX0VI6pWeXAiNZtpZAEKQpPy2xXwoMviyW6lZWgMoqi0CbxZ+0DwhoAikAPNDfpW9GZz0ncbgFnpg3kKsgPg8ew4yIfvsvCaTuHic5TMdBYy7JZc69iMEo++d7i4qvZNXytIfJuFBkvDoRNHvTpcmqVxEPEor6lSl8nfQ+L1ntRdHYwlMgIG2VBGyN9RzXNbojRQxMcvwMoWuNad3YXAahLim81ObNVoeGCphLgwu8bXKmIlp3QxhjwAzX7SrBMeCo=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjEyNzg0MDkyMSwKICAicHJvZmlsZUlkIiA6ICJhYzAwNzU2Mjg3YzA0MDE5YTAwN2U5NTc4MTBiZmUyYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJFWjJPTl9SRUJPT1RfUiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xYjcwM2I4ZjhhYWIxZTc4ZGVmNzQ1OTIxYTVkM2QxYjkzODM1ZjZiYjIyMTI4ZWY4MGI1MzM4OTZlODgzNGQ3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Helmet of\",7:\"§6Divan§7.\",8:\"\",9:\"§aThis skin is swappable between 18\",10:\"§acursed skull variants!\",11:\"\",12:\"§d§lMYTHIC COSMETIC\"],Name:\"§dCursed Skull Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Combinable in Anvil",
+      "",
+      "§7Item skins give your gear a fresh",
+      "§7new look! Apply them just like an",
+      "§7enchant book using the anvil.",
+      "",
+      "§7This skin can be applied to §6Helmet of",
+      "§6Divan§7.",
+      "",
+      "§aThis skin is swappable between 18",
+      "§acursed skull variants!",
+      "",
+      "§d§lMYTHIC COSMETIC"
+    ],
+    "internalname": "DIVAN_CURSED_SKULL",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
+  },
   "DIVAN_DRILL": {
     "itemid": "minecraft:diamond_pickaxe",
     "displayname": "§dDivan's Drill",
@@ -71598,6 +71625,29 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Treasure_Dye"
     ]
+  },
+  "DYE_TWILIGHT": {
+    "itemid": "minecraft:skull",
+    "displayname": "§5Twilight Dye",
+    "nbttag": "{ExtraAttributes:{id:\"DYE_TWILIGHT\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"3a63aab8-a387-3e2c-a2fd-bdb5eacfa193\",Properties:{textures:[0:{Name:\"textures\",Signature:\"n7RAGDIhY+ARJA8aIwVGsq4yZfN+zLikuUolVNhpZ0Kku0/UcFLpW2Lr5TwvpGSwQYxBKxVFHXY+wh3xYYeClUpvH2I+mlMH8WPvD1CD4V0STFWQZ+3f9+a/JtiXk2v+UMnjewXGB9gENkQBZXjYL/oGCfgRI0Mr6MpydwneAhLmy9+wEH3jAIdeb0OqghAsGwC8XZTPNE45KjF4Qgw7EnjfcWQiD1LeZRZG4UfJjz5gaOYIOZXWwhS8pvaTl4ZP5tEMaOB/Em7AsvIo1D2XPjVpy4ySnZXqHXfeY551/Vi35CKFLlBnuIQc5DbYjTGWT9lIe/p221CG0D5MOQ52BzejNONXvlDB9pge29tEg5v7NokMlIvwyyx74Drr3AmEtJ03ZsB2HJe+C6FnXrgjbpThelTf5/7Xll6ge/zP17LrQBe7pJki5m5DY/2w+28jYKb/qkhZFs1SS+0wKvPr8A/uvqkkYIKzD0B31wPusbzYYi+nGpYaz9nfYOXVtHUqy833VNf9p1JbQ9odQX1iHph8zk+TJDYM2Tw3xXTloJ5mrDuGZ8vp/iwea8nfHcyoNYPatZPpE4klA3btk+fFA9gcerNcGBIhLzuNAJeWmvMrjLuqXnHpwYih3rWv6yKdz4JUVnLVOZTv63DxiaiSzivoSB4RZ39q9mPDEojUrig=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjE4NzkzNTM4MiwKICAicHJvZmlsZUlkIiA6ICIxODE0MDdlM2VkYmE0ZTU4YmFiYTE1ZDJhNWQ4YzU2YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJBdGxhc19zXyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hNTY2ODYyMzU0MzIzY2RlNDdjMDZmMTE2YTI0ZTYzZDYwZmUxYmE4ODc5ZmQ4MDAzODZiNGM3MWI2ZjYwYThlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Animates the color of an armor piece\",3:\"§7between §5#1B1F6C§7 and §5#1D216F§7!\",4:\"\",5:\"§7This dye also displays a §6special\",6:\"§6particle effect §7when equipped!\",7:\"\",8:\"§d§lMYTHIC DYE\"],Name:\"§5Twilight Dye\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Combinable in Anvil",
+      "",
+      "§7Animates the color of an armor piece",
+      "§7between §5#1B1F6C§7 and §5#1D216F§7!",
+      "",
+      "§7This dye also displays a §6special",
+      "§6particle effect §7when equipped!",
+      "",
+      "§d§lMYTHIC DYE"
+    ],
+    "internalname": "DYE_TWILIGHT",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
   },
   "DYE_WARDEN": {
     "itemid": "minecraft:skull",
@@ -101942,13 +101992,13 @@
   "FORAGING_WISDOM_BOOSTER": {
     "itemid": "minecraft:paper",
     "displayname": "§fCommon Foraging Wisdom Booster",
-    "nbttag": "{ExtraAttributes:{id:\"FORAGING_WISDOM_BOOSTER\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/boosters/common/booster_foraging_wisdom\",display:{Lore:[0:\"§8Booster\",1:\"§8Combinable in Anvil\",2:\"\",3:\"§7Applies the §b Foraging Wisdom\",4:\"§7booster when combined with Foraging\",5:\"§7Armor, Equipment, or Axes.\",6:\"\",7:\"§7Grants §3☯ Foraging Wisdom§7.\",8:\"\",9:\"§f§lCOMMON BOOSTER\"],Name:\"§fCommon Foraging Wisdom Booster\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"FORAGING_WISDOM_BOOSTER\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/boosters/common/booster_foraging_wisdom\",display:{Lore:[0:\"§8Booster\",1:\"§8Combinable in Anvil\",2:\"\",3:\"§7Applies the §b⸙ Foraging Wisdom\",4:\"§7booster when combined with Foraging\",5:\"§7Armor, Equipment, or Axes.\",6:\"\",7:\"§7Grants §3☯ Foraging Wisdom§7.\",8:\"\",9:\"§f§lCOMMON BOOSTER\"],Name:\"§fCommon Foraging Wisdom Booster\"}}",
     "damage": 0,
     "lore": [
       "§8Booster",
       "§8Combinable in Anvil",
       "",
-      "§7Applies the §b Foraging Wisdom",
+      "§7Applies the §b⸙ Foraging Wisdom",
       "§7booster when combined with Foraging",
       "§7Armor, Equipment, or Axes.",
       "",
@@ -101959,7 +102009,7 @@
     "internalname": "FORAGING_WISDOM_BOOSTER",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Common_Foraging_Wisdom_Booster"
@@ -158582,6 +158632,33 @@
       }
     ]
   },
+  "MAGMA_LORD_POLAR_LORD": {
+    "itemid": "minecraft:skull",
+    "displayname": "§dPolar Bear Lord Skin",
+    "nbttag": "{ExtraAttributes:{id:\"MAGMA_LORD_POLAR_LORD\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"eaa7fb48-e31b-382e-ada8-81f9bf2f0f8a\",Properties:{textures:[0:{Name:\"textures\",Signature:\"uqv5nbmAekbI7WAxkpnk0m2vjRed1Ai234gxM1DeGH4Ye4MjCfbVqDzQJzzZ2btz4Hk77xuRqTpOfhBDzHc3Uv7KiReQgW27cyc6JI1SnsIs8UttZDBkLqhBjDR++DRwPcGuF4cDTaGYKhcFTX3tJR7ovHxM6sT3ZQiL6/DzP1Vxr069E6GCy8X7qS7/uQA/29GwTeg7uNci+hlV4JIRIKi1PTVGfWVRIR6aEuRa6L1/N4o8BKg8W5shJUHPKuVnW7UIyq86SwFEGwaARn3qI8DbALu7aHfNWAsRcBV1FyDz/aZoVBUTyo8BgJbfSCWoo2V2Y3kfI2uUCi2WII5RLfc3ouuHyu2IyvVNXWyPd+PD2mLhaifa8RlCjLuxwrzUrC+AjvgCMn8XxdlJ31djuTBU5Eu9CLyPDBD8EFmZ+Xgsw7b30vUudrYxyxtpXSzWqXxWYCsCQa1/PKztEtv++tYIJ07APO86ElV6iKFy+luLabwtDd68YlTiqv4K4Be9Ex4eOU+Hw/bWEqd/pIVNHvCOsfe6/wTFL7fHI9fqIpNTVZZ9ZQxWXeuK8wYmgvMCVEqjaCX4k12Y3nq2TRasV8m206lSvSOUX9yutzmhycHFyfF3kiZiql4+yba+W2I1afBity2K+f7j3XdUD10yvqjzsYqF+Q7gS2/6pKtS8vs=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjEyOTYzMTgzOCwKICAicHJvZmlsZUlkIiA6ICI1MTAwZGZmZDI0NDI0M2I0OGQxMmVkZTVkMjgxMzk2ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJFbGVjdHJvbmljU2V4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdkYjYxOWU5YWQzYjYyZjNkYjIwYjEwOGY5N2JjNDJhZTg0ZDk3YzQzOTQxZjI3ZDYzYzA0YzZkMzFkNzk0MDciLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Magma\",7:\"§6Lord Helmet§7.\",8:\"\",9:\"§aThis skin is swappable between 19\",10:\"§apolar bear variants!\",11:\"\",12:\"§d§lMYTHIC COSMETIC\"],Name:\"§dPolar Bear Lord Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Combinable in Anvil",
+      "",
+      "§7Item skins give your gear a fresh",
+      "§7new look! Apply them just like an",
+      "§7enchant book using the anvil.",
+      "",
+      "§7This skin can be applied to §6Magma",
+      "§6Lord Helmet§7.",
+      "",
+      "§aThis skin is swappable between 19",
+      "§apolar bear variants!",
+      "",
+      "§d§lMYTHIC COSMETIC"
+    ],
+    "internalname": "MAGMA_LORD_POLAR_LORD",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
+  },
   "MAGMA_LORD_RAGNAROK": {
     "itemid": "minecraft:skull",
     "displayname": "§dRagnarok's Bane Magma Lord Skin",
@@ -176870,7 +176947,7 @@
         "coins": 172,
         "fishing_xp": 1725,
         "xp": 172,
-        "name": "§cfutcracker",
+        "name": "§fNutcracker",
         "render": "@neurepo:mobs/nutcracker.json",
         "panorama": "winter",
         "type": "drops",
@@ -190164,6 +190241,36 @@
       "https://hypixelskyblock.minecraft.wiki/w/Light_Sasquatch_Baby_Yeti_Skin"
     ]
   },
+  "PET_SKIN_BABY_YETI_MASKED": {
+    "itemid": "minecraft:skull",
+    "displayname": "§6Masked Baby Yeti Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_BABY_YETI_MASKED\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"6f621410-a986-3e02-83ee-f94fc9f19d5e\",Properties:{textures:[0:{Name:\"textures\",Signature:\"v+ReFkljPpNm6UUWk23KnYVf0q/QPQynPUJdBiFFxuTlSSDzjXoFxAlZibjVxb+I6elsEW9xi+iWhPnZxncM0jahDrKaty3Mhxk5Ny9wdt5f7qti8YwgPMCtoJU0XvijlFZGAXvSDVrEFm17Fxqqd6jI6bxpdCXlqKkCY0umSklv7CwKy0HQZmKNwD/ZQoUdcIwdluThH8lD4ucSPyjgPV09T2xsGL3h/ck4XX/ZW/hzQi96uOCOmUiu8Ke7+ZDrJtRqTAJxW0OACM6hIVC4K3GTkS6VvTPcww9QBY1xlhrzPCZnva2JkWGaMSiTW+s4BSoA2Oe8K93yEi5M6+nD+GSJqaQtK6n+OVkXjEIu71++FCJDbQngZbUWp47tzFvyWDVt1q5msyje37d9NJB4aqJztrcakn4q92sJEDMjTdgNz3GAny3ongomDZg1b7y2hnISdROLQDeMmqs79wZipkFyxlKv2GsEZVJy+0QomnT16qxkxa3Ol0RVSXZYvzyoGGna6G8kyQ8czIDxThpnGhJOCkJZFcd6DQ9xavUDb7iUlP69v8PGGs9fJSQrI9Cyuuh6tO7IeuiC1Ev1UHuUIg4u/g7RF/3FCUA27/mCdO70U4T6ztKc2Z5ofxV9/7x50SPTx69yv9wCLrhBfNAHDOup9qVF4grR0lHwosbR8Ks=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjEwOTA5MjEyMywKICAicHJvZmlsZUlkIiA6ICI2OTU3YjQyOTZiOTI0NGJkOGQzNWJiZGU4M2JiZDI3OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJjb2xpblBBUEEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjBiNzhiNTlkMzg4MWMxMWJmZWU5NGRhYTI3NmE2ODIxMTcwNzIyOWQ1OTg1NTE0YmMwNmM4YWY4MWJjOGIwMiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to §aBaby\",7:\"§aYeti§7 pets.\",8:\"\",9:\"§aThis skin will allow you to swap\",10:\"§abetween 21 masked yetis!\",11:\"\",12:\"§eRight-click on your summoned pet to\",13:\"§eapply this skin!\",14:\"\",15:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Masked Baby Yeti Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Consumed on use",
+      "",
+      "§7Pet skins change the look and",
+      "§7particle trail of your pet but only",
+      "§7one skin can be active at a time!",
+      "",
+      "§7This skin can only be applied to §aBaby",
+      "§aYeti§7 pets.",
+      "",
+      "§aThis skin will allow you to swap",
+      "§abetween 21 masked yetis!",
+      "",
+      "§eRight-click on your summoned pet to",
+      "§eapply this skin!",
+      "",
+      "§6§lLEGENDARY COSMETIC"
+    ],
+    "internalname": "PET_SKIN_BABY_YETI_MASKED",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
+  },
   "PET_SKIN_BABY_YETI_MIDNIGHT": {
     "itemid": "minecraft:skull",
     "displayname": "§dMidnight Baby Yeti Skin",
@@ -193840,6 +193947,39 @@
       "https://hypixelskyblock.minecraft.wiki/w/Anubis_Golden_Dragon_Skin"
     ]
   },
+  "PET_SKIN_GOLDEN_DRAGON_BABY": {
+    "itemid": "minecraft:skull",
+    "displayname": "§4Baby Golden Dragon Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_GOLDEN_DRAGON_BABY\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"96ac8f96-b34d-3c59-97e5-72e0742ebb8d\",Properties:{textures:[0:{Name:\"textures\",Signature:\"InSYcMCjj2E/jRI3NV+alQ2sCrm6MVRW9do5fvmBWk/9WrkzJVf7Bx6KxjrnsATfOS0tww7Tdz5RlXpg1iDKYRo6CyGVw1OfXH51GTzbv5B659IBrHIh47KrBQBnrai3B22xCbkN145J09/y86u6yt+r9ZJC/MsROBt24Hh5Rn2Yl7YoxK0nf3HTNfCaKopVBl1CnJ0JUafsdfjMS/23RuRGzImG/e+0xo2q25VPDJCokS62QGK1Czpok07RCLJGCqwE9Ic6L9G9RGsp67LUnZ4sSwpzeTcm1qLeyLvRThgeGEmGfiaprqYYZ1nhSRTavMKr3OM5t8y7HHgQsqX8Z37BgUAGqlHH5tlW8KZyO2iSvF3OUQFmotLHJQaoOik8hmc63ceuAso4Sn+R6YfffFgpXozFEnxnWi7vBsjm/T0gi6Z4LYggQpwxRSjthOnvGQ4bUsXcDTU2RvXWWauP/K4LLoRh++X3Z0E20jzbBu9RLcWesnokonzqurlZLSAhJMX45fFktTUYD/knz6Ah/XKJu2gEfOjPsdG/iaQJ19s4I2ya9W5yJU4aeKO8BNPr3gn5yefKbHR98SkLtjWQh61RdCJ5d/XbP3+h8dAu+KWChUPz3LPmHxcovyYyZRJ6L6luGgGT526UJjWHxlgOHToFZhVydL90s/BlNStmTSw=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjEwMzYyOTU3NSwKICAicHJvZmlsZUlkIiA6ICIxMDJiMWQxOGFhZTg0ZjQzYWMyYTY1MjQyNzdjMDU0NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNeXRob2xvdGwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTQyMDg3NTljNTgxZGVmZmU2OWYxMzdmMWMwOTlhYWFiYTdkNGE0YWRkOGQ3YjIyNWZlYThhNTQ4Y2IyZGVlOCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aGolden Dragon§7 pets.\",8:\"\",9:\"§aFeatures!\",10:\"§8▶ §7This skin is swappable between §a19\",11:\"§7animated baby dragons!\",12:\"§8▶ §7Displays your cosmetic §aPet Level\",13:\"§7above your pet!\",14:\"\",15:\"§eRight-click on your summoned pet to\",16:\"§eapply this skin!\",17:\"\",18:\"§4§lULTIMATE COSMETIC\"],Name:\"§4Baby Golden Dragon Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Consumed on use",
+      "",
+      "§7Pet skins change the look and",
+      "§7particle trail of your pet but only",
+      "§7one skin can be active at a time!",
+      "",
+      "§7This skin can only be applied to",
+      "§aGolden Dragon§7 pets.",
+      "",
+      "§aFeatures!",
+      "§8▶ §7This skin is swappable between §a19",
+      "§7animated baby dragons!",
+      "§8▶ §7Displays your cosmetic §aPet Level",
+      "§7above your pet!",
+      "",
+      "§eRight-click on your summoned pet to",
+      "§eapply this skin!",
+      "",
+      "§4§lULTIMATE COSMETIC"
+    ],
+    "internalname": "PET_SKIN_GOLDEN_DRAGON_BABY",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
+  },
   "PET_SKIN_GOLDEN_DRAGON_SWAP_PLUSHIE": {
     "itemid": "minecraft:skull",
     "displayname": "§4Super Plushie Golden Dragon Skin",
@@ -196403,6 +196543,33 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Baby_Emperor_Penguin_Skin"
     ]
+  },
+  "PET_SKIN_PENGUIN_KING": {
+    "itemid": "minecraft:skull",
+    "displayname": "§5King Penguin Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_PENGUIN_KING\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"251eb3e9-86ee-3ddf-8c31-e5a23239f479\",Properties:{textures:[0:{Name:\"textures\",Signature:\"rzccbEVvkvoheTUlwgLZycmk5Pj2zVbaspLDyDz5L7Y+g4rYZEGYkymQibXYXiob6qHaD02mmF2m+YXqLvPaJ9lBhf5MJqF26ql/6NvQ2eHwSu1bV7Dk53W85FC71bH+kGK5aY8AWYmQhm5hDdmKqjegn0rZahRcOeg6AZ1REtJwd6/lBXuqSwQRugYJNZqIfAKGr7KDJ/ouoqZgFM0ts7tyc/DI44ewmcetn21YeARjZD+hvOpu4cHe8g+98uKW9LjAxs+/JT85kRyDa6Bn8CrVs07JJ63lObgj30jqpLxoqII9+5IMmJJZCV+vaxv9l92RqzK4dPxY6YXoPezndTYZ6yadPSYcdsm8e/g213meFCeNXgy0WDVOePYVFmd/ehu5xjqPYY5Bzlkwd/CVB8wFTWSC2cAEFtUNt7iZ+refQyKRnMBfs2nU9RHCkaZxJWISvDcBq6um4F9GqNKEwrUfzZfn4SGLj57+9J1NDipuUIKImo0DFxAIdOxqoYUkMIzt7V4hmMsKRrmx01rW4qMoP+FcDuWRJ3TLZAvmX8EtMKQMVBTD+c2bAs/8h104KoZ9I8rLN2/Hbvxn9hH2DRO89m85JHjCJAEjytGsaX57Gw13UMiSBtATteFuFOGmwqhaJRCcpkypmSlxwBPyNEO3kIScJ4atzf6nku7I7t0=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjEwODU5Nzk4OCwKICAicHJvZmlsZUlkIiA6ICI0MmU4MDAxM2I3ZWE0Y2FkYmE1NDJhZWJmNDVhNjBkMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJUYW1hcmlpaWlpaSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hZmYxYzMyYzllZmIyOTljYTcyMzk2Nzg5YmYxZWYxMTNjYmE5ZDA4MjAyZmYwMmQxNDNkMWQwZTJiYzdkY2E3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aPenguin§7 pets.\",8:\"\",9:\"§eRight-click on your summoned pet to\",10:\"§eapply this skin!\",11:\"\",12:\"§5§lEPIC COSMETIC\"],Name:\"§5King Penguin Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Consumed on use",
+      "",
+      "§7Pet skins change the look and",
+      "§7particle trail of your pet but only",
+      "§7one skin can be active at a time!",
+      "",
+      "§7This skin can only be applied to",
+      "§aPenguin§7 pets.",
+      "",
+      "§eRight-click on your summoned pet to",
+      "§eapply this skin!",
+      "",
+      "§5§lEPIC COSMETIC"
+    ],
+    "internalname": "PET_SKIN_PENGUIN_KING",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
   },
   "PET_SKIN_PENGUIN_SLED": {
     "itemid": "minecraft:skull",
@@ -267511,6 +267678,47 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Water"
     ]
+  },
+  "STATION_BARN_SKIN": {
+    "itemid": "minecraft:skull",
+    "displayname": "§6Station Barn Skin",
+    "nbttag": "{ExtraAttributes:{id:\"STATION_BARN_SKIN\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"5d6bce5f-87b0-3b8c-a937-a6720afd96ef\",Properties:{textures:[0:{Name:\"textures\",Signature:\"AHsaQckQix7lJsNiWiocWcMYH/RU7pKpX9m2wCJzexRLZYXt/lBP7RBWUYAzb/nblMvr1k5XMU3rZJ32eytV6sexyvGxK7zOprUc2sXSSZRMvjlo1mMvWpRoHg2hA+OAkeOnbso0910nioEFiu66nxkTg6LVi9DWomw6djNHNjSbfT5k0cXpuBq4/HMEQB6Id7oGSiCCWBD/ZbUXjhRAYGgZmYOoI7YC+VBTNdn68hpzisbN59BBcN95E9hdQE6jis+UC+Uh2Hk3PYcf8mBfxBqU74yfPFxu/gzLHe52lXxj9oILLVGRQ+x+8BsNJAhYVwg9k43sVfGS6Q719FX/cAbpPRSzk/vAOP3mHzUmOhYFYZosQqwwmQqpJtIkhtNl6VI1emYSFXK7f/r39reoW7nhJdu22lRupvOm9gI5vzb57u8oCydji30NvENGVuejmmdcgfR4gDsh6z4iOUUX7ZN6eXyE82DUulpO4VdFZeU57HiYZ7yAIb4hNX9U3yXXhi6a84PdWeTt1vP8JHMi4ks0lWA8Zz8jiFogR5zP38ZfOzmAsDko9KsClLH7o6+78YHMlThRgkGbNTv+nYNt4F28YXK3nUGaKNQ/MeJm08DvQVLSqDcK6DjrOPiUavwcOVJg+lwCcbP9vP6J2wX7jFvuGojfCY63EEUV3BBGUbQ=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NzQ1MDU0ODQyMSwKICAicHJvZmlsZUlkIiA6ICJiMWQ4MTJlYzI4YTU0NDNhOTUxODhmNDkyZjVjYzIyMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhMyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80MTUzZmJlOWNlN2UxM2QzNTFkZmJkMWUyNzE1YTdmOTE1ZGFkYmIyMDBjODg4NzEzYjRhYjlkOTJmNzkwMzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Consume this item to unlock the\",1:\"§6Station Barn Skin §7on §aThe Garden§7!\",2:\"\",3:\"§eClick to consume!\",4:\"\",5:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Station Barn Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§7Consume this item to unlock the",
+      "§6Station Barn Skin §7on §aThe Garden§7!",
+      "",
+      "§eClick to consume!",
+      "",
+      "§6§lLEGENDARY COSMETIC"
+    ],
+    "internalname": "STATION_BARN_SKIN",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
+  },
+  "STATION_GREENHOUSE_SKIN": {
+    "itemid": "minecraft:skull",
+    "displayname": "§6Station Greenhouse Skin",
+    "nbttag": "{ExtraAttributes:{id:\"STATION_GREENHOUSE_SKIN\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"561123be-f0b5-3760-9601-907be9e491cd\",Properties:{textures:[0:{Name:\"textures\",Signature:\"xjARX+jVGc2yUncu9vF2uXhibf6TDbj5E2uNlNr49unFjXKkO1BNHKJStXBszJLov2ZncB17tehv7Kp7hGC4K2iRFGL+C5H/1kUwAnDXvHRleUf0n/Yv+7lYQL42jfJYDVpRkvxYo4VQuh0pv9HO6jfR62ExvwDN0d9A/0W8Rm4T8df56rLUoi4ERcwxDtlKCHt4N5S6/LPCSSQjIuhIrJ4moFLzwo5qWedKPSr2eU1r83Pf1uHKNGX5IEKDVWTsIcowK7tiv/Oi7G64vNr5UDvwTrdzz2i4da+L+ieHVsRPR5ewM6z3VoaellyS5JDE8ZxyYEyWRvNbT16IPhZ4mjEnSTOZAHDlZC3xEAqNklsdSEaHG6ZEEze7zrlZewN69N1cAg3fQx+SwXs8gDApmB7LdiFjXJLLmQGCPDez79rMEmu9UiLrEVtxdyVRlife1fV2YI7mjRMuYHXS6nEnDQH7cp0PbbicrdxvRPaQiuL1BN7FSKVOjJhNahIUSp1B4aRvck6F9woUv6M98fiaNuBUNp6znPd4dHjIb2tCxIFuPGchedLMKvqvgap20knUMs0XRiYH/XGlM1/NMRnAAX2kggSzXlKTjaiJ+ZXxjpSxdWrPdqWRzFBg/ZEV7ZybFWm5dD3WcBJK+d1XPF1Z9Kjr2OJj3w+W6me8af9Twq8=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NzQ1MDU0OTgzMSwKICAicHJvZmlsZUlkIiA6ICI0MmU4MDAxM2I3ZWE0Y2FkYmE1NDJhZWJmNDVhNjBkMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJUYW1hcmlpaWlpaSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83Y2ZhODMyY2IzMTVhNmQ2ZDY4ODU2ZGU1YmUwMWZhMGRlOGU1Y2JkYWNmZjJiZTVmODJmODdlNmEwYWE0MWYyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Consume this item to unlock the\",1:\"§6Station Greenhouse Skin §7on §aThe\",2:\"§aGarden§7!\",3:\"\",4:\"§eClick to consume!\",5:\"\",6:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Station Greenhouse Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§7Consume this item to unlock the",
+      "§6Station Greenhouse Skin §7on §aThe",
+      "§aGarden§7!",
+      "",
+      "§eClick to consume!",
+      "",
+      "§6§lLEGENDARY COSMETIC"
+    ],
+    "internalname": "STATION_GREENHOUSE_SKIN",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
   },
   "STEAK_STAKE": {
     "itemid": "minecraft:cooked_mutton",
