@@ -66194,8 +66194,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Cursed_Skull_Skin"
+    ]
   },
   "DIVAN_DRILL": {
     "itemid": "minecraft:diamond_pickaxe",
@@ -71646,8 +71648,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Twilight_Dye"
+    ]
   },
   "DYE_WARDEN": {
     "itemid": "minecraft:skull",
@@ -158656,8 +158660,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Polar_Bear_Lord_Skin"
+    ]
   },
   "MAGMA_LORD_RAGNAROK": {
     "itemid": "minecraft:skull",
@@ -190268,8 +190274,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Masked_Baby_Yeti_Skin"
+    ]
   },
   "PET_SKIN_BABY_YETI_MIDNIGHT": {
     "itemid": "minecraft:skull",
@@ -193977,8 +193985,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Baby_Golden_Dragon_Skin"
+    ]
   },
   "PET_SKIN_GOLDEN_DRAGON_SWAP_PLUSHIE": {
     "itemid": "minecraft:skull",
@@ -196568,8 +196578,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/King_Penguin_Skin"
+    ]
   },
   "PET_SKIN_PENGUIN_SLED": {
     "itemid": "minecraft:skull",
@@ -267696,8 +267708,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Station_Barn_Skin"
+    ]
   },
   "STATION_GREENHOUSE_SKIN": {
     "itemid": "minecraft:skull",
@@ -267717,8 +267731,10 @@
     "clickcommand": "",
     "crafttext": "",
     "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
-    "infoType": "",
-    "info": []
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Station_Greenhouse_Skin"
+    ]
   },
   "STEAK_STAKE": {
     "itemid": "minecraft:cooked_mutton",
