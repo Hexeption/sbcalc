@@ -194024,8 +194024,8 @@
   },
   "PET_SKIN_GOLEM_END": {
     "itemid": "minecraft:skull",
-    "displayname": "§5End Golem Skin",
-    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_GOLEM_END\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7a8e0257-7692-3c64-98a9-abebec43b687\",Properties:{textures:[0:{Name:\"textures\",Signature:\"iT/AaHU4VCGF9aQ27MDxfT0qudHCXudg+fJWzWMsknyUC7kR49Ud9ScmUhx12eXMdV3VN8Ox9reRyLTbI8mNIoOzkxXxMEYYu2Or0rjHsL8VVCkxZ4n6dEgj6gzoxCyY39jf3Tudkssgvrpb4Yp3+djt1QEQi62MVkfG6XAqXd/BdbcY4Dkl+qjA+iNWlSYNH3vE+Em3QEesF9uW6vpExFIRFkKQWvZMW5JZztgA9n8y1NJERS3nTpZ07SYnY/sS8zHnBL5P2tkCQ7kJh1o/s5t73wV+RCpeNaqlcuOLjOX4ObqGNyQVh13wcsLZhuTTZAZQKazKno4NBtkc1SxWn2ijGyJ0Isc8fX7axrrWAeiA8MXhJHSFsoGNIG8CuVJFPSOBsmyaKfIORvivZL83M24qr6r06G4Id3EdtoAWeznEiB0FWcz0/PcM/ooWa2j7cRPeNUJWYrmlpLe97eoKZUbrk9ktxvcy8bo40wTDJ9NQfzWQuwAms3b+Wyr76RqQzeUbBYYEjl+Rh7dAw1kFhP60FjCZIQxsMIQR9HJWymSdX6rqXuEEibDQkMY/Qk3U23WE9CvMS79RiWCc+/HeZIayJsjdCnKhTlzyV6cEDUkYoh4cs2oLRlqwkq4PU9gEU8alpHzVbuCk48vHv4AjIiJ/S1HtNbBZXYHkmiD1CJQ=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcxMzM2NDI1ODc5MywKICAicHJvZmlsZUlkIiA6ICI1OGZmZWI5NTMxNGQ0ODcwYTQwYjVjYjQyZDRlYTU5OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTa2luREJuZXQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmQwNmUwNjM2NGZkZDc2ZjUyNGRjZDQ4YzIyYzc0MzA2ODYwNGJkZTg4OTYxNGFhYWM2MTg4YjlhMDliNjAzNyIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to\",7:\"§aGolem§7 pets.\",8:\"\",9:\"§eRight-click on your summoned pet to\",10:\"§eapply this skin!\",11:\"\",12:\"§5§lEPIC COSMETIC\"],Name:\"§5End Golem Skin\"}}",
+    "displayname": "§5End Iron Golem Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_GOLEM_END\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7a8e0257-7692-3c64-98a9-abebec43b687\",Properties:{textures:[0:{Name:\"textures\",Signature:\"iT/AaHU4VCGF9aQ27MDxfT0qudHCXudg+fJWzWMsknyUC7kR49Ud9ScmUhx12eXMdV3VN8Ox9reRyLTbI8mNIoOzkxXxMEYYu2Or0rjHsL8VVCkxZ4n6dEgj6gzoxCyY39jf3Tudkssgvrpb4Yp3+djt1QEQi62MVkfG6XAqXd/BdbcY4Dkl+qjA+iNWlSYNH3vE+Em3QEesF9uW6vpExFIRFkKQWvZMW5JZztgA9n8y1NJERS3nTpZ07SYnY/sS8zHnBL5P2tkCQ7kJh1o/s5t73wV+RCpeNaqlcuOLjOX4ObqGNyQVh13wcsLZhuTTZAZQKazKno4NBtkc1SxWn2ijGyJ0Isc8fX7axrrWAeiA8MXhJHSFsoGNIG8CuVJFPSOBsmyaKfIORvivZL83M24qr6r06G4Id3EdtoAWeznEiB0FWcz0/PcM/ooWa2j7cRPeNUJWYrmlpLe97eoKZUbrk9ktxvcy8bo40wTDJ9NQfzWQuwAms3b+Wyr76RqQzeUbBYYEjl+Rh7dAw1kFhP60FjCZIQxsMIQR9HJWymSdX6rqXuEEibDQkMY/Qk3U23WE9CvMS79RiWCc+/HeZIayJsjdCnKhTlzyV6cEDUkYoh4cs2oLRlqwkq4PU9gEU8alpHzVbuCk48vHv4AjIiJ/S1HtNbBZXYHkmiD1CJQ=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcxMzM2NDI1ODc5MywKICAicHJvZmlsZUlkIiA6ICI1OGZmZWI5NTMxNGQ0ODcwYTQwYjVjYjQyZDRlYTU5OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTa2luREJuZXQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmQwNmUwNjM2NGZkZDc2ZjUyNGRjZDQ4YzIyYzc0MzA2ODYwNGJkZTg4OTYxNGFhYWM2MTg4YjlhMDliNjAzNyIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to §aIron\",7:\"§aGolem§7 pets.\",8:\"\",9:\"§eRight-click on your summoned pet to\",10:\"§eapply this skin!\",11:\"\",12:\"§5§lEPIC COSMETIC\"],Name:\"§5End Iron Golem Skin\"}}",
     "damage": 3,
     "lore": [
       "§8Consumed on use",
@@ -194034,7 +194034,7 @@
       "§7particle trail of your pet but only",
       "§7one skin can be active at a time!",
       "",
-      "§7This skin can only be applied to",
+      "§7This skin can only be applied to §aIron",
       "§aGolem§7 pets.",
       "",
       "§eRight-click on your summoned pet to",
@@ -200885,6 +200885,37 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Spirit_Wolf_Skin"
     ]
+  },
+  "PET_SKIN_WOLF_TACTICAL_CANINE": {
+    "itemid": "minecraft:skull",
+    "displayname": "§6Tactical Canine Wolf Skin",
+    "nbttag": "{ExtraAttributes:{id:\"PET_SKIN_WOLF_TACTICAL_CANINE\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"e58ed3f2-9579-342a-8846-3c6671f0d8d1\",Properties:{textures:[0:{Name:\"textures\",Signature:\"jG7pOIDU+jlnnEc/NOJZrrqIKhcJCtNtYhhGlm1s66eBiSh9fD7JRRaW6LyL2ju0J/iHhsgwScFQMj1zXmOKs7/HFcO60BFi127TPYUlsJ+kqkvmq4NJI/BMoVt6+AIfnhvCYgba0ou4d4GES2hk2qO94+WiOJX2ZIb8GhTIoG2zft/kwHN/6g/nCE7eT6Fd2Taz+j2itDOjSrr4TkG669/+MVAlwPXXJ7GP295Km2Ej96YuozWdc9K4A3qVHFaJujjf5BTAyKRe25uMsWaomIrKj2k0NGw+juj1YHGqH0yGq/5gvM6g8j6zL2OVDj2cAtLZd7C6Hs6jj25HvRbvc80bhiaRg+zWRGEbUTx6XlGuWWbeKXD7Z0gSoQ/h7pbBZsQYExZl5f834wDXeumRpdLtr8yaT/Zi4NiDhCzVboemM8eg+BE3YNaWA3sqkhVdos9roCe1fZdhG5ZqewK2vZMiGDZVVt3Gi+5uGeHSTFEy6YVeikUAm3abVWJPob74DtSWF9NIo+BTRDo272avImtXBqgwK9uCRVEbB9Q9iF6Z6jE7mpI17yuwyD5AYm1/eamI4pm2BSN5WAUbRqjkJ4tQDHHCxy6rlVUXgnSCfjgaKb842e7vjAVZ8MgL3gxGsDt+sA2tLJfvogIjDnp8Sdwvo+0g2jFS38bh2Todo1c=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5Nzc2NjkyNDE4OSwKICAicHJvZmlsZUlkIiA6ICJlMzk2ODc4MjUwZWM0MmFkOWFmZTJjNDExYjM4NjFiYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJlY2xpcHNlaXNvZmZsaW5lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2YxYWRlYWUxNWUzNzkyMjRjYWMzODljNjNjNTIxNjVkYmMwNzU3OWU1OTkxMDU1ODM5ZTk3MTM1MDIyNjc4NGYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Consumed on use\",1:\"\",2:\"§7Pet skins change the look and\",3:\"§7particle trail of your pet but only\",4:\"§7one skin can be active at a time!\",5:\"\",6:\"§7This skin can only be applied to §aWolf\",7:\"§7pets.\",8:\"\",9:\"§aThis skin is swappable between 12\",10:\"§atactical variants that change\",11:\"§adepending on the time of day!\",12:\"\",13:\"§eRight-click on your summoned pet to\",14:\"§eapply this skin!\",15:\"\",16:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Tactical Canine Wolf Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Consumed on use",
+      "",
+      "§7Pet skins change the look and",
+      "§7particle trail of your pet but only",
+      "§7one skin can be active at a time!",
+      "",
+      "§7This skin can only be applied to §aWolf",
+      "§7pets.",
+      "",
+      "§aThis skin is swappable between 12",
+      "§atactical variants that change",
+      "§adepending on the time of day!",
+      "",
+      "§eRight-click on your summoned pet to",
+      "§eapply this skin!",
+      "",
+      "§6§lLEGENDARY COSMETIC"
+    ],
+    "internalname": "PET_SKIN_WOLF_TACTICAL_CANINE",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
   },
   "PET_SKIN_WOLF_ZODIAC": {
     "itemid": "minecraft:skull",
@@ -238543,7 +238574,7 @@
   "SHADOW_ASSASSIN_HOT_HEAD": {
     "itemid": "minecraft:skull",
     "displayname": "§6Hot Head Skin",
-    "nbttag": "{ExtraAttributes:{id:\"SHADOW_ASSASSIN_HOT_HEAD\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"ebba8035-e80b-3d4f-9ba7-0394ec312378\",Properties:{textures:[0:{Name:\"textures\",Signature:\"Ik0pTwO85F1sesh1nH/Y/I4dasMZLp2qfxQfHmA/OzHsRoLPAK+8AvGYzJCyVOm1dnzlSm2e/TWfEEhata/q+JUCZ9telZeKz0IrNaKidNU9URuyCZdCPM2AMCmpa3+C6bAR2JqHcTjOylc+1nRKlwcn5gXIwWHbtc6aT/CPJj2ZcHWty2bLeco0cURVRNgZXeygHhrrBeqsBJZ0vdk5WgTRR5hzuRkARf8rfRSZcIRLtbb0oiS90vBdjHkOJgvBNHhKpJzAZpxu2EhBYEcgCtYeheeZVN7Jqtr18FudOMD6KwyIaqrCjGu0g0kvCeVyc7vZ2Ry+L7WJ4UNeHWgdpXus12Exd79NNrRDZeXw+khLqbT0aJ5iOdIOYKo3fy0sFTyWDHLx28q1A2/cRTCmEgZMyDGNWzIzH1RaMIAOqpQD8tHQT66Wby3X8fWICMeSSFGzq05uscs7P49lggRq9WIc6TXT7+CG1bksiEfcjCaRTjRUoCx5m1tgEIG9lF/XhG+f99bjOeZ1VUFCbnktkV1Zet1qPVza/Z3Fl2tAjW5xTavIwPBABXybwRPtijjQ3+bqTjWToAXMzW9NDkYW67LBCke+CQ2OF7Wvtpjl8kt8WwGpZLv1e5o+g0tJRgBQpiQnvy5rt8lfznWlmpyxjeZbwcHEzYyuVjex4RjVYgo=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NzQ3MTU2Njk0MCwKICAicHJvZmlsZUlkIiA6ICIwOGJjNjM4MWRmODA0YWZlOWQ3NDljY2M4M2Q5YTczMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJSYWluYm93QWNlRHJhZ29uIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U2MzU4YTc3NmU3ZWYxZmRhN2VkYzM5OGU4YmJlYzI4YmE1OTJkOTUwNTg2MDQwZTM3ZjJlNTk1MzNiZjYzNmEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §5Shadow\",7:\"§5Assassin Helmet§7.\",8:\"\",9:\"§aThis skin is swappable between 21\",10:\"§ahot headed variants!\",11:\"\",12:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Hot Head Skin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SHADOW_ASSASSIN_HOT_HEAD\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"ebba8035-e80b-3d4f-9ba7-0394ec312378\",Properties:{textures:[0:{Name:\"textures\",Signature:\"Ik0pTwO85F1sesh1nH/Y/I4dasMZLp2qfxQfHmA/OzHsRoLPAK+8AvGYzJCyVOm1dnzlSm2e/TWfEEhata/q+JUCZ9telZeKz0IrNaKidNU9URuyCZdCPM2AMCmpa3+C6bAR2JqHcTjOylc+1nRKlwcn5gXIwWHbtc6aT/CPJj2ZcHWty2bLeco0cURVRNgZXeygHhrrBeqsBJZ0vdk5WgTRR5hzuRkARf8rfRSZcIRLtbb0oiS90vBdjHkOJgvBNHhKpJzAZpxu2EhBYEcgCtYeheeZVN7Jqtr18FudOMD6KwyIaqrCjGu0g0kvCeVyc7vZ2Ry+L7WJ4UNeHWgdpXus12Exd79NNrRDZeXw+khLqbT0aJ5iOdIOYKo3fy0sFTyWDHLx28q1A2/cRTCmEgZMyDGNWzIzH1RaMIAOqpQD8tHQT66Wby3X8fWICMeSSFGzq05uscs7P49lggRq9WIc6TXT7+CG1bksiEfcjCaRTjRUoCx5m1tgEIG9lF/XhG+f99bjOeZ1VUFCbnktkV1Zet1qPVza/Z3Fl2tAjW5xTavIwPBABXybwRPtijjQ3+bqTjWToAXMzW9NDkYW67LBCke+CQ2OF7Wvtpjl8kt8WwGpZLv1e5o+g0tJRgBQpiQnvy5rt8lfznWlmpyxjeZbwcHEzYyuVjex4RjVYgo=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NzQ3MTU2Njk0MCwKICAicHJvZmlsZUlkIiA6ICIwOGJjNjM4MWRmODA0YWZlOWQ3NDljY2M4M2Q5YTczMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJSYWluYm93QWNlRHJhZ29uIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U2MzU4YTc3NmU3ZWYxZmRhN2VkYzM5OGU4YmJlYzI4YmE1OTJkOTUwNTg2MDQwZTM3ZjJlNTk1MzNiZjYzNmEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §5Shadow\",7:\"§5Assassin Helmet§7 and §6 Shadow\",8:\"§6Assassin Helmet§7.\",9:\"\",10:\"§aThis skin is swappable between 21\",11:\"§ahot headed variants!\",12:\"\",13:\"§6§lLEGENDARY COSMETIC\"],Name:\"§6Hot Head Skin\"}}",
     "damage": 3,
     "lore": [
       "§8Combinable in Anvil",
@@ -238553,7 +238584,8 @@
       "§7enchant book using the anvil.",
       "",
       "§7This skin can be applied to §5Shadow",
-      "§5Assassin Helmet§7.",
+      "§5Assassin Helmet§7 and §6 Shadow",
+      "§6Assassin Helmet§7.",
       "",
       "§aThis skin is swappable between 21",
       "§ahot headed variants!",
@@ -253010,6 +253042,31 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Snowman_Minion_Skin"
     ]
+  },
+  "SNOWRIDER_RUNE;3": {
+    "itemid": "minecraft:skull",
+    "displayname": "§b◆ Snowrider Rune III",
+    "nbttag": "{ExtraAttributes:{id:\"SNOWRIDER_RUNE;3\",runes:{SNOWRIDER:3}},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"fc4b1372-d8a4-38ae-b44f-c9b2c32389ac\",Properties:{textures:[0:{Name:\"textures\",Signature:\"XlneO0/mMFzbvJAJnvsMTkV6+IZ5NfofJTswHxPXtDM/K5KPTvplGNASk40VGljWy2CfoEDZMlV2zOhiwBdRooLzGl0oVXfUpn/WjM1pa4aPlDYo7IMDUzLelLQiFSQc81x3DCzJdYVZkVI2GCtxOSSwtMkrycoebkfljPJHNlaMHuZutV1HLVu+UdGuXgrTWhaQdAo7cKvovWpQrpHNzBZkswsWNvEE6diU3PwGI48BlDL4pEduNiOVNKZMjl+DM22q4fxD4pWxbW3CoAcj+Ev1Cjx0U+i5QtOEcY0oJ0F11iM3hT0tVjaqMF7tpyHazaTmMeODagRdSpiyqvRSBi2wRcasSwKcY1yRoVsVnKhR91Pil2+RBACcrx6azpIGJ18mlnPtVBGa2FMDRHQ7/2njy7WsyiwIB4j+oKltrYgII8rTnTEeN374ppXCzFzod3XT/SNlznavIMLidLLFkUJH9GSjafTPKVlHfAdZbe+RJEM+gvcM+HFG+dhXZsivzDpsSy+AMzYNTVxsHcK70AxzB4ri4WXnpxpbcM9HfmAU3V35Q+HG6nkIfk+YcmqbGvcW2k65qDyVfD2OiONIlRmyx2NKtP1GhgnEEvuUI0SK+jipYqp0v5+r6mYK4fM7vJaaegIJT3Cw78I8pFB55Z1zXYhD245ADWOVwpgdJJY=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NzQ2NjM4MTA0OCwKICAicHJvZmlsZUlkIiA6ICJhYzY1NDYwOWVkZjM0ODhmOTM0ZWNhMDRmNjlkNGIwMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGFjZUd1cmxTa3kiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODUyMzZkNjE5MWVmNjY5YjQ5NzViNjJjNGRjNzU0ZTg0MWRjMDdhNGFiNDIyMjE4OTA3OTFjZTM5ZmM2ZTY5NSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Requires level 0\",1:\"§8Chestplates\",2:\"\",3:\"§7Let the magic of St. Jerry carry you\",4:\"§7around this world. Obtained from the\",5:\"§7Taylor Winter 2026 Bundle.\",6:\"\",7:\"§7Apply this rune to chestplates at the\",8:\"§7Runic Pedestal!\",9:\"\",10:\"§6§lLEGENDARY COSMETIC\"],Name:\"§b◆ Snowrider Rune III\"},ench:[]}",
+    "damage": 3,
+    "lore": [
+      "§8Requires level 0",
+      "§8Chestplates",
+      "",
+      "§7Let the magic of St. Jerry carry you",
+      "§7around this world. Obtained from the",
+      "§7Taylor Winter 2026 Bundle.",
+      "",
+      "§7Apply this rune to chestplates at the",
+      "§7Runic Pedestal!",
+      "",
+      "§6§lLEGENDARY COSMETIC"
+    ],
+    "internalname": "SNOWRIDER_RUNE;3",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
+    "infoType": "",
+    "info": []
   },
   "SNOW_BALL": {
     "itemid": "minecraft:snowball",
@@ -309958,6 +310015,36 @@
         "overrideOutputId": "WOLFHOUND_LEGGINGS"
       }
     ]
+  },
+  "WOLFHOUND_TACTICAL": {
+    "itemid": "minecraft:skull",
+    "displayname": "§4Tactical Wolfhound Helmet Skin",
+    "nbttag": "{ExtraAttributes:{id:\"WOLFHOUND_TACTICAL\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"564b5aa8-fe72-36fe-9100-76983296dd7b\",Properties:{textures:[0:{Name:\"textures\",Signature:\"YntGqxnXomu+Gymn6GNe/lf1IOxeFxi6O2S8ojjj6mcpbiH4dUvbq+LCta/1zxksF+UdADq8lVt9f4Snd4rWGs3jqvFQNJVvZnT5W/Eau+KcYwMekwVn5UDQnF+3FGMefNAx9DzNBV3JCvM4m6VM7uVTVt97xJTFknSsL8iETrKs+JaZbev70fLZgtXh/sXPFz86eVJeP8KfMKK6stg/3kkqjEcGAzsVnDMJIbfNGZz355c62+bdSfVlXhEnJ9XqhSf6AV996Nn2MNkam6FVHwHbXeqbBNHDFoBEn0/yCLg9++fFAykqvyNMTYYGoMFum+tR7rrjkpVj6xuzpNUbyy/HtSG3ZwPTquHQFqAtAF1ZAfAF02ImQG7nz7GjvZf3r8xncbaqo2JIgi8xFJ7TT03ZPo+5MklRrH/aNJcGKhVK/SexicGogdOXG0BlMzg1hm0Q6TLup4loappvIQU/n/zO3tn6/pP+9XS6ewtWqHEEC2P65jwCSGH9cRXxwwm1fVG7enTEYisxiKdiEmTUMqBbekUB/yHT27yfoVi/CRF6W9Zr/nLklv8osPPe44bUuhVRO+Z8bp8TlJsu3y7mCobrVbUpbdB/uKIkD1DaXCvEAcOyPMTKaBU0trfQnBgiheCaYtSIwjrcgMOUnirSRbYtxNvxSg/JnpXIK1QNlPI=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NzYyMDg4MzI1NSwKICAicHJvZmlsZUlkIiA6ICI3NjFjOTZhOTgzNzc0ODUwODc4ZjgwYWY4MzIyMzgxZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhOCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jOTgzMmY3NzVlNGE2OGYyNTA5NDM0YmUzOTA1NzM3YmRlYTZkNjQzOGUwMjM0ZmQ5YTcxMjMxZGViYWNhNmQ3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§7Item skins give your gear a fresh\",3:\"§7new look! Apply them just like an\",4:\"§7enchant book using the anvil.\",5:\"\",6:\"§7This skin can be applied to §6Wolfhound\",7:\"§6Helmet§7 and §6 Wolfhound Helmet§7.\",8:\"\",9:\"§aFeatures!\",10:\"§8▶ §7This skin is swappable between\",11:\"§a216 §7tactical variants.\",12:\"§8▶ §7Keeps track of §fSven Packmaster\",13:\"§7kills while wearing this skin.\",14:\"\",15:\"§4§lULTIMATE COSMETIC\"],Name:\"§4Tactical Wolfhound Helmet Skin\"}}",
+    "damage": 3,
+    "lore": [
+      "§8Combinable in Anvil",
+      "",
+      "§7Item skins give your gear a fresh",
+      "§7new look! Apply them just like an",
+      "§7enchant book using the anvil.",
+      "",
+      "§7This skin can be applied to §6Wolfhound",
+      "§6Helmet§7 and §6 Wolfhound Helmet§7.",
+      "",
+      "§aFeatures!",
+      "§8▶ §7This skin is swappable between",
+      "§a216 §7tactical variants.",
+      "§8▶ §7Keeps track of §fSven Packmaster",
+      "§7kills while wearing this skin.",
+      "",
+      "§4§lULTIMATE COSMETIC"
+    ],
+    "internalname": "WOLFHOUND_TACTICAL",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "infoType": "",
+    "info": []
   },
   "WOLF_ARTIFACT": {
     "itemid": "minecraft:paper",
