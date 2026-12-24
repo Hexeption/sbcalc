@@ -446,13 +446,31 @@ export function SkyblockCalculatorClient() {
             </>
           ))}
       </main>
-      <footer className="workshop-width flex items-center gap-4 text-xs text-muted-foreground border-t py-5 mt-8">
+      <footer className="workshop-width flex flex-wrap items-center gap-4 text-xs text-muted-foreground border-t py-5 mt-8">
         <span className="mr-auto">SkyBlockCalc by hexeption</span>
         <a href="/cookie-policy">Cookies</a>
         <ChangelogDialog />
         <a href="https://github.com/Hexeption/sbcalc" aria-label="GitHub">
           <SiGithub size={17} />
         </a>
+        <p className="basis-full leading-relaxed">
+          SkyBlockCalc is not affiliated with or endorsed by Hypixel, Mojang or
+          Microsoft. Banner adapted from island renders on the{" "}
+          <a
+            className="underline underline-offset-2"
+            href="https://hypixelskyblock.minecraft.wiki"
+          >
+            Hypixel SkyBlock Wiki
+          </a>
+          , used and shared under{" "}
+          <a
+            className="underline underline-offset-2"
+            href="https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          >
+            CC BY-NC-SA 3.0
+          </a>
+          .
+        </p>
       </footer>
     </div>
   );

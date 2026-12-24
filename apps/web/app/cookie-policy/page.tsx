@@ -19,7 +19,7 @@ export default function CookiePolicyPage() {
           </Link>
           <h1 className="text-4xl font-bold">Cookie Policy</h1>
           <p className="text-muted-foreground mt-2">
-            Last updated: December 29, 2025
+            Last updated: December 24, 2026
           </p>
         </div>
       </div>
@@ -87,11 +87,22 @@ export default function CookiePolicyPage() {
           <section>
             <h2 className="text-2xl font-semibold mb-4">Your Data</h2>
             <p className="text-muted-foreground">
-              We take your privacy seriously. All your calculator data (items,
-              quantities, and settings) is stored locally in your browser using
-              localStorage. We do not send your personal recipe data to our
-              servers. Only anonymous usage analytics are collected through
-              Google Analytics.
+              Your calculator data (items, quantities, and settings) is stored
+              locally in your browser using localStorage. If you create a share
+              link, the shared recipe is included in the link and is sent to our
+              server when someone opens it.
+            </p>
+            <p className="text-muted-foreground mt-3">
+              Profile lookup is optional. When you use it, the Minecraft
+              username you enter is sent to our server. We use it to get the
+              player's ID from Mojang and their SkyBlock profiles from the
+              Hypixel API, then send the stored item counts back to your
+              browser. Responses are cached for up to an hour to limit repeat
+              requests. We do not use them to track players.
+            </p>
+            <p className="text-muted-foreground mt-3">
+              If you accept analytics cookies, usage analytics are collected
+              through Google Analytics.
             </p>
           </section>
 
@@ -153,6 +164,10 @@ export default function CookiePolicyPage() {
                   Google's Privacy Policy
                 </a>
                 .
+              </li>
+              <li>
+                <strong>Mojang and Hypixel APIs:</strong> Provide player IDs and
+                SkyBlock profiles when you use profile lookup.
               </li>
             </ul>
           </section>
