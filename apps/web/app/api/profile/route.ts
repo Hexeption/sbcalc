@@ -1,5 +1,6 @@
 import { type PlayerProfiles, type Profile, readStorage } from "@/lib/profile";
 
+// Avoid 502 and 504: Cloudflare replaces their bodies, hiding the message.
 function error(message: string, status: number) {
   return Response.json({ message }, { status });
 }
@@ -19,10 +20,10 @@ export async function GET(request: Request) {
     if (player.status === 404 || player.status === 204)
       return error("Minecraft player not found.", 404);
     if (!player.ok)
-      return error("Minecraft lookup is busy. Try again later.", 502);
+      return error("Minecraft lookup is busy. Try again later.", 503);
     const { id, name: playerName } = await player.json();
     if (!/^[a-f0-9]{32}$/i.test(id))
-      return error("Invalid Minecraft player response.", 502);
+      return error("Invalid Minecraft player response.", 503);
     const response = await fetch(
       `https://api.hypixel.net/v2/skyblock/profiles?uuid=${id}`,
       {
@@ -33,8 +34,13 @@ export async function GET(request: Request) {
     );
     if (response.status === 429)
       return error("Hypixel is busy. Try again in a minute.", 429);
+    if (response.status === 403)
+      return error(
+        "Profile lookup is waiting for Hypixel to approve our API key.",
+        503,
+      );
     if (!response.ok)
-      return error("Hypixel could not load profiles. Try again later.", 502);
+      return error("Hypixel could not load profiles. Try again later.", 503);
     const { profiles }: { profiles: Profile[] | null } = await response.json();
     const available = profiles
       ?.filter((p) => p.members[id])
@@ -50,6 +56,6 @@ export async function GET(request: Request) {
       { headers: { "Cache-Control": "private, no-store" } },
     );
   } catch {
-    return error("Could not reach the profile service. Try again later.", 502);
+    return error("Could not reach the profile service. Try again later.", 503);
   }
 }
