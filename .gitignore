@@ -39,3 +39,6 @@ npm-debug.log*
 
 .agents
 .claude
+
+# Raw art sources (kept local)
+apps/web/assets/
