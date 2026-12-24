@@ -1,5 +1,5 @@
 import { existsSync } from "node:fs";
-import simpleGit from "simple-git";
+import { simpleGit } from "simple-git";
 import { createTimer } from "./log.js";
 
 const REPO_URL =
