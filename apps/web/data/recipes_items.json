@@ -1571,7 +1571,7 @@
   "AMBER_NECKLACE": {
     "itemid": "minecraft:paper",
     "displayname": "§5Amber Necklace",
-    "nbttag": "{ExtraAttributes:{id:\"AMBER_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/amber_necklace\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §6Amber§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC NECKLACE\"],Name:\"§5Amber Necklace\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"AMBER_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/amber_necklace\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §6Amber§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the  §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC NECKLACE\"],Name:\"§5Amber Necklace\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -1582,7 +1582,7 @@
       "",
       "§6Full Set Bonus: Gemstone Gatherer §7(0/4)",
       "§7Grants §6+25 Mining Fortune §7while in",
-      "§7the §5Crystal Hollows§7.",
+      "§7the  §5Crystal Hollows§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -1593,7 +1593,7 @@
     "internalname": "AMBER_NECKLACE",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 5",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Amber_Necklace"
@@ -1691,7 +1691,7 @@
   "AMETHYST_GAUNTLET": {
     "itemid": "minecraft:paper",
     "displayname": "§5Amethyst Gauntlet",
-    "nbttag": "{ExtraAttributes:{id:\"AMETHYST_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/amethyst_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §5Amethyst§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC GLOVES\"],Name:\"§5Amethyst Gauntlet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"AMETHYST_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/amethyst_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §5Amethyst§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the  §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC GLOVES\"],Name:\"§5Amethyst Gauntlet\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -1702,7 +1702,7 @@
       "",
       "§6Full Set Bonus: Gemstone Gatherer §7(0/4)",
       "§7Grants §6+25 Mining Fortune §7while in",
-      "§7the §5Crystal Hollows§7.",
+      "§7the  §5Crystal Hollows§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -1713,7 +1713,7 @@
     "internalname": "AMETHYST_GAUNTLET",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 5",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Amethyst_Gauntlet"
@@ -2205,14 +2205,14 @@
       "§f§lCOMMON"
     ],
     "internalname": "ANVIL",
-    "vanilla": true,
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 42.0.0+mc1.21.7",
+    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Anvil"
     ],
+    "vanilla": true,
     "recipes": [
       {
         "type": "trade",
@@ -4591,7 +4591,7 @@
     "internalname": "BAYOU_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Bayou_Water_Orb"
@@ -4601,9 +4601,9 @@
         "A1": "BUSTED_BELT_BUCKLE:8",
         "A2": "OLD_LEATHER_BOOT:1",
         "A3": "ALLIGATOR_SKIN:8",
-        "B1": "BRONZE_BOWL:16",
+        "B1": "BRONZE_BOWL:32",
         "B2": "WATER_ORB:1",
-        "B3": "TORN_CLOTH:16",
+        "B3": "TORN_CLOTH:32",
         "C1": "CONDENSED_WATER_LILY:1",
         "C2": "RUSTY_COIN:64",
         "C3": "POISON_SAMPLE:1",
@@ -9140,7 +9140,8 @@
         "C3": "DESIGNER_COFFEE_BEANS:8",
         "type": "crafting",
         "count": 1,
-        "overrideOutputId": "BUG_BLENDER;1"
+        "overrideOutputId": "BUG_BLENDER;1",
+        "overrideRecipeId": "BUG_BLENDER"
       }
     ]
   },
@@ -22110,7 +22111,7 @@
   "DIVAN_PENDANT": {
     "itemid": "minecraft:paper",
     "displayname": "§6Pendant of Divan",
-    "nbttag": "{ExtraAttributes:{id:\"DIVAN_PENDANT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/glacite/uncategorized/divan_pendant\",display:{Lore:[0:\"§7Mining Speed: §6+100\",1:\"§7Mining Fortune: §6+25\",2:\"§7Cold Resistance: §b+10\",3:\"§7Gemstones: §8[] []\",4:\"\",5:\"§8Tiered Bonus: Legacy (0/1)\",6:\"§7Grants §5+0.25 Pristine §7and §e+2.5\",7:\"§eGemstone Spread §7while inside the\",8:\"§bGlacite Mineshafts§7.\",9:\"\",10:\"§8§oAn item treasured by the greatest\",11:\"§8§oDwarf who ever lived. Why would he\",12:\"§8§oleave it behind?\",13:\"\",14:\"§eRight-click to equip!\",15:\"\",16:\"§8This item can be reforged!\",17:\"§4❣ §cRequires §5Heart of the Mountain Tier 10§c.\",18:\"§6§lLEGENDARY NECKLACE\"],Name:\"§6Pendant of Divan\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"DIVAN_PENDANT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/glacite/uncategorized/divan_pendant\",display:{Lore:[0:\"§7Mining Speed: §6+100\",1:\"§7Mining Fortune: §6+25\",2:\"§7Cold Resistance: §b+10\",3:\"§7Gemstones: §8[] []\",4:\"\",5:\"§8Tiered Bonus: Legacy (0/1)\",6:\"§7Grants §5+0.25 Pristine §7and §e+2.5\",7:\"§eGemstone Spread §7while inside the \",8:\"§bGlacite Mineshafts§7.\",9:\"\",10:\"§8§oAn item treasured by the greatest\",11:\"§8§oDwarf who ever lived. Why would he\",12:\"§8§oleave it behind?\",13:\"\",14:\"§eRight-click to equip!\",15:\"\",16:\"§8This item can be reforged!\",17:\"§4❣ §cRequires §5Heart of the Mountain Tier 10§c.\",18:\"§6§lLEGENDARY NECKLACE\"],Name:\"§6Pendant of Divan\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+100",
@@ -22120,7 +22121,7 @@
       "",
       "§8Tiered Bonus: Legacy (0/1)",
       "§7Grants §5+0.25 Pristine §7and §e+2.5",
-      "§eGemstone Spread §7while inside the",
+      "§eGemstone Spread §7while inside the ",
       "§bGlacite Mineshafts§7.",
       "",
       "§8§oAn item treasured by the greatest",
@@ -22136,7 +22137,7 @@
     "internalname": "DIVAN_PENDANT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 10",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Pendant_of_Divan"
@@ -23476,9 +23477,9 @@
     ]
   },
   "EMERALD_ARTIFACT": {
-    "itemid": "minecraft:skull",
+    "itemid": "minecraft:paper",
     "displayname": "§9Emerald Artifact",
-    "nbttag": "{ExtraAttributes:{id:\"EMERALD_ARTIFACT\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"fc5bfff9-3ded-3766-80ab-e820b464e9e2\",Properties:{textures:[0:{Name:\"textures\",Signature:\"Ld00kPaebHLjABdKLITbybziXBZGSvOMIAigtTY6XT4rDhoyxWy/eCy3oH1fbLQU3JSj177WOq8jOt35q0lcQHoglRkkESuS3ZYpLHogrvF5e0ySjaxQUeDtE6n2+/9dKAhwOJZe/mNdEB/GUQKkBknKVnnf9GcB8xbSAfq+lQxcIPU348uFFXT07TX9XD0Vfsk5AGGpvXuieGWpCItwGvM9icHr3GtTm1dSDSsDRhdKXTbT1KQBuvRWgD4eJ7sjUR28+THrEVKPX7Tu0TrAXW0mUFkH+0zD5qqR6/qEvAaEeDzgiV5JCqRj5v6dc3OE3+wWS8vgTK9aTqxhNTWY+G57GJzKed94za/i6OHZ0I2NjRTJn29SxnH/srtIb9BR7epP2L/UBmUUDy4GJawSWRbmTf5XmDwZxlUx7DjqRevIQCySertPDM7n1LqoZulmd9WY2jtx045pMzrCs5eT0valTW4EIYVbP5fVM/DD7tPSm6NEiQj5REz4uUYYkWbg14n/JWDVWPFQLWyp68pFtL/PRPeap/bfDnBxva7WV+cQlOHMh3g+lYYmUT4o4+pEQU8GuoUhEfVK5iUu40eEwfXZHZCUHH5Lgb6jUCJg8jnit66QQy/2OBwfcX3nLD2UTeRweGIts8NtLsT1xPWQys9V0Ai7unDGmOGrgHAqkqQ=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTYyNTc4MzAxNjYzMCwKICAicHJvZmlsZUlkIiA6ICI1N2IzZGZiNWY4YTY0OWUyOGI1NDRlNGZmYzYzMjU2ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJYaWthcm8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQ4ODE2MWE3ZGExMjQ2MWUyNjBkYzc2NzhiOTRiOWM1ZTYyZmNkMzgyMTNkMWY4MDhlMzZiNDMzNTgwODA5NCIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Accessory Power: §6+8\",1:\"\",2:\"§7Earn §6+20 Coins §7every §a60s§7.\",3:\"\",4:\"§8Works while in Accessory Bag!\",5:\"§9§lRARE ACCESSORY\"],Name:\"§9Emerald Artifact\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"EMERALD_ARTIFACT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/emerald_artifact\",display:{Lore:[0:\"§7Accessory Power: §6+8\",1:\"\",2:\"§7Earn §6+20 Coins §7every §a60s§7.\",3:\"\",4:\"§8Works while in Accessory Bag!\",5:\"§9§lRARE ACCESSORY\"],Name:\"§9Emerald Artifact\"}}",
     "damage": 3,
     "lore": [
       "§7Accessory Power: §6+8",
@@ -24001,9 +24002,9 @@
     }
   },
   "EMERALD_RING": {
-    "itemid": "minecraft:skull",
+    "itemid": "minecraft:paper",
     "displayname": "§aEmerald Ring",
-    "nbttag": "{ExtraAttributes:{id:\"EMERALD_RING\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"2b88cd93-c1fb-3287-8ada-aef6b54fbcef\",Properties:{textures:[0:{Name:\"textures\",Signature:\"bgS2YTrQhSUl7VFRcNAw/zVoD3n2sWUniHMMbE6WRTiDqoIrwmC0Prh5DvTrq5ibJILSlf/nDZFgGUK7eGi+jtarWhJUohhrybJATBInWP4NXhRnp0v8uXYaHT1MCnBheSBtPYLo+PvvEoJQOu96Oo3aQoFYtT9WUF1jIJKfhonFnS0VQXnL36P32S7jlQ5rAjgHTm8SJsHT82bllS8cyMAlEZxbN9+SmH2fn3/GNq/VLhIT3HG0hy5ZaiiLMBJV0p5DEiMxGlWNbUWibQ9mar9OGBspWwvQVBexPfLW0vPCqYWoDXicNo+qZmqWcRAvB9ZIWWcquMD6Do3d5MyJtW/PfP6p+7CBMOQ1Ob0AKaTWqLMNDzecwqp0MARYltGL0dVbFtrsssgDmporryr2l2UNQFj8H21Mgw6SvvPPHW8vHPJsMaRIrbQ3V9wiU9j5KANJIwKqAGRlMqfzeKk8CjFyA5AxzlnHtycoaA90TKN7OJEdRCxi16OTK3iv7JZ+nlXcxXt91pBTMkG2c8LaKXUb+Cjci5gGPmnxsyAEEbTZRE9uM7GFidbc61bMT3s/7h6MSQ3lPBnN/aQPo/yOm6s9nlsuTZ7bejWw94Ju/oLXbJZYozZDcmZYep7WOL99oi1EGWMkhe4nw1OazndmRLRtFedhG6ZLom3OTMvSgNc=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcyMDA1MjkxNDY2NywKICAicHJvZmlsZUlkIiA6ICIxZDlkYmE3NzdlMWE0NzVkOTQ1ZDYxNmZlYzNiNjhlMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJGcmFzeWRpIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2E4ZTUwZDAyN2RhOTBkYmVhOGE2NjA4OGFiYTZmOTc4ZWFjOGE3YmViNjU2MTAyMGYwMjg5ZmNkNDNkODljNjgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Accessory Power: §6+5\",1:\"\",2:\"§7Earn §6+5 Coins §7every §a60s§7.\",3:\"\",4:\"§eRight-click to view recipes!\",5:\"\",6:\"§8Works while in Accessory Bag!\",7:\"§a§lUNCOMMON ACCESSORY\"],Name:\"§aEmerald Ring\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"EMERALD_RING\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/emerald_ring\",display:{Lore:[0:\"§7Accessory Power: §6+5\",1:\"\",2:\"§7Earn §6+5 Coins §7every §a60s§7.\",3:\"\",4:\"§eRight-click to view recipes!\",5:\"\",6:\"§8Works while in Accessory Bag!\",7:\"§a§lUNCOMMON ACCESSORY\"],Name:\"§aEmerald Ring\"}}",
     "damage": 3,
     "lore": [
       "§7Accessory Power: §6+5",
@@ -25259,8 +25260,10 @@
     "clickcommand": "",
     "crafttext": "Requires: Tropical Fish VII",
     "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
-    "infoType": "",
-    "info": [],
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Cooked_Tropical_Fish"
+    ],
     "recipes": [
       {
         "A1": "",
@@ -30867,9 +30870,9 @@
     ]
   },
   "EXPERIENCE_ARTIFACT": {
-    "itemid": "minecraft:enchanted_book",
+    "itemid": "minecraft:paper",
     "displayname": "§5Experience Artifact",
-    "nbttag": "{ExtraAttributes:{id:\"EXPERIENCE_ARTIFACT\"},HideFlags:254,ItemModel:\"minecraft:enchanted_book\",display:{Lore:[0:\"§7Accessory Power: §6+12\",1:\"\",2:\"§7Earn §a+25% XP Orbs §7from all sources.\",3:\"\",4:\"§8Works while in Accessory Bag!\",5:\"§5§lEPIC ACCESSORY\"],Name:\"§5Experience Artifact\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"EXPERIENCE_ARTIFACT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/experience_artifact\",display:{Lore:[0:\"§7Accessory Power: §6+12\",1:\"\",2:\"§7Earn §a+25% XP Orbs §7from all sources.\",3:\"\",4:\"§8Works while in Accessory Bag!\",5:\"§5§lEPIC ACCESSORY\"],Name:\"§5Experience Artifact\"}}",
     "damage": 0,
     "lore": [
       "§7Accessory Power: §6+12",
@@ -30905,10 +30908,10 @@
     ]
   },
   "EXPERIENCE_RING": {
-    "itemid": "minecraft:skull",
+    "itemid": "minecraft:paper",
     "displayname": "§9Experience Ring",
-    "nbttag": "{ExtraAttributes:{id:\"EXPERIENCE_RING\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7b4a8060-5963-30cd-95df-d4e574fd7795\",Properties:{textures:[0:{Name:\"textures\",Signature:\"uYbVRBJBsjp2tAh/BsWARSg9UXcAkFvkWZhBm3ly7Xlvv1uQEI9S0tyb+ikm7gncYS8O2n206Dftyb6+UfAp04jJ23mWRJlIHF8zCuUoN8rD7wQelrhRacoUEsgyfNZb/zNXZh2F12JpGTCLWWhCy7C3fItGaFohkKTKBaahv9z+hVvO2bOOwi1LbxYzm1i6tWpz1S9eoy5TqrGLoRI4LjGqiY7QaQmSZ2DVRg8zcWLySjd+Zii1tcMSSqd7JE2dAPvt4WOltdlgZck0X7MR8Ky9pX3u4YJx022JCrytTEnGsMA/nLTyclFtFT9TkWpvx44diiv6zZGbWIIVPbhTl8gOZ12+5ereJZ/2gUduawDjTnc3ZU2Hk7CTKfsMRnz/yUT7BiAxVLdkQtdE5YL3CSuXVYDF/fO+B9heyUkIM7i8SkdtOKrFkZcrEJYsbvwkDIW/j8E3Pwa4vJKzwcM5HMqnSkMs6RHgUO2Ngn2AT7L8JW32QhTvLjUWJeyeEvSRUjMNozju6RS5tljQZXwZkrYGJEITkx8u31vS/w/gbXMqv7kN/GsQi8+Twwbu2h7etExRxnuggd41SIZWvrcne4Qv/M87k9OYER6FAlT/JI9qKF29LnDERUINVMTwo2Nchw5pXRf6YlsAFSiYpWFgGC7C+y9BXkswd4WyjRk2Ujk=\",Value:\"eyJ0aW1lc3RhbXAiOjE1ODU3NjY0NDM5MTYsInByb2ZpbGVJZCI6ImIwZDRiMjhiYzFkNzQ4ODlhZjBlODY2MWNlZTk2YWFiIiwicHJvZmlsZU5hbWUiOiJNaW5lU2tpbl9vcmciLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y3NjliYmI5ZmIyMzE2ODA4MTMxZTZjMmQwMmNlMTRlM2FhYjY3NGRlYjRiNTU4YmIyNjVjMzE0MWQxOTliMDgifX19\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Accessory Power: §6+8\",1:\"\",2:\"§7Earn §a+10% XP Orbs §7from all sources.\",3:\"\",4:\"§eRight-click to view recipes!\",5:\"\",6:\"§8Works while in Accessory Bag!\",7:\"§9§lRARE ACCESSORY\"],Name:\"§9Experience Ring\"}}",
-    "damage": 3,
+    "nbttag": "{ExtraAttributes:{id:\"EXPERIENCE_RING\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/experience_ring\",display:{Lore:[0:\"§7Accessory Power: §6+8\",1:\"\",2:\"§7Earn §a+10% XP Orbs §7from all sources.\",3:\"\",4:\"§eRight-click to view recipes!\",5:\"\",6:\"§8Works while in Accessory Bag!\",7:\"§9§lRARE ACCESSORY\"],Name:\"§9Experience Ring\"}}",
+    "damage": 0,
     "lore": [
       "§7Accessory Power: §6+8",
       "",
@@ -34399,7 +34402,7 @@
     "internalname": "FISHING_ROD",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [],
     "vanilla": true,
@@ -43406,9 +43409,9 @@
     ]
   },
   "HASTE_ARTIFACT": {
-    "itemid": "minecraft:skull",
+    "itemid": "minecraft:paper",
     "displayname": "§5Haste Artifact",
-    "nbttag": "{ExtraAttributes:{id:\"HASTE_ARTIFACT\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"4fffef15-4239-379f-8243-a363237474d1\",Properties:{textures:[0:{Name:\"textures\",Signature:\"fVeK5SQUQ1G9ifRvTHQu3368vhr5ORXcihtPOAz73JCoU3Gf2RaqkMkp/JHoblS4VSzF/jufAYc+JRJabBODjWXVAfW2dKrfCOVZFnEA0KK2bNqzYOv24yPNzZ/AywOzmGcLsOvH/M2hDonq2YC9aJF/F1YsnLBRdp9vlsf/fVQxK5ROHYRG90wrsGVMb2n4+NbFgtKt9BZN+zUwpeFjjO0r3Mk5Oi9Tt6McT1Sehq83WnweKCDxp91km9w/4lp69fAQHhaPawKf33AxfMldkQ6Y1eMb2C/xZtpjc8LRKSFNlilsHrKa8fmVHRs1wSFWuFdWOMIgSknzjvMOBA1VcAjcDVdHn1LVMeefvC/CcQpNeKELtHg0Dk1vhcTrSJVolL1O/lJnZnYfJdt+Op5RcGqwDbn0LXa6T1KD/NgTchO+4sGIMOYSH42MbxD06pBcROVqzE89tL/64iBtsu3XwmZoWdLhxcP1fhWSt48yOZSmVD/9C+rTh9076jrGwzMPO0d31ooUIk27YjKYSwZLAueP+K+kyp1nSnH8qeCKuFNk4ntiflfcpCE33ltILnh4r6OrZumLu5i95ZQ0diFPLfW2d7ixExmE9k7nIjGHfLsoPEA8qorM2omuvhUhZ8lw7YU1/QayjatHlaKuTVvzsvdnCZkw/hvJOIPBj62I368=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY3NzExMDk2MzI5MSwKICAicHJvZmlsZUlkIiA6ICI5MWYwNGZlOTBmMzY0M2I1OGYyMGUzMzc1Zjg2ZDM5ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdG9ybVN0b3JteSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yZmU3YTg4MmZmZTBkMGRkMjQ1ZDkxYmQ4ZTZkY2MxZWQ0NTBhZTEzODgwYjEyMjc2ZmJhZjY2ZDRhNDE2NGM5IgogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Accessory Power: §6+12\",1:\"§7Mining Speed: §6+25\",2:\"\",3:\"§7Grants permanent §eHaste III§7.\",4:\"\",5:\"§8Works while in Accessory Bag!\",6:\"§5§lEPIC ACCESSORY\"],Name:\"§5Haste Artifact\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HASTE_ARTIFACT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/haste_artifact\",display:{Lore:[0:\"§7Accessory Power: §6+12\",1:\"§7Mining Speed: §6+25\",2:\"\",3:\"§7Grants permanent §eHaste III§7.\",4:\"\",5:\"§8Works while in Accessory Bag!\",6:\"§5§lEPIC ACCESSORY\"],Name:\"§5Haste Artifact\"}}",
     "damage": 3,
     "lore": [
       "§7Accessory Power: §6+12",
@@ -43476,9 +43479,9 @@
     }
   },
   "HASTE_RING": {
-    "itemid": "minecraft:skull",
+    "itemid": "minecraft:paper",
     "displayname": "§9Haste Ring",
-    "nbttag": "{ExtraAttributes:{id:\"HASTE_RING\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"9df9be70-8e95-369b-b424-a7c24c8cd587\",Properties:{textures:[0:{Name:\"textures\",Signature:\"CU6WiXXPnCdWl4oEGlvelwGf3tdP+2yUdT9LYRAmyxzqiEtP1PZ3DBl5m6YX/pp4XjHlc69a8Opbm8VsdXveXY5pYu1+CVqkiKwzpjyZpOPBYevsgCJfWpYu2N9+BCMKQheCms/OGOXT2kmkXHbDzZDSTnkk2WL3VF5d8Pyl3N7PTEoLbZsPueB7BJFumzzrokEeBYNeiZZ5gZ4VqBILY29R01AGKGo8fiVRe0boo7/UrKZEPREa1puW7QwuYJ3kMSk0J+HRiBsY/PZd9ypXK7CtiNvzLyw0T/A2P6l1Uh1CTjDIaQ4/gbMvIEKHiuJpBqWJL3qGeFNxR+nhrWivLQGztTTZBoYEYUkZS+YlPW4VoB+fV3vn/NKN7a6KWYSerHzs/c9DaIhANUc35o3IkWG56YX+0TsqePxU4PoGFrqRIpDF6yMwoCVoo0WThRPhNZSKEJvIx9mDPEY5xlnUsfA6DYjDf4AW8pfho61ehQ5seCpIqpCEZvn/FV0n4F6e75PIFkdaDsM25Ybowfgm0q5BRILCi00aRH3RRoMSKgeP3V4IfWM021gze6P+Vttqu6XLZJrCchg8Q4wtsjEkqaXZos7K7vo/FkBg+OyMZO7u3Oc/cGAYMT3VKJWENdK+pap8HIB8vJx/Ni6qn2B/MfCNhON773+csYQIqbrneeM=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTYwMjAzODIwNTY4OSwKICAicHJvZmlsZUlkIiA6ICJjZGM5MzQ0NDAzODM0ZDdkYmRmOWUyMmVjZmM5MzBiZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJSYXdMb2JzdGVycyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xNzRiMGMzNTQ5MWI2NjBmYzkxMzg4NjhiYmNiNWYwMmI1MzljYjU2YjdhYjYzZDZjNTNhOWFmMmY2M2QwNjFhIgogICAgfQogIH0KfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Accessory Power: §6+8\",1:\"§7Mining Speed: §6+10\",2:\"\",3:\"§7Grants permanent §eHaste II§7.\",4:\"\",5:\"§eRight-click to view recipes!\",6:\"\",7:\"§8Works while in Accessory Bag!\",8:\"§9§lRARE ACCESSORY\"],Name:\"§9Haste Ring\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HASTE_RING\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/haste_ring\",display:{Lore:[0:\"§7Accessory Power: §6+8\",1:\"§7Mining Speed: §6+10\",2:\"\",3:\"§7Grants permanent §eHaste II§7.\",4:\"\",5:\"§eRight-click to view recipes!\",6:\"\",7:\"§8Works while in Accessory Bag!\",8:\"§9§lRARE ACCESSORY\"],Name:\"§9Haste Ring\"}}",
     "damage": 3,
     "lore": [
       "§7Accessory Power: §6+8",
@@ -44458,7 +44461,7 @@
   "HELIX_CHOPPER": {
     "itemid": "minecraft:stone_axe",
     "displayname": "§5Helix Chopper",
-    "nbttag": "{ExtraAttributes:{id:\"HELIX_CHOPPER\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/foraging_3/axes/helix_chopper\",display:{Lore:[0:\"§7Damage: §c+75\",1:\"§7Strength: §c+25\",2:\"§7Sweep: §2+50\",3:\"§7Foraging Fortune: §6+50\",4:\"§7Gemstones: §8[] []\",5:\"\",6:\"§6Ability: Mega Frenzy\",7:\"§7Gains §21 Sweep §7every §a20,000 Logs\",8:\"§7cut on §2Galatea§7. §8(max 40)\",9:\"§7Current Bonus: §2+0\",10:\"§7Next Upgrade: §2+1 §8(§a0§7/§c20,000§8)\",11:\"\",12:\"§7Logs Cut: §b0\",13:\"\",14:\"§8This item can be reforged!\",15:\"§4❣ §cRequires §aForaging Skill 20§c.\",16:\"§5§lEPIC AXE\"],Name:\"§5Helix Chopper\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"HELIX_CHOPPER\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/foraging_3/axes/helix_chopper\",Unbreakable:1B,display:{Lore:[0:\"§7Damage: §c+75\",1:\"§7Strength: §c+25\",2:\"§7Sweep: §2+50\",3:\"§7Foraging Fortune: §6+50\",4:\"§7Gemstones: §8[] []\",5:\"\",6:\"§6Ability: Mega Frenzy\",7:\"§7Gains §21 Sweep §7every §a20,000 Logs\",8:\"§7cut on  §2Galatea§7. §8(max 40)\",9:\"§7Current Bonus: §2+0\",10:\"§7Next Upgrade: §2+1 §8(§a0§7/§c20,000§8)\",11:\"\",12:\"§7Logs Cut: §b0\",13:\"\",14:\"§8This item can be reforged!\",15:\"§4❣ §cRequires §aForaging Skill 20§c.\",16:\"§5§lEPIC AXE\"],Name:\"§5Helix Chopper\"}}",
     "damage": 0,
     "lore": [
       "§7Damage: §c+75",
@@ -44469,7 +44472,7 @@
       "",
       "§6Ability: Mega Frenzy",
       "§7Gains §21 Sweep §7every §a20,000 Logs",
-      "§7cut on §2Galatea§7. §8(max 40)",
+      "§7cut on  §2Galatea§7. §8(max 40)",
       "§7Current Bonus: §2+0",
       "§7Next Upgrade: §2+1 §8(§a0§7/§c20,000§8)",
       "",
@@ -44482,7 +44485,7 @@
     "internalname": "HELIX_CHOPPER",
     "clickcommand": "",
     "crafttext": "Requires: Helix Log VI",
-    "modver": "Firmament nogitversion+mc26.2",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Helix_Chopper"
@@ -45905,7 +45908,7 @@
     "internalname": "HOTSPOT_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Hotspot_Water_Orb"
@@ -49928,7 +49931,7 @@
   "JADE_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§5Jade Belt",
-    "nbttag": "{ExtraAttributes:{id:\"JADE_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/jade_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §aJade§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC BELT\"],Name:\"§5Jade Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"JADE_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/jade_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §aJade§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the  §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC BELT\"],Name:\"§5Jade Belt\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -49939,7 +49942,7 @@
       "",
       "§6Full Set Bonus: Gemstone Gatherer §7(0/4)",
       "§7Grants §6+25 Mining Fortune §7while in",
-      "§7the §5Crystal Hollows§7.",
+      "§7the  §5Crystal Hollows§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -49950,7 +49953,7 @@
     "internalname": "JADE_BELT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 5",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Jade_Belt"
@@ -51358,7 +51361,7 @@
   "LAPIS_ARMOR_BOOTS": {
     "itemid": "minecraft:leather_boots",
     "displayname": "§aLapis Boots",
-    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_BOOTS\"},HideFlags:254,ItemModel:\"minecraft:leather_boots\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+20\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§a§lUNCOMMON BOOTS\"],Name:\"§aLapis Boots\",color:255}}",
+    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_BOOTS\"},HideFlags:254,ItemModel:\"minecraft:leather_boots\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+20\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§4❣ §cRequires §aMining Skill 5§c.\",9:\"§a§lUNCOMMON BOOTS\"],Name:\"§aLapis Boots\",color:255}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+20",
@@ -51369,12 +51372,13 @@
       "§7Earn §a+50% XP Orbs §7from mining.",
       "",
       "§8This item can be reforged!",
+      "§4❣ §cRequires §aMining Skill 5§c.",
       "§a§lUNCOMMON BOOTS"
     ],
     "internalname": "LAPIS_ARMOR_BOOTS",
     "clickcommand": "",
     "crafttext": "Requires: Lapis Lazuli III",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lapis_Boots"
@@ -51399,7 +51403,7 @@
   "LAPIS_ARMOR_CHESTPLATE": {
     "itemid": "minecraft:leather_chestplate",
     "displayname": "§aLapis Chestplate",
-    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_CHESTPLATE\"},HideFlags:254,ItemModel:\"minecraft:leather_chestplate\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+40\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§a§lUNCOMMON CHESTPLATE\"],Name:\"§aLapis Chestplate\",color:255}}",
+    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_CHESTPLATE\"},HideFlags:254,ItemModel:\"minecraft:leather_chestplate\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+40\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§4❣ §cRequires §aMining Skill 5§c.\",9:\"§a§lUNCOMMON CHESTPLATE\"],Name:\"§aLapis Chestplate\",color:255}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+40",
@@ -51410,12 +51414,13 @@
       "§7Earn §a+50% XP Orbs §7from mining.",
       "",
       "§8This item can be reforged!",
+      "§4❣ §cRequires §aMining Skill 5§c.",
       "§a§lUNCOMMON CHESTPLATE"
     ],
     "internalname": "LAPIS_ARMOR_CHESTPLATE",
     "clickcommand": "",
     "crafttext": "Requires: Lapis Lazuli III",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Chestplate"
@@ -51440,7 +51445,7 @@
   "LAPIS_ARMOR_HELMET": {
     "itemid": "minecraft:sea_lantern",
     "displayname": "§aLapis Helmet",
-    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_HELMET\"},HideFlags:254,ItemModel:\"minecraft:sea_lantern\",display:{Lore:[0:\"§7Defense: §a+25\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§a§lUNCOMMON HELMET\"],Name:\"§aLapis Helmet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_HELMET\"},HideFlags:254,ItemModel:\"minecraft:sea_lantern\",display:{Lore:[0:\"§7Defense: §a+25\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§4❣ §cRequires §aMining Skill 5§c.\",9:\"§a§lUNCOMMON HELMET\"],Name:\"§aLapis Helmet\"}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+25",
@@ -51451,12 +51456,13 @@
       "§7Earn §a+50% XP Orbs §7from mining.",
       "",
       "§8This item can be reforged!",
+      "§4❣ §cRequires §aMining Skill 5§c.",
       "§a§lUNCOMMON HELMET"
     ],
     "internalname": "LAPIS_ARMOR_HELMET",
     "clickcommand": "",
     "crafttext": "Requires: Lapis Lazuli III",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Helmet"
@@ -51481,7 +51487,7 @@
   "LAPIS_ARMOR_LEGGINGS": {
     "itemid": "minecraft:leather_leggings",
     "displayname": "§aLapis Leggings",
-    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:leather_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+35\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§a§lUNCOMMON LEGGINGS\"],Name:\"§aLapis Leggings\",color:255}}",
+    "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:leather_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Defense: §a+35\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§4❣ §cRequires §aMining Skill 5§c.\",9:\"§a§lUNCOMMON LEGGINGS\"],Name:\"§aLapis Leggings\",color:255}}",
     "damage": 0,
     "lore": [
       "§7Defense: §a+35",
@@ -51492,12 +51498,13 @@
       "§7Earn §a+50% XP Orbs §7from mining.",
       "",
       "§8This item can be reforged!",
+      "§4❣ §cRequires §aMining Skill 5§c.",
       "§a§lUNCOMMON LEGGINGS"
     ],
     "internalname": "LAPIS_ARMOR_LEGGINGS",
     "clickcommand": "",
     "crafttext": "Requires: Lapis Lazuli III",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Leggings"
@@ -51521,8 +51528,8 @@
   },
   "LAPIS_BLOCK": {
     "itemid": "minecraft:lapis_block",
-    "displayname": "§fLapis Lazuli Block",
-    "nbttag": "{ExtraAttributes:{id:\"LAPIS_BLOCK\"},HideFlags:254,ItemModel:\"minecraft:lapis_block\",display:{Lore:[0:\"§f§lCOMMON ORE\"],Name:\"§fLapis Lazuli Block\"}}",
+    "displayname": "§fBlock of Lapis Lazuli",
+    "nbttag": "{ExtraAttributes:{id:\"LAPIS_BLOCK\"},HideFlags:254,ItemModel:\"minecraft:lapis_block\",display:{Lore:[0:\"§f§lCOMMON ORE\"],Name:\"§fBlock of Lapis Lazuli\"}}",
     "damage": 0,
     "lore": [
       "§f§lCOMMON ORE"
@@ -51530,7 +51537,7 @@
     "internalname": "LAPIS_BLOCK",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [],
     "vanilla": true,
@@ -53179,7 +53186,7 @@
     "internalname": "LAVA_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lava_Water_Orb"
@@ -53927,7 +53934,7 @@
   "LIFE_STEAL;2": {
     "itemid": "minecraft:enchanted_book",
     "displayname": "§fEnchanted Book",
-    "nbttag": "{ExtraAttributes:{enchantments:{life_steal:2},id:\"LIFE_STEAL;2\"},HideFlags:254,ItemModel:\"minecraft:enchanted_book\",display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§9Life Steal II\",3:\"§7Heal §c4.8❤ §7every time you hit a mob.\",4:\"\",5:\"§6Sources:\",6:\" §7- Enchantment Table (§aI-III§7)\",7:\" §7- Spooky Festival (§aIV§7)\",8:\" §7- Experiments (§aIV-V§7)\",9:\" §7- Bazaar (§aIV-V§7)\",10:\"\",11:\"§6Applied To:\",12:\" §7- §fSword\",13:\" §7- §fLongsword\",14:\" §7- §fGauntlet\",15:\"\",16:\"§6Requirements:\",17:\" §7- §bEnchanting Level 5\",18:\"\",19:\"§6Conflicts:\",20:\" §7- §cDrain\",21:\" §7- §cMana Steal\",22:\"\",23:\"§f§lCOMMON\"],Name:\"§fEnchanted Book\"}}",
+    "nbttag": "{ExtraAttributes:{enchantments:{life_steal:2},id:\"LIFE_STEAL;2\"},HideFlags:254,ItemModel:\"minecraft:enchanted_book\",display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§9Life Steal II\",3:\"§7Heal §c4.8❤ §7every time you hit a mob.\",4:\"\",5:\"§6Sources:\",6:\" §7- Enchantment Table (§aI-III§7)\",7:\" §7- Spooky Festival (§aIV§7)\",8:\" §7- Experiments (§aIV-V§7)\",9:\" §7- Bazaar (§aIV-V§7)\",10:\"\",11:\"§6Applied To:\",12:\" §7- §fSword\",13:\" §7- §fLongsword\",14:\" §7- §fGauntlet\",15:\"\",16:\"§6Requirements:\",17:\" §7- §bEnchanting Level 5\",18:\"\",19:\"§6Conflicts:\",20:\" §7- §cMana Steal\",21:\"\",22:\"§f§lCOMMON\"],Name:\"§fEnchanted Book\"}}",
     "damage": 0,
     "lore": [
       "§8Combinable in Anvil",
@@ -53950,7 +53957,6 @@
       " §7- §bEnchanting Level 5",
       "",
       "§6Conflicts:",
-      " §7- §cDrain",
       " §7- §cMana Steal",
       "",
       "§f§lCOMMON"
@@ -54991,7 +54997,7 @@
     "internalname": "LOTUS_WATER_ORB",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Lotus_Water_Orb"
@@ -56129,22 +56135,27 @@
     "internalname": "MAGMA_LORD_BOOTS",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Boots"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "",
-      "C2": "",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "",
+        "C2": "",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_BOOTS"
+      }
+    ]
   },
   "MAGMA_LORD_CHESTPLATE": {
     "itemid": "minecraft:leather_chestplate",
@@ -56179,22 +56190,27 @@
     "internalname": "MAGMA_LORD_CHESTPLATE",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Chestplate"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "MAGMA_LORD_FRAGMENT:1",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "MAGMA_LORD_FRAGMENT:1",
-      "C2": "MAGMA_LORD_FRAGMENT:1",
-      "C3": "MAGMA_LORD_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "MAGMA_LORD_FRAGMENT:1",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "MAGMA_LORD_FRAGMENT:1",
+        "C2": "MAGMA_LORD_FRAGMENT:1",
+        "C3": "MAGMA_LORD_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_CHESTPLATE"
+      }
+    ]
   },
   "MAGMA_LORD_GAUNTLET": {
     "itemid": "minecraft:paper",
@@ -56229,22 +56245,27 @@
     "internalname": "MAGMA_LORD_GAUNTLET",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Necklace"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "MAGMA_LORD_FRAGMENT:1",
-      "A3": "",
-      "B1": "",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "MAGMA_LORD_FRAGMENT:1",
-      "C2": "MAGMA_LORD_FRAGMENT:1",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "",
+        "C2": "MAGMA_LORD_FRAGMENT:1",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_GAUNTLET"
+      }
+    ]
   },
   "MAGMA_LORD_HELMET": {
     "itemid": "minecraft:skull",
@@ -56279,22 +56300,27 @@
     "internalname": "MAGMA_LORD_HELMET",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Helmet"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "MAGMA_LORD_FRAGMENT:1",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "",
-      "C2": "",
-      "C3": ""
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "MAGMA_LORD_FRAGMENT:1",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "",
+        "C2": "",
+        "C3": "",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_HELMET"
+      }
+    ]
   },
   "MAGMA_LORD_LEGGINGS": {
     "itemid": "minecraft:leather_leggings",
@@ -56329,22 +56355,27 @@
     "internalname": "MAGMA_LORD_LEGGINGS",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Leggings"
     ],
-    "recipe": {
-      "A1": "MAGMA_LORD_FRAGMENT:1",
-      "A2": "MAGMA_LORD_FRAGMENT:1",
-      "A3": "MAGMA_LORD_FRAGMENT:1",
-      "B1": "MAGMA_LORD_FRAGMENT:1",
-      "B2": "",
-      "B3": "MAGMA_LORD_FRAGMENT:1",
-      "C1": "MAGMA_LORD_FRAGMENT:1",
-      "C2": "",
-      "C3": "MAGMA_LORD_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "MAGMA_LORD_FRAGMENT:1",
+        "A2": "MAGMA_LORD_FRAGMENT:1",
+        "A3": "MAGMA_LORD_FRAGMENT:1",
+        "B1": "MAGMA_LORD_FRAGMENT:1",
+        "B2": "",
+        "B3": "MAGMA_LORD_FRAGMENT:1",
+        "C1": "MAGMA_LORD_FRAGMENT:1",
+        "C2": "",
+        "C3": "MAGMA_LORD_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "MAGMA_LORD_LEGGINGS"
+      }
+    ]
   },
   "MAGMA_NECKLACE": {
     "itemid": "minecraft:paper",
@@ -59473,7 +59504,7 @@
     "internalname": "MINNOW_BAIT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: Raw Cod II",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Basic_Bait"
@@ -59611,7 +59642,7 @@
   "MITHRIL_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§aMithril Belt",
-    "nbttag": "{ExtraAttributes:{id:\"MITHRIL_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/mithril_belt\",display:{Lore:[0:\"§7Mining Speed: §6+20\",1:\"§7Mining Fortune: §6+5\",2:\"\",3:\"§7Grants §6+5 Mining Fortune §7while\",4:\"§7mining §2Mithril§7.\",5:\"\",6:\"§6Full Set Bonus: Dwarf Wannabe §7(0/4)\",7:\"§7Grants §6+30 Mining Speed §7and §6+5\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 2§c.\",15:\"§a§lUNCOMMON BELT\"],Name:\"§aMithril Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MITHRIL_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/mithril_belt\",display:{Lore:[0:\"§7Mining Speed: §6+20\",1:\"§7Mining Fortune: §6+5\",2:\"\",3:\"§7Grants §6+5 Mining Fortune §7while\",4:\"§7mining §2Mithril§7.\",5:\"\",6:\"§6Full Set Bonus: Dwarf Wannabe §7(0/4)\",7:\"§7Grants §6+30 Mining Speed §7and §6+5\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 2§c.\",15:\"§a§lUNCOMMON BELT\"],Name:\"§aMithril Belt\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+20",
@@ -59622,8 +59653,8 @@
       "",
       "§6Full Set Bonus: Dwarf Wannabe §7(0/4)",
       "§7Grants §6+30 Mining Speed §7and §6+5",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -59634,7 +59665,7 @@
     "internalname": "MITHRIL_BELT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 1",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Mithril_Belt"
@@ -59654,7 +59685,7 @@
   "MITHRIL_CLOAK": {
     "itemid": "minecraft:paper",
     "displayname": "§aMithril Cloak",
-    "nbttag": "{ExtraAttributes:{id:\"MITHRIL_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/mithril_cloak\",display:{Lore:[0:\"§7Mining Speed: §6+20\",1:\"§7Mining Fortune: §6+5\",2:\"\",3:\"§7Grants §6+5 Mining Fortune §7while\",4:\"§7mining §2Mithril§7.\",5:\"\",6:\"§6Full Set Bonus: Dwarf Wannabe §7(0/4)\",7:\"§7Grants §6+30 Mining Speed §7and §6+5\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 2§c.\",15:\"§a§lUNCOMMON CLOAK\"],Name:\"§aMithril Cloak\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MITHRIL_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/mithril_cloak\",display:{Lore:[0:\"§7Mining Speed: §6+20\",1:\"§7Mining Fortune: §6+5\",2:\"\",3:\"§7Grants §6+5 Mining Fortune §7while\",4:\"§7mining §2Mithril§7.\",5:\"\",6:\"§6Full Set Bonus: Dwarf Wannabe §7(0/4)\",7:\"§7Grants §6+30 Mining Speed §7and §6+5\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 2§c.\",15:\"§a§lUNCOMMON CLOAK\"],Name:\"§aMithril Cloak\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+20",
@@ -59665,8 +59696,8 @@
       "",
       "§6Full Set Bonus: Dwarf Wannabe §7(0/4)",
       "§7Grants §6+30 Mining Speed §7and §6+5",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -59677,7 +59708,7 @@
     "internalname": "MITHRIL_CLOAK",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 1",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Mithril_Cloak"
@@ -59958,7 +59989,7 @@
   "MITHRIL_GAUNTLET": {
     "itemid": "minecraft:paper",
     "displayname": "§aMithril Gauntlet",
-    "nbttag": "{ExtraAttributes:{id:\"MITHRIL_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/mithril_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+20\",1:\"§7Mining Fortune: §6+5\",2:\"\",3:\"§7Grants §6+5 Mining Fortune §7while\",4:\"§7mining §2Mithril§7.\",5:\"\",6:\"§6Full Set Bonus: Dwarf Wannabe §7(0/4)\",7:\"§7Grants §6+30 Mining Speed §7and §6+5\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 2§c.\",15:\"§a§lUNCOMMON GLOVES\"],Name:\"§aMithril Gauntlet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MITHRIL_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/mithril_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+20\",1:\"§7Mining Fortune: §6+5\",2:\"\",3:\"§7Grants §6+5 Mining Fortune §7while\",4:\"§7mining §2Mithril§7.\",5:\"\",6:\"§6Full Set Bonus: Dwarf Wannabe §7(0/4)\",7:\"§7Grants §6+30 Mining Speed §7and §6+5\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 2§c.\",15:\"§a§lUNCOMMON GLOVES\"],Name:\"§aMithril Gauntlet\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+20",
@@ -59969,8 +60000,8 @@
       "",
       "§6Full Set Bonus: Dwarf Wannabe §7(0/4)",
       "§7Grants §6+30 Mining Speed §7and §6+5",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -59981,7 +60012,7 @@
     "internalname": "MITHRIL_GAUNTLET",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 1",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Mithril_Gauntlet"
@@ -60541,7 +60572,7 @@
   "MITHRIL_NECKLACE": {
     "itemid": "minecraft:paper",
     "displayname": "§aMithril Necklace",
-    "nbttag": "{ExtraAttributes:{id:\"MITHRIL_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/mithril_necklace\",display:{Lore:[0:\"§7Mining Speed: §6+20\",1:\"§7Mining Fortune: §6+5\",2:\"\",3:\"§7Grants §6+5 Mining Fortune §7while\",4:\"§7mining §2Mithril§7.\",5:\"\",6:\"§6Full Set Bonus: Dwarf Wannabe §7(0/4)\",7:\"§7Grants §6+30 Mining Speed §7and §6+5\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 2§c.\",15:\"§a§lUNCOMMON NECKLACE\"],Name:\"§aMithril Necklace\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MITHRIL_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/mithril_necklace\",display:{Lore:[0:\"§7Mining Speed: §6+20\",1:\"§7Mining Fortune: §6+5\",2:\"\",3:\"§7Grants §6+5 Mining Fortune §7while\",4:\"§7mining §2Mithril§7.\",5:\"\",6:\"§6Full Set Bonus: Dwarf Wannabe §7(0/4)\",7:\"§7Grants §6+30 Mining Speed §7and §6+5\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 2§c.\",15:\"§a§lUNCOMMON NECKLACE\"],Name:\"§aMithril Necklace\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+20",
@@ -60552,8 +60583,8 @@
       "",
       "§6Full Set Bonus: Dwarf Wannabe §7(0/4)",
       "§7Grants §6+30 Mining Speed §7and §6+5",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -60564,7 +60595,7 @@
     "internalname": "MITHRIL_NECKLACE",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 1",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Mithril_Necklace"
@@ -60937,7 +60968,8 @@
         "C3": "ENCHANTED_MYCELIUM:1",
         "type": "crafting",
         "count": 1,
-        "overrideOutputId": "MOOSHROOM_COW;0"
+        "overrideOutputId": "MOOSHROOM_COW;0",
+        "overrideRecipeId": "MUSHROOM_COW"
       }
     ]
   },
@@ -69937,7 +69969,7 @@
   "POLISHED_TOPAZ_ROD": {
     "itemid": "minecraft:fishing_rod",
     "displayname": "§9Topaz Rod",
-    "nbttag": "{ExtraAttributes:{id:\"POLISHED_TOPAZ_ROD\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/rod/topaz_rod\",Unbreakable:1B,display:{Lore:[0:\"§8Lava Rod\",1:\"\",2:\"§7Damage: §c+100\",3:\"§7Strength: §c+100\",4:\"§7Fishing Speed: §b+40\",5:\"§7Sea Creature Chance: §3+10%\",6:\"§7Gemstones: §8[]\",7:\"\",8:\"§9ථ Hook §8§lNONE\",9:\"§9ꨃ Line §8§lNONE\",10:\"§9࿉ Sinker §8§lNONE\",11:\"\",12:\"§7Talk to §2Roddy §7in the §2Backwater\",13:\"§2Bayou §7to apply parts to this rod.\",14:\"\",15:\"§8This item can be reforged!\",16:\"§4❣ §cRequires §aFishing Skill 19§c.\",17:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",18:\"§9§lRARE FISHING ROD\"],Name:\"§9Topaz Rod\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"POLISHED_TOPAZ_ROD\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/rod/topaz_rod\",Unbreakable:1B,display:{Lore:[0:\"§8Lava Rod\",1:\"\",2:\"§7Damage: §c+100\",3:\"§7Strength: §c+100\",4:\"§7Fishing Speed: §b+40\",5:\"§7Sea Creature Chance: §3+10%\",6:\"§7Gemstones: §8[]\",7:\"\",8:\"§9ථ Hook §8§lNONE\",9:\"§9ꨃ Line §8§lNONE\",10:\"§9࿉ Sinker §8§lNONE\",11:\"\",12:\"§7Talk to §2Roddy §7in the  §2Backwater\",13:\"§2Bayou §7to apply parts to this rod.\",14:\"\",15:\"§8This item can be reforged!\",16:\"§4❣ §cRequires §aFishing Skill 19§c.\",17:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",18:\"§9§lRARE FISHING ROD\"],Name:\"§9Topaz Rod\"}}",
     "damage": 0,
     "lore": [
       "§8Lava Rod",
@@ -69952,7 +69984,7 @@
       "§9ꨃ Line §8§lNONE",
       "§9࿉ Sinker §8§lNONE",
       "",
-      "§7Talk to §2Roddy §7in the §2Backwater",
+      "§7Talk to §2Roddy §7in the  §2Backwater",
       "§2Bayou §7to apply parts to this rod.",
       "",
       "§8This item can be reforged!",
@@ -69963,7 +69995,7 @@
     "internalname": "POLISHED_TOPAZ_ROD",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 5",
-    "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Topaz_Rod"
@@ -70127,10 +70159,10 @@
   "PORTABLE_CAMPFIRE": {
     "itemid": "minecraft:furnace",
     "displayname": "§9Portable Campfire",
-    "nbttag": "{ExtraAttributes:{id:\"PORTABLE_CAMPFIRE\"},HideFlags:254,ItemModel:\"minecraft:furnace\",display:{Lore:[0:\"§7Can be placed down in the §bGlacite\",1:\"§bTunnels§7.\",2:\"\",3:\"§7Interacting with a campfire belonging\",4:\"§7to you or another player will reduce\",5:\"§7your §b❄ Cold §7by §a50§7.\",6:\"\",7:\"§7Each campfire can only be\",8:\"§7interacted with once, and you can\",9:\"§7only place one campfire every §a5\",10:\"§aminutes§7.\",11:\"\",12:\"§cConsumed on use!\",13:\"\",14:\"§9§lRARE\"],Name:\"§9Portable Campfire\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"PORTABLE_CAMPFIRE\"},HideFlags:254,ItemModel:\"minecraft:furnace\",display:{Lore:[0:\"§7Can be placed down in the  §bGlacite\",1:\"§bTunnels§7.\",2:\"\",3:\"§7Interacting with a campfire belonging\",4:\"§7to you or another player will reduce\",5:\"§7your §b❄ Cold §7by §a50§7.\",6:\"\",7:\"§7Each campfire can only be\",8:\"§7interacted with once, and you can\",9:\"§7only place one campfire every §a5\",10:\"§aminutes§7.\",11:\"\",12:\"§cConsumed on use!\",13:\"\",14:\"§9§lRARE\"],Name:\"§9Portable Campfire\"}}",
     "damage": 0,
     "lore": [
-      "§7Can be placed down in the §bGlacite",
+      "§7Can be placed down in the  §bGlacite",
       "§bTunnels§7.",
       "",
       "§7Interacting with a campfire belonging",
@@ -70149,7 +70181,7 @@
     "internalname": "PORTABLE_CAMPFIRE",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 8",
-    "modver": "Firmament 3.2.0-dev+mc1.21.5+gb028db5",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Portable_Campfire"
@@ -80589,7 +80621,7 @@
   "SAPPHIRE_CLOAK": {
     "itemid": "minecraft:paper",
     "displayname": "§5Sapphire Cloak",
-    "nbttag": "{ExtraAttributes:{id:\"SAPPHIRE_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/sapphire_cloak\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §bSapphire§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC CLOAK\"],Name:\"§5Sapphire Cloak\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"SAPPHIRE_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/sapphire_cloak\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+30 Mining Fortune §7while\",4:\"§7mining §bSapphire§7.\",5:\"\",6:\"§6Full Set Bonus: Gemstone Gatherer §7(0/4)\",7:\"§7Grants §6+25 Mining Fortune §7while in\",8:\"§7the  §5Crystal Hollows§7.\",9:\"\",10:\"§eRight-click to equip!\",11:\"\",12:\"§8This item can be reforged!\",13:\"§4❣ §cRequires §5Heart of the Mountain Tier 5§c.\",14:\"§5§lEPIC CLOAK\"],Name:\"§5Sapphire Cloak\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -80600,7 +80632,7 @@
       "",
       "§6Full Set Bonus: Gemstone Gatherer §7(0/4)",
       "§7Grants §6+25 Mining Fortune §7while in",
-      "§7the §5Crystal Hollows§7.",
+      "§7the  §5Crystal Hollows§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -80611,7 +80643,7 @@
     "internalname": "SAPPHIRE_CLOAK",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 5",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Sapphire_Cloak"
@@ -81968,7 +82000,7 @@
     "internalname": "SHARK_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Shark_Water_Orb"
@@ -88854,7 +88886,7 @@
     "internalname": "SPOOKY_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Spooky_Water_Orb"
@@ -91621,17 +91653,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Belt"
     ],
-    "recipe": {
-      "A1": "SCARF_FRAGMENT:1",
-      "A2": "SCARF_FRAGMENT:1",
-      "A3": "SCARF_FRAGMENT:1",
-      "B1": "SCARF_FRAGMENT:1",
-      "B2": "ADAPTIVE_BELT:1",
-      "B3": "SCARF_FRAGMENT:1",
-      "C1": "SCARF_FRAGMENT:1",
-      "C2": "SCARF_FRAGMENT:1",
-      "C3": "SCARF_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "SCARF_FRAGMENT:1",
+        "A2": "SCARF_FRAGMENT:1",
+        "A3": "SCARF_FRAGMENT:1",
+        "B1": "SCARF_FRAGMENT:1",
+        "B2": "ADAPTIVE_BELT:1",
+        "B3": "SCARF_FRAGMENT:1",
+        "C1": "SCARF_FRAGMENT:1",
+        "C2": "SCARF_FRAGMENT:1",
+        "C3": "SCARF_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_ADAPTIVE_BELT"
+      }
+    ]
   },
   "STARRED_ADAPTIVE_BOOTS": {
     "itemid": "minecraft:leather_boots",
@@ -91674,17 +91711,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Boots"
     ],
-    "recipe": {
-      "A1": "SCARF_FRAGMENT:1",
-      "A2": "SCARF_FRAGMENT:1",
-      "A3": "SCARF_FRAGMENT:1",
-      "B1": "SCARF_FRAGMENT:1",
-      "B2": "ADAPTIVE_BOOTS:1",
-      "B3": "SCARF_FRAGMENT:1",
-      "C1": "SCARF_FRAGMENT:1",
-      "C2": "SCARF_FRAGMENT:1",
-      "C3": "SCARF_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "SCARF_FRAGMENT:1",
+        "A2": "SCARF_FRAGMENT:1",
+        "A3": "SCARF_FRAGMENT:1",
+        "B1": "SCARF_FRAGMENT:1",
+        "B2": "ADAPTIVE_BOOTS:1",
+        "B3": "SCARF_FRAGMENT:1",
+        "C1": "SCARF_FRAGMENT:1",
+        "C2": "SCARF_FRAGMENT:1",
+        "C3": "SCARF_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_ADAPTIVE_BOOTS"
+      }
+    ]
   },
   "STARRED_ADAPTIVE_CHESTPLATE": {
     "itemid": "minecraft:leather_chestplate",
@@ -91727,17 +91769,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Chestplate"
     ],
-    "recipe": {
-      "A1": "SCARF_FRAGMENT:1",
-      "A2": "SCARF_FRAGMENT:1",
-      "A3": "SCARF_FRAGMENT:1",
-      "B1": "SCARF_FRAGMENT:1",
-      "B2": "ADAPTIVE_CHESTPLATE:1",
-      "B3": "SCARF_FRAGMENT:1",
-      "C1": "SCARF_FRAGMENT:1",
-      "C2": "SCARF_FRAGMENT:1",
-      "C3": "SCARF_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "SCARF_FRAGMENT:1",
+        "A2": "SCARF_FRAGMENT:1",
+        "A3": "SCARF_FRAGMENT:1",
+        "B1": "SCARF_FRAGMENT:1",
+        "B2": "ADAPTIVE_CHESTPLATE:1",
+        "B3": "SCARF_FRAGMENT:1",
+        "C1": "SCARF_FRAGMENT:1",
+        "C2": "SCARF_FRAGMENT:1",
+        "C3": "SCARF_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_ADAPTIVE_CHESTPLATE"
+      }
+    ]
   },
   "STARRED_ADAPTIVE_HELMET": {
     "itemid": "minecraft:skull",
@@ -91780,17 +91827,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Helmet"
     ],
-    "recipe": {
-      "A1": "SCARF_FRAGMENT:1",
-      "A2": "SCARF_FRAGMENT:1",
-      "A3": "SCARF_FRAGMENT:1",
-      "B1": "SCARF_FRAGMENT:1",
-      "B2": "ADAPTIVE_HELMET:1",
-      "B3": "SCARF_FRAGMENT:1",
-      "C1": "SCARF_FRAGMENT:1",
-      "C2": "SCARF_FRAGMENT:1",
-      "C3": "SCARF_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "SCARF_FRAGMENT:1",
+        "A2": "SCARF_FRAGMENT:1",
+        "A3": "SCARF_FRAGMENT:1",
+        "B1": "SCARF_FRAGMENT:1",
+        "B2": "ADAPTIVE_HELMET:1",
+        "B3": "SCARF_FRAGMENT:1",
+        "C1": "SCARF_FRAGMENT:1",
+        "C2": "SCARF_FRAGMENT:1",
+        "C3": "SCARF_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_ADAPTIVE_HELMET"
+      }
+    ]
   },
   "STARRED_ADAPTIVE_LEGGINGS": {
     "itemid": "minecraft:leather_leggings",
@@ -91833,17 +91885,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Leggings"
     ],
-    "recipe": {
-      "A1": "SCARF_FRAGMENT:1",
-      "A2": "SCARF_FRAGMENT:1",
-      "A3": "SCARF_FRAGMENT:1",
-      "B1": "SCARF_FRAGMENT:1",
-      "B2": "ADAPTIVE_LEGGINGS:1",
-      "B3": "SCARF_FRAGMENT:1",
-      "C1": "SCARF_FRAGMENT:1",
-      "C2": "SCARF_FRAGMENT:1",
-      "C3": "SCARF_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "SCARF_FRAGMENT:1",
+        "A2": "SCARF_FRAGMENT:1",
+        "A3": "SCARF_FRAGMENT:1",
+        "B1": "SCARF_FRAGMENT:1",
+        "B2": "ADAPTIVE_LEGGINGS:1",
+        "B3": "SCARF_FRAGMENT:1",
+        "C1": "SCARF_FRAGMENT:1",
+        "C2": "SCARF_FRAGMENT:1",
+        "C3": "SCARF_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_ADAPTIVE_LEGGINGS"
+      }
+    ]
   },
   "STARRED_ANNIHILATION_CLOAK": {
     "itemid": "minecraft:paper",
@@ -92025,17 +92082,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Spirit_Sceptre"
     ],
-    "recipe": {
-      "A1": "THORN_FRAGMENT:1",
-      "A2": "THORN_FRAGMENT:1",
-      "A3": "THORN_FRAGMENT:1",
-      "B1": "THORN_FRAGMENT:1",
-      "B2": "BAT_WAND:1",
-      "B3": "THORN_FRAGMENT:1",
-      "C1": "THORN_FRAGMENT:1",
-      "C2": "THORN_FRAGMENT:1",
-      "C3": "THORN_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "THORN_FRAGMENT:1",
+        "A2": "THORN_FRAGMENT:1",
+        "A3": "THORN_FRAGMENT:1",
+        "B1": "THORN_FRAGMENT:1",
+        "B2": "BAT_WAND:1",
+        "B3": "THORN_FRAGMENT:1",
+        "C1": "THORN_FRAGMENT:1",
+        "C2": "THORN_FRAGMENT:1",
+        "C3": "THORN_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_BAT_WAND"
+      }
+    ]
   },
   "STARRED_BONE_BOOMERANG": {
     "itemid": "minecraft:bone",
@@ -92066,17 +92128,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Bonemerang"
     ],
-    "recipe": {
-      "A1": "THORN_FRAGMENT:1",
-      "A2": "THORN_FRAGMENT:1",
-      "A3": "THORN_FRAGMENT:1",
-      "B1": "THORN_FRAGMENT:1",
-      "B2": "BONE_BOOMERANG:1",
-      "B3": "THORN_FRAGMENT:1",
-      "C1": "THORN_FRAGMENT:1",
-      "C2": "THORN_FRAGMENT:1",
-      "C3": "THORN_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "THORN_FRAGMENT:1",
+        "A2": "THORN_FRAGMENT:1",
+        "A3": "THORN_FRAGMENT:1",
+        "B1": "THORN_FRAGMENT:1",
+        "B2": "BONE_BOOMERANG:1",
+        "B3": "THORN_FRAGMENT:1",
+        "C1": "THORN_FRAGMENT:1",
+        "C2": "THORN_FRAGMENT:1",
+        "C3": "THORN_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_BONE_BOOMERANG"
+      }
+    ]
   },
   "STARRED_BONE_NECKLACE": {
     "itemid": "minecraft:paper",
@@ -92111,17 +92178,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Bone_Necklace"
     ],
-    "recipe": {
-      "A1": "THORN_FRAGMENT:1",
-      "A2": "THORN_FRAGMENT:1",
-      "A3": "THORN_FRAGMENT:1",
-      "B1": "THORN_FRAGMENT:1",
-      "B2": "BONE_NECKLACE:1",
-      "B3": "THORN_FRAGMENT:1",
-      "C1": "THORN_FRAGMENT:1",
-      "C2": "THORN_FRAGMENT:1",
-      "C3": "THORN_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "THORN_FRAGMENT:1",
+        "A2": "THORN_FRAGMENT:1",
+        "A3": "THORN_FRAGMENT:1",
+        "B1": "THORN_FRAGMENT:1",
+        "B2": "BONE_NECKLACE:1",
+        "B3": "THORN_FRAGMENT:1",
+        "C1": "THORN_FRAGMENT:1",
+        "C2": "THORN_FRAGMENT:1",
+        "C3": "THORN_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_BONE_NECKLACE"
+      }
+    ]
   },
   "STARRED_BONZO_MASK": {
     "itemid": "minecraft:skull",
@@ -92156,17 +92228,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Bonzo%27s_Mask"
     ],
-    "recipe": {
-      "A1": "BONZO_FRAGMENT:1",
-      "A2": "BONZO_FRAGMENT:1",
-      "A3": "BONZO_FRAGMENT:1",
-      "B1": "BONZO_FRAGMENT:1",
-      "B2": "BONZO_MASK:1",
-      "B3": "BONZO_FRAGMENT:1",
-      "C1": "BONZO_FRAGMENT:1",
-      "C2": "BONZO_FRAGMENT:1",
-      "C3": "BONZO_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "BONZO_FRAGMENT:1",
+        "A2": "BONZO_FRAGMENT:1",
+        "A3": "BONZO_FRAGMENT:1",
+        "B1": "BONZO_FRAGMENT:1",
+        "B2": "BONZO_MASK:1",
+        "B3": "BONZO_FRAGMENT:1",
+        "C1": "BONZO_FRAGMENT:1",
+        "C2": "BONZO_FRAGMENT:1",
+        "C3": "BONZO_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_BONZO_MASK"
+      }
+    ]
   },
   "STARRED_BONZO_STAFF": {
     "itemid": "minecraft:blaze_rod",
@@ -92196,17 +92273,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Bonzo%27s_Staff"
     ],
-    "recipe": {
-      "A1": "BONZO_FRAGMENT:1",
-      "A2": "BONZO_FRAGMENT:1",
-      "A3": "BONZO_FRAGMENT:1",
-      "B1": "BONZO_FRAGMENT:1",
-      "B2": "BONZO_STAFF:1",
-      "B3": "BONZO_FRAGMENT:1",
-      "C1": "BONZO_FRAGMENT:1",
-      "C2": "BONZO_FRAGMENT:1",
-      "C3": "BONZO_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "BONZO_FRAGMENT:1",
+        "A2": "BONZO_FRAGMENT:1",
+        "A3": "BONZO_FRAGMENT:1",
+        "B1": "BONZO_FRAGMENT:1",
+        "B2": "BONZO_STAFF:1",
+        "B3": "BONZO_FRAGMENT:1",
+        "C1": "BONZO_FRAGMENT:1",
+        "C2": "BONZO_FRAGMENT:1",
+        "C3": "BONZO_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_BONZO_STAFF"
+      }
+    ]
   },
   "STARRED_DAEDALUS_AXE": {
     "itemid": "minecraft:golden_sword",
@@ -92288,17 +92370,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Felthorn_Reaper"
     ],
-    "recipe": {
-      "A1": "GIANT_FRAGMENT_BIGFOOT:1",
-      "A2": "GIANT_FRAGMENT_BIGFOOT:1",
-      "A3": "GIANT_FRAGMENT_BIGFOOT:1",
-      "B1": "GIANT_FRAGMENT_BIGFOOT:1",
-      "B2": "FELTHORN_REAPER:1",
-      "B3": "GIANT_FRAGMENT_BIGFOOT:1",
-      "C1": "GIANT_FRAGMENT_BIGFOOT:1",
-      "C2": "GIANT_FRAGMENT_BIGFOOT:1",
-      "C3": "GIANT_FRAGMENT_BIGFOOT:1"
-    }
+    "recipes": [
+      {
+        "A1": "GIANT_FRAGMENT_BIGFOOT:1",
+        "A2": "GIANT_FRAGMENT_BIGFOOT:1",
+        "A3": "GIANT_FRAGMENT_BIGFOOT:1",
+        "B1": "GIANT_FRAGMENT_BIGFOOT:1",
+        "B2": "FELTHORN_REAPER:1",
+        "B3": "GIANT_FRAGMENT_BIGFOOT:1",
+        "C1": "GIANT_FRAGMENT_BIGFOOT:1",
+        "C2": "GIANT_FRAGMENT_BIGFOOT:1",
+        "C3": "GIANT_FRAGMENT_BIGFOOT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_FELTHORN_REAPER"
+      }
+    ]
   },
   "STARRED_FINAL_DESTINATION_BOOTS": {
     "itemid": "minecraft:leather_boots",
@@ -92340,15 +92427,15 @@
     ],
     "recipes": [
       {
-        "A1": "VOIDGLOOM_FRAGMENT:2",
-        "A2": "NULL_OVOID:1",
-        "A3": "VOIDGLOOM_FRAGMENT:2",
-        "B1": "VOIDGLOOM_FRAGMENT:2",
+        "A1": "VOIDGLOOM_FRAGMENT:1",
+        "A2": "NULL_OVOID:8",
+        "A3": "VOIDGLOOM_FRAGMENT:1",
+        "B1": "NULL_OVOID:8",
         "B2": "FINAL_DESTINATION_BOOTS:1",
-        "B3": "VOIDGLOOM_FRAGMENT:2",
-        "C1": "VOIDGLOOM_FRAGMENT:2",
-        "C2": "NULL_OVOID:1",
-        "C3": "VOIDGLOOM_FRAGMENT:2",
+        "B3": "NULL_OVOID:8",
+        "C1": "VOIDGLOOM_FRAGMENT:1",
+        "C2": "NULL_OVOID:8",
+        "C3": "VOIDGLOOM_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_FINAL_DESTINATION_BOOTS"
@@ -92395,15 +92482,15 @@
     ],
     "recipes": [
       {
-        "A1": "VOIDGLOOM_FRAGMENT:2",
-        "A2": "NULL_OVOID:1",
-        "A3": "VOIDGLOOM_FRAGMENT:2",
-        "B1": "VOIDGLOOM_FRAGMENT:2",
+        "A1": "VOIDGLOOM_FRAGMENT:1",
+        "A2": "NULL_OVOID:8",
+        "A3": "VOIDGLOOM_FRAGMENT:1",
+        "B1": "NULL_OVOID:8",
         "B2": "FINAL_DESTINATION_CHESTPLATE:1",
-        "B3": "VOIDGLOOM_FRAGMENT:2",
-        "C1": "VOIDGLOOM_FRAGMENT:2",
-        "C2": "NULL_OVOID:1",
-        "C3": "VOIDGLOOM_FRAGMENT:2",
+        "B3": "NULL_OVOID:8",
+        "C1": "VOIDGLOOM_FRAGMENT:1",
+        "C2": "NULL_OVOID:8",
+        "C3": "VOIDGLOOM_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_FINAL_DESTINATION_CHESTPLATE"
@@ -92450,15 +92537,15 @@
     ],
     "recipes": [
       {
-        "A1": "VOIDGLOOM_FRAGMENT:2",
-        "A2": "NULL_OVOID:1",
-        "A3": "VOIDGLOOM_FRAGMENT:2",
-        "B1": "VOIDGLOOM_FRAGMENT:2",
+        "A1": "VOIDGLOOM_FRAGMENT:1",
+        "A2": "NULL_OVOID:8",
+        "A3": "VOIDGLOOM_FRAGMENT:1",
+        "B1": "NULL_OVOID:8",
         "B2": "FINAL_DESTINATION_HELMET:1",
-        "B3": "VOIDGLOOM_FRAGMENT:2",
-        "C1": "VOIDGLOOM_FRAGMENT:2",
-        "C2": "NULL_OVOID:1",
-        "C3": "VOIDGLOOM_FRAGMENT:2",
+        "B3": "NULL_OVOID:8",
+        "C1": "VOIDGLOOM_FRAGMENT:1",
+        "C2": "NULL_OVOID:8",
+        "C3": "VOIDGLOOM_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_FINAL_DESTINATION_HELMET"
@@ -92505,15 +92592,15 @@
     ],
     "recipes": [
       {
-        "A1": "VOIDGLOOM_FRAGMENT:2",
-        "A2": "NULL_OVOID:1",
-        "A3": "VOIDGLOOM_FRAGMENT:2",
-        "B1": "VOIDGLOOM_FRAGMENT:2",
+        "A1": "VOIDGLOOM_FRAGMENT:1",
+        "A2": "NULL_OVOID:8",
+        "A3": "VOIDGLOOM_FRAGMENT:1",
+        "B1": "NULL_OVOID:8",
         "B2": "FINAL_DESTINATION_LEGGINGS:1",
-        "B3": "VOIDGLOOM_FRAGMENT:2",
-        "C1": "VOIDGLOOM_FRAGMENT:2",
-        "C2": "NULL_OVOID:1",
-        "C3": "VOIDGLOOM_FRAGMENT:2",
+        "B3": "NULL_OVOID:8",
+        "C1": "VOIDGLOOM_FRAGMENT:1",
+        "C2": "NULL_OVOID:8",
+        "C3": "VOIDGLOOM_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_FINAL_DESTINATION_LEGGINGS"
@@ -92548,17 +92635,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Glacial_Scythe"
     ],
-    "recipe": {
-      "A1": "WINTER_FRAGMENT:1",
-      "A2": "WINTER_FRAGMENT:1",
-      "A3": "WINTER_FRAGMENT:1",
-      "B1": "WINTER_FRAGMENT:1",
-      "B2": "GLACIAL_SCYTHE:1",
-      "B3": "WINTER_FRAGMENT:1",
-      "C1": "WINTER_FRAGMENT:1",
-      "C2": "WINTER_FRAGMENT:1",
-      "C3": "WINTER_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "WINTER_FRAGMENT:1",
+        "A2": "WINTER_FRAGMENT:1",
+        "A3": "WINTER_FRAGMENT:1",
+        "B1": "WINTER_FRAGMENT:1",
+        "B2": "GLACIAL_SCYTHE:1",
+        "B3": "WINTER_FRAGMENT:1",
+        "C1": "WINTER_FRAGMENT:1",
+        "C2": "WINTER_FRAGMENT:1",
+        "C3": "WINTER_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_GLACIAL_SCYTHE"
+      }
+    ]
   },
   "STARRED_HEARTFIRE_DAGGER": {
     "itemid": "minecraft:stone_sword",
@@ -92707,17 +92799,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Ice_Spray_Wand"
     ],
-    "recipe": {
-      "A1": "WINTER_FRAGMENT:1",
-      "A2": "WINTER_FRAGMENT:1",
-      "A3": "WINTER_FRAGMENT:1",
-      "B1": "WINTER_FRAGMENT:1",
-      "B2": "ICE_SPRAY_WAND:1",
-      "B3": "WINTER_FRAGMENT:1",
-      "C1": "WINTER_FRAGMENT:1",
-      "C2": "WINTER_FRAGMENT:1",
-      "C3": "WINTER_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "WINTER_FRAGMENT:1",
+        "A2": "WINTER_FRAGMENT:1",
+        "A3": "WINTER_FRAGMENT:1",
+        "B1": "WINTER_FRAGMENT:1",
+        "B2": "ICE_SPRAY_WAND:1",
+        "B3": "WINTER_FRAGMENT:1",
+        "C1": "WINTER_FRAGMENT:1",
+        "C2": "WINTER_FRAGMENT:1",
+        "C3": "WINTER_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_ICE_SPRAY_WAND"
+      }
+    ]
   },
   "STARRED_ITEM_SPIRIT_BOW": {
     "itemid": "minecraft:bow",
@@ -92754,17 +92851,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Spirit_Shortbow"
     ],
-    "recipe": {
-      "A1": "THORN_FRAGMENT:1",
-      "A2": "THORN_FRAGMENT:1",
-      "A3": "THORN_FRAGMENT:1",
-      "B1": "THORN_FRAGMENT:1",
-      "B2": "ITEM_SPIRIT_BOW:1",
-      "B3": "THORN_FRAGMENT:1",
-      "C1": "THORN_FRAGMENT:1",
-      "C2": "THORN_FRAGMENT:1",
-      "C3": "THORN_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "THORN_FRAGMENT:1",
+        "A2": "THORN_FRAGMENT:1",
+        "A3": "THORN_FRAGMENT:1",
+        "B1": "THORN_FRAGMENT:1",
+        "B2": "ITEM_SPIRIT_BOW:1",
+        "B3": "THORN_FRAGMENT:1",
+        "C1": "THORN_FRAGMENT:1",
+        "C2": "THORN_FRAGMENT:1",
+        "C3": "THORN_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_ITEM_SPIRIT_BOW"
+      }
+    ]
   },
   "STARRED_LAST_BREATH": {
     "itemid": "minecraft:bow",
@@ -92793,17 +92895,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Last_Breath"
     ],
-    "recipe": {
-      "A1": "LIVID_FRAGMENT:1",
-      "A2": "LIVID_FRAGMENT:1",
-      "A3": "LIVID_FRAGMENT:1",
-      "B1": "LIVID_FRAGMENT:1",
-      "B2": "LAST_BREATH:1",
-      "B3": "LIVID_FRAGMENT:1",
-      "C1": "LIVID_FRAGMENT:1",
-      "C2": "LIVID_FRAGMENT:1",
-      "C3": "LIVID_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "LIVID_FRAGMENT:1",
+        "A2": "LIVID_FRAGMENT:1",
+        "A3": "LIVID_FRAGMENT:1",
+        "B1": "LIVID_FRAGMENT:1",
+        "B2": "LAST_BREATH:1",
+        "B3": "LIVID_FRAGMENT:1",
+        "C1": "LIVID_FRAGMENT:1",
+        "C2": "LIVID_FRAGMENT:1",
+        "C3": "LIVID_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_LAST_BREATH"
+      }
+    ]
   },
   "STARRED_MIDAS_STAFF": {
     "itemid": "minecraft:golden_shovel",
@@ -92840,17 +92947,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Midas_Staff"
     ],
-    "recipe": {
-      "A1": "GOLDEN_FRAGMENT:1",
-      "A2": "GOLDEN_FRAGMENT:1",
-      "A3": "GOLDEN_FRAGMENT:1",
-      "B1": "GOLDEN_FRAGMENT:1",
-      "B2": "MIDAS_STAFF:1",
-      "B3": "GOLDEN_FRAGMENT:1",
-      "C1": "GOLDEN_FRAGMENT:1",
-      "C2": "GOLDEN_FRAGMENT:1",
-      "C3": "GOLDEN_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "GOLDEN_FRAGMENT:1",
+        "A2": "GOLDEN_FRAGMENT:1",
+        "A3": "GOLDEN_FRAGMENT:1",
+        "B1": "GOLDEN_FRAGMENT:1",
+        "B2": "MIDAS_STAFF:1",
+        "B3": "GOLDEN_FRAGMENT:1",
+        "C1": "GOLDEN_FRAGMENT:1",
+        "C2": "GOLDEN_FRAGMENT:1",
+        "C3": "GOLDEN_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_MIDAS_STAFF"
+      }
+    ]
   },
   "STARRED_MIDAS_SWORD": {
     "itemid": "minecraft:golden_sword",
@@ -92881,17 +92993,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Midas%27_Sword"
     ],
-    "recipe": {
-      "A1": "GOLDEN_FRAGMENT:1",
-      "A2": "GOLDEN_FRAGMENT:1",
-      "A3": "GOLDEN_FRAGMENT:1",
-      "B1": "GOLDEN_FRAGMENT:1",
-      "B2": "MIDAS_SWORD:1",
-      "B3": "GOLDEN_FRAGMENT:1",
-      "C1": "GOLDEN_FRAGMENT:1",
-      "C2": "GOLDEN_FRAGMENT:1",
-      "C3": "GOLDEN_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "GOLDEN_FRAGMENT:1",
+        "A2": "GOLDEN_FRAGMENT:1",
+        "A3": "GOLDEN_FRAGMENT:1",
+        "B1": "GOLDEN_FRAGMENT:1",
+        "B2": "MIDAS_SWORD:1",
+        "B3": "GOLDEN_FRAGMENT:1",
+        "C1": "GOLDEN_FRAGMENT:1",
+        "C2": "GOLDEN_FRAGMENT:1",
+        "C3": "GOLDEN_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_MIDAS_SWORD"
+      }
+    ]
   },
   "STARRED_MOSQUITO_BOW": {
     "itemid": "minecraft:bow",
@@ -92933,13 +93050,13 @@
       {
         "A1": "",
         "A2": "TARANTULA_FRAGMENT:6",
-        "A3": "TARANTULA_SILK:32",
+        "A3": "TARANTULA_SILK:64",
         "B1": "TARANTULA_FRAGMENT:6",
         "B2": "",
         "B3": "MOSQUITO_BOW:1",
         "C1": "",
         "C2": "TARANTULA_FRAGMENT:6",
-        "C3": "TARANTULA_SILK:32",
+        "C3": "TARANTULA_SILK:64",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_MOSQUITO_BOW"
@@ -93048,15 +93165,15 @@
     ],
     "recipes": [
       {
-        "A1": "TARANTULA_FRAGMENT:2",
-        "A2": "TARANTULA_SILK:16",
-        "A3": "TARANTULA_FRAGMENT:2",
-        "B1": "TARANTULA_FRAGMENT:2",
+        "A1": "TARANTULA_FRAGMENT:1",
+        "A2": "TARANTULA_SILK:8",
+        "A3": "TARANTULA_FRAGMENT:1",
+        "B1": "TARANTULA_SILK:8",
         "B2": "PRIMORDIAL_BOOTS:1",
-        "B3": "TARANTULA_FRAGMENT:2",
-        "C1": "TARANTULA_FRAGMENT:2",
-        "C2": "TARANTULA_SILK:16",
-        "C3": "TARANTULA_FRAGMENT:2",
+        "B3": "TARANTULA_SILK:8",
+        "C1": "TARANTULA_FRAGMENT:1",
+        "C2": "TARANTULA_SILK:8",
+        "C3": "TARANTULA_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_PRIMORDIAL_BOOTS"
@@ -93105,15 +93222,15 @@
     ],
     "recipes": [
       {
-        "A1": "TARANTULA_FRAGMENT:2",
-        "A2": "TARANTULA_SILK:16",
-        "A3": "TARANTULA_FRAGMENT:2",
-        "B1": "TARANTULA_FRAGMENT:2",
+        "A1": "TARANTULA_FRAGMENT:1",
+        "A2": "TARANTULA_SILK:8",
+        "A3": "TARANTULA_FRAGMENT:1",
+        "B1": "TARANTULA_SILK:8",
         "B2": "PRIMORDIAL_CHESTPLATE:1",
-        "B3": "TARANTULA_FRAGMENT:2",
-        "C1": "TARANTULA_FRAGMENT:2",
-        "C2": "TARANTULA_SILK:16",
-        "C3": "TARANTULA_FRAGMENT:2",
+        "B3": "TARANTULA_SILK:8",
+        "C1": "TARANTULA_FRAGMENT:1",
+        "C2": "TARANTULA_SILK:8",
+        "C3": "TARANTULA_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_PRIMORDIAL_CHESTPLATE"
@@ -93161,15 +93278,15 @@
     ],
     "recipes": [
       {
-        "A1": "TARANTULA_FRAGMENT:2",
-        "A2": "TARANTULA_SILK:16",
-        "A3": "TARANTULA_FRAGMENT:2",
-        "B1": "TARANTULA_FRAGMENT:2",
+        "A1": "TARANTULA_FRAGMENT:1",
+        "A2": "TARANTULA_SILK:8",
+        "A3": "TARANTULA_FRAGMENT:1",
+        "B1": "TARANTULA_SILK:8",
         "B2": "PRIMORDIAL_HELMET:1",
-        "B3": "TARANTULA_FRAGMENT:2",
-        "C1": "TARANTULA_FRAGMENT:2",
-        "C2": "TARANTULA_SILK:16",
-        "C3": "TARANTULA_FRAGMENT:2",
+        "B3": "TARANTULA_SILK:8",
+        "C1": "TARANTULA_FRAGMENT:1",
+        "C2": "TARANTULA_SILK:8",
+        "C3": "TARANTULA_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_PRIMORDIAL_HELMET"
@@ -93217,15 +93334,15 @@
     ],
     "recipes": [
       {
-        "A1": "TARANTULA_FRAGMENT:2",
-        "A2": "TARANTULA_SILK:16",
-        "A3": "TARANTULA_FRAGMENT:2",
-        "B1": "TARANTULA_FRAGMENT:2",
+        "A1": "TARANTULA_FRAGMENT:1",
+        "A2": "TARANTULA_SILK:8",
+        "A3": "TARANTULA_FRAGMENT:1",
+        "B1": "TARANTULA_SILK:8",
         "B2": "PRIMORDIAL_LEGGINGS:1",
-        "B3": "TARANTULA_FRAGMENT:2",
-        "C1": "TARANTULA_FRAGMENT:2",
-        "C2": "TARANTULA_SILK:16",
-        "C3": "TARANTULA_FRAGMENT:2",
+        "B3": "TARANTULA_SILK:8",
+        "C1": "TARANTULA_FRAGMENT:1",
+        "C2": "TARANTULA_SILK:8",
+        "C3": "TARANTULA_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_PRIMORDIAL_LEGGINGS"
@@ -93277,15 +93394,15 @@
     ],
     "recipes": [
       {
-        "A1": "REVENANT_FRAGMENT:2",
-        "A2": "REVENANT_VISCERA:32",
-        "A3": "REVENANT_FRAGMENT:2",
-        "B1": "REVENANT_FRAGMENT:2",
+        "A1": "REVENANT_FRAGMENT:1",
+        "A2": "REVENANT_VISCERA:8",
+        "A3": "REVENANT_FRAGMENT:1",
+        "B1": "REVENANT_VISCERA:8",
         "B2": "REAPER_BOOTS:1",
-        "B3": "REVENANT_FRAGMENT:2",
-        "C1": "REVENANT_FRAGMENT:2",
-        "C2": "REVENANT_VISCERA:32",
-        "C3": "REVENANT_FRAGMENT:2",
+        "B3": "REVENANT_VISCERA:8",
+        "C1": "REVENANT_FRAGMENT:1",
+        "C2": "REVENANT_VISCERA:8",
+        "C3": "REVENANT_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_REAPER_BOOTS"
@@ -93337,15 +93454,15 @@
     ],
     "recipes": [
       {
-        "A1": "REVENANT_FRAGMENT:2",
-        "A2": "REVENANT_VISCERA:32",
-        "A3": "REVENANT_FRAGMENT:2",
-        "B1": "REVENANT_FRAGMENT:2",
+        "A1": "REVENANT_FRAGMENT:1",
+        "A2": "REVENANT_VISCERA:8",
+        "A3": "REVENANT_FRAGMENT:1",
+        "B1": "REVENANT_VISCERA:8",
         "B2": "REAPER_CHESTPLATE:1",
-        "B3": "REVENANT_FRAGMENT:2",
-        "C1": "REVENANT_FRAGMENT:2",
-        "C2": "REVENANT_VISCERA:32",
-        "C3": "REVENANT_FRAGMENT:2",
+        "B3": "REVENANT_VISCERA:8",
+        "C1": "REVENANT_FRAGMENT:1",
+        "C2": "REVENANT_VISCERA:8",
+        "C3": "REVENANT_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_REAPER_CHESTPLATE"
@@ -93397,15 +93514,15 @@
     ],
     "recipes": [
       {
-        "A1": "REVENANT_FRAGMENT:2",
-        "A2": "REVENANT_VISCERA:32",
-        "A3": "REVENANT_FRAGMENT:2",
-        "B1": "REVENANT_FRAGMENT:2",
+        "A1": "REVENANT_FRAGMENT:1",
+        "A2": "REVENANT_VISCERA:8",
+        "A3": "REVENANT_FRAGMENT:1",
+        "B1": "REVENANT_VISCERA:8",
         "B2": "REAPER_LEGGINGS:1",
-        "B3": "REVENANT_FRAGMENT:2",
-        "C1": "REVENANT_FRAGMENT:2",
-        "C2": "REVENANT_VISCERA:32",
-        "C3": "REVENANT_FRAGMENT:2",
+        "B3": "REVENANT_VISCERA:8",
+        "C1": "REVENANT_FRAGMENT:1",
+        "C2": "REVENANT_VISCERA:8",
+        "C3": "REVENANT_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_REAPER_LEGGINGS"
@@ -93447,15 +93564,15 @@
     ],
     "recipes": [
       {
-        "A1": "REVENANT_FRAGMENT:2",
-        "A2": "REVENANT_VISCERA:32",
-        "A3": "REVENANT_FRAGMENT:2",
-        "B1": "REVENANT_FRAGMENT:2",
+        "A1": "REVENANT_FRAGMENT:1",
+        "A2": "REVENANT_VISCERA:8",
+        "A3": "REVENANT_FRAGMENT:1",
+        "B1": "REVENANT_VISCERA:8",
         "B2": "REAPER_MASK:1",
-        "B3": "REVENANT_FRAGMENT:2",
-        "C1": "REVENANT_FRAGMENT:2",
-        "C2": "REVENANT_VISCERA:32",
-        "C3": "REVENANT_FRAGMENT:2",
+        "B3": "REVENANT_VISCERA:8",
+        "C1": "REVENANT_FRAGMENT:1",
+        "C2": "REVENANT_VISCERA:8",
+        "C3": "REVENANT_FRAGMENT:1",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_REAPER_MASK"
@@ -93497,17 +93614,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Boots"
     ],
-    "recipe": {
-      "A1": "LIVID_FRAGMENT:1",
-      "A2": "LIVID_FRAGMENT:1",
-      "A3": "LIVID_FRAGMENT:1",
-      "B1": "LIVID_FRAGMENT:1",
-      "B2": "SHADOW_ASSASSIN_BOOTS:1",
-      "B3": "LIVID_FRAGMENT:1",
-      "C1": "LIVID_FRAGMENT:1",
-      "C2": "LIVID_FRAGMENT:1",
-      "C3": "LIVID_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "LIVID_FRAGMENT:1",
+        "A2": "LIVID_FRAGMENT:1",
+        "A3": "LIVID_FRAGMENT:1",
+        "B1": "LIVID_FRAGMENT:1",
+        "B2": "SHADOW_ASSASSIN_BOOTS:1",
+        "B3": "LIVID_FRAGMENT:1",
+        "C1": "LIVID_FRAGMENT:1",
+        "C2": "LIVID_FRAGMENT:1",
+        "C3": "LIVID_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_SHADOW_ASSASSIN_BOOTS"
+      }
+    ]
   },
   "STARRED_SHADOW_ASSASSIN_CHESTPLATE": {
     "itemid": "minecraft:leather_chestplate",
@@ -93545,17 +93667,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Chestplate"
     ],
-    "recipe": {
-      "A1": "LIVID_FRAGMENT:1",
-      "A2": "LIVID_FRAGMENT:1",
-      "A3": "LIVID_FRAGMENT:1",
-      "B1": "LIVID_FRAGMENT:1",
-      "B2": "SHADOW_ASSASSIN_CHESTPLATE:1",
-      "B3": "LIVID_FRAGMENT:1",
-      "C1": "LIVID_FRAGMENT:1",
-      "C2": "LIVID_FRAGMENT:1",
-      "C3": "LIVID_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "LIVID_FRAGMENT:1",
+        "A2": "LIVID_FRAGMENT:1",
+        "A3": "LIVID_FRAGMENT:1",
+        "B1": "LIVID_FRAGMENT:1",
+        "B2": "SHADOW_ASSASSIN_CHESTPLATE:1",
+        "B3": "LIVID_FRAGMENT:1",
+        "C1": "LIVID_FRAGMENT:1",
+        "C2": "LIVID_FRAGMENT:1",
+        "C3": "LIVID_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_SHADOW_ASSASSIN_CHESTPLATE"
+      }
+    ]
   },
   "STARRED_SHADOW_ASSASSIN_CLOAK": {
     "itemid": "minecraft:paper",
@@ -93585,17 +93712,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Cloak"
     ],
-    "recipe": {
-      "A1": "LIVID_FRAGMENT:1",
-      "A2": "LIVID_FRAGMENT:1",
-      "A3": "LIVID_FRAGMENT:1",
-      "B1": "LIVID_FRAGMENT:1",
-      "B2": "SHADOW_ASSASSIN_CLOAK:1",
-      "B3": "LIVID_FRAGMENT:1",
-      "C1": "LIVID_FRAGMENT:1",
-      "C2": "LIVID_FRAGMENT:1",
-      "C3": "LIVID_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "LIVID_FRAGMENT:1",
+        "A2": "LIVID_FRAGMENT:1",
+        "A3": "LIVID_FRAGMENT:1",
+        "B1": "LIVID_FRAGMENT:1",
+        "B2": "SHADOW_ASSASSIN_CLOAK:1",
+        "B3": "LIVID_FRAGMENT:1",
+        "C1": "LIVID_FRAGMENT:1",
+        "C2": "LIVID_FRAGMENT:1",
+        "C3": "LIVID_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_SHADOW_ASSASSIN_CLOAK"
+      }
+    ]
   },
   "STARRED_SHADOW_ASSASSIN_HELMET": {
     "itemid": "minecraft:skull",
@@ -93633,17 +93765,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Helmet"
     ],
-    "recipe": {
-      "A1": "LIVID_FRAGMENT:1",
-      "A2": "LIVID_FRAGMENT:1",
-      "A3": "LIVID_FRAGMENT:1",
-      "B1": "LIVID_FRAGMENT:1",
-      "B2": "SHADOW_ASSASSIN_HELMET:1",
-      "B3": "LIVID_FRAGMENT:1",
-      "C1": "LIVID_FRAGMENT:1",
-      "C2": "LIVID_FRAGMENT:1",
-      "C3": "LIVID_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "LIVID_FRAGMENT:1",
+        "A2": "LIVID_FRAGMENT:1",
+        "A3": "LIVID_FRAGMENT:1",
+        "B1": "LIVID_FRAGMENT:1",
+        "B2": "SHADOW_ASSASSIN_HELMET:1",
+        "B3": "LIVID_FRAGMENT:1",
+        "C1": "LIVID_FRAGMENT:1",
+        "C2": "LIVID_FRAGMENT:1",
+        "C3": "LIVID_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_SHADOW_ASSASSIN_HELMET"
+      }
+    ]
   },
   "STARRED_SHADOW_ASSASSIN_LEGGINGS": {
     "itemid": "minecraft:leather_leggings",
@@ -93680,17 +93817,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Leggings"
     ],
-    "recipe": {
-      "A1": "LIVID_FRAGMENT:1",
-      "A2": "LIVID_FRAGMENT:1",
-      "A3": "LIVID_FRAGMENT:1",
-      "B1": "LIVID_FRAGMENT:1",
-      "B2": "SHADOW_ASSASSIN_LEGGINGS:1",
-      "B3": "LIVID_FRAGMENT:1",
-      "C1": "LIVID_FRAGMENT:1",
-      "C2": "LIVID_FRAGMENT:1",
-      "C3": "LIVID_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "LIVID_FRAGMENT:1",
+        "A2": "LIVID_FRAGMENT:1",
+        "A3": "LIVID_FRAGMENT:1",
+        "B1": "LIVID_FRAGMENT:1",
+        "B2": "SHADOW_ASSASSIN_LEGGINGS:1",
+        "B3": "LIVID_FRAGMENT:1",
+        "C1": "LIVID_FRAGMENT:1",
+        "C2": "LIVID_FRAGMENT:1",
+        "C3": "LIVID_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_SHADOW_ASSASSIN_LEGGINGS"
+      }
+    ]
   },
   "STARRED_SHADOW_FURY": {
     "itemid": "minecraft:diamond_sword",
@@ -93723,17 +93865,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Shadow_Fury"
     ],
-    "recipe": {
-      "A1": "LIVID_FRAGMENT:1",
-      "A2": "LIVID_FRAGMENT:1",
-      "A3": "LIVID_FRAGMENT:1",
-      "B1": "LIVID_FRAGMENT:1",
-      "B2": "SHADOW_FURY:1",
-      "B3": "LIVID_FRAGMENT:1",
-      "C1": "LIVID_FRAGMENT:1",
-      "C2": "LIVID_FRAGMENT:1",
-      "C3": "LIVID_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "LIVID_FRAGMENT:1",
+        "A2": "LIVID_FRAGMENT:1",
+        "A3": "LIVID_FRAGMENT:1",
+        "B1": "LIVID_FRAGMENT:1",
+        "B2": "SHADOW_FURY:1",
+        "B3": "LIVID_FRAGMENT:1",
+        "C1": "LIVID_FRAGMENT:1",
+        "C2": "LIVID_FRAGMENT:1",
+        "C3": "LIVID_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_SHADOW_FURY"
+      }
+    ]
   },
   "STARRED_SPIDER_QUEENS_STINGER": {
     "itemid": "minecraft:bow",
@@ -93810,17 +93957,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Spirit_Mask"
     ],
-    "recipe": {
-      "A1": "THORN_FRAGMENT:1",
-      "A2": "THORN_FRAGMENT:1",
-      "A3": "THORN_FRAGMENT:1",
-      "B1": "THORN_FRAGMENT:1",
-      "B2": "SPIRIT_MASK:1",
-      "B3": "THORN_FRAGMENT:1",
-      "C1": "THORN_FRAGMENT:1",
-      "C2": "THORN_FRAGMENT:1",
-      "C3": "THORN_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "THORN_FRAGMENT:1",
+        "A2": "THORN_FRAGMENT:1",
+        "A3": "THORN_FRAGMENT:1",
+        "B1": "THORN_FRAGMENT:1",
+        "B2": "SPIRIT_MASK:1",
+        "B3": "THORN_FRAGMENT:1",
+        "C1": "THORN_FRAGMENT:1",
+        "C2": "THORN_FRAGMENT:1",
+        "C3": "THORN_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_SPIRIT_MASK"
+      }
+    ]
   },
   "STARRED_STING": {
     "itemid": "minecraft:iron_sword",
@@ -93860,15 +94012,15 @@
     ],
     "recipes": [
       {
-        "A1": "TARANTULA_SILK:32",
-        "A2": "TARANTULA_FRAGMENT:4",
-        "A3": "TARANTULA_SILK:32",
-        "B1": "TARANTULA_FRAGMENT:4",
-        "B2": "STING:1",
-        "B3": "TARANTULA_FRAGMENT:4",
-        "C1": "TARANTULA_SILK:32",
-        "C2": "TARANTULA_FRAGMENT:4",
-        "C3": "TARANTULA_SILK:32",
+        "A1": "",
+        "A2": "TARANTULA_FRAGMENT:9",
+        "A3": "",
+        "B1": "",
+        "B2": "TARANTULA_FRAGMENT:9",
+        "B3": "",
+        "C1": "TARANTULA_SILK:64",
+        "C2": "STING:1",
+        "C3": "TARANTULA_SILK:64",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_STING"
@@ -93915,17 +94067,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Blade"
     ],
-    "recipe": {
-      "A1": "SCARF_FRAGMENT:1",
-      "A2": "SCARF_FRAGMENT:1",
-      "A3": "SCARF_FRAGMENT:1",
-      "B1": "SCARF_FRAGMENT:1",
-      "B2": "STONE_BLADE:1",
-      "B3": "SCARF_FRAGMENT:1",
-      "C1": "SCARF_FRAGMENT:1",
-      "C2": "SCARF_FRAGMENT:1",
-      "C3": "SCARF_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "SCARF_FRAGMENT:1",
+        "A2": "SCARF_FRAGMENT:1",
+        "A3": "SCARF_FRAGMENT:1",
+        "B1": "SCARF_FRAGMENT:1",
+        "B2": "STONE_BLADE:1",
+        "B3": "SCARF_FRAGMENT:1",
+        "C1": "SCARF_FRAGMENT:1",
+        "C2": "SCARF_FRAGMENT:1",
+        "C3": "SCARF_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_STONE_BLADE"
+      }
+    ]
   },
   "STARRED_TERMINATOR": {
     "itemid": "minecraft:bow",
@@ -93969,13 +94126,13 @@
       {
         "A1": "",
         "A2": "VOIDGLOOM_FRAGMENT:6",
-        "A3": "NULL_OVOID:48",
+        "A3": "NULL_OVOID:64",
         "B1": "VOIDGLOOM_FRAGMENT:6",
         "B2": "",
         "B3": "TERMINATOR:1",
         "C1": "",
         "C2": "VOIDGLOOM_FRAGMENT:6",
-        "C3": "NULL_OVOID:48",
+        "C3": "NULL_OVOID:64",
         "type": "crafting",
         "count": 1,
         "overrideOutputId": "STARRED_TERMINATOR"
@@ -94020,9 +94177,9 @@
         "A1": "TARANTULA_FRAGMENT:4",
         "A2": "",
         "A3": "TARANTULA_FRAGMENT:4",
-        "B1": "TARANTULA_SILK:32",
+        "B1": "TARANTULA_SILK:64",
         "B2": "TARANTULA_FRAGMENT:4",
-        "B3": "TARANTULA_SILK:32",
+        "B3": "TARANTULA_SILK:64",
         "C1": "TARANTULA_FRAGMENT:4",
         "C2": "THE_PRIMORDIAL:1",
         "C3": "TARANTULA_FRAGMENT:4",
@@ -94063,17 +94220,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Spirit_Boots"
     ],
-    "recipe": {
-      "A1": "THORN_FRAGMENT:1",
-      "A2": "THORN_FRAGMENT:1",
-      "A3": "THORN_FRAGMENT:1",
-      "B1": "THORN_FRAGMENT:1",
-      "B2": "THORNS_BOOTS:1",
-      "B3": "THORN_FRAGMENT:1",
-      "C1": "THORN_FRAGMENT:1",
-      "C2": "THORN_FRAGMENT:1",
-      "C3": "THORN_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "THORN_FRAGMENT:1",
+        "A2": "THORN_FRAGMENT:1",
+        "A3": "THORN_FRAGMENT:1",
+        "B1": "THORN_FRAGMENT:1",
+        "B2": "THORNS_BOOTS:1",
+        "B3": "THORN_FRAGMENT:1",
+        "C1": "THORN_FRAGMENT:1",
+        "C2": "THORN_FRAGMENT:1",
+        "C3": "THORN_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_THORNS_BOOTS"
+      }
+    ]
   },
   "STARRED_VENGEFUL_MONARCH_GLOVES": {
     "itemid": "minecraft:paper",
@@ -94197,9 +94359,9 @@
         "A1": "REVENANT_FRAGMENT:10",
         "A2": "WARDEN_HELMET:1",
         "A3": "REVENANT_FRAGMENT:10",
-        "B1": "ENCHANTED_IRON_BLOCK:32",
+        "B1": "REVENANT_VISCERA:64",
         "B2": "",
-        "B3": "ENCHANTED_IRON_BLOCK:32",
+        "B3": "REVENANT_VISCERA:64",
         "C1": "",
         "C2": "",
         "C3": "",
@@ -94461,17 +94623,22 @@
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Yeti_Sword"
     ],
-    "recipe": {
-      "A1": "WINTER_FRAGMENT:1",
-      "A2": "WINTER_FRAGMENT:1",
-      "A3": "WINTER_FRAGMENT:1",
-      "B1": "WINTER_FRAGMENT:1",
-      "B2": "YETI_SWORD:1",
-      "B3": "WINTER_FRAGMENT:1",
-      "C1": "WINTER_FRAGMENT:1",
-      "C2": "WINTER_FRAGMENT:1",
-      "C3": "WINTER_FRAGMENT:1"
-    }
+    "recipes": [
+      {
+        "A1": "WINTER_FRAGMENT:1",
+        "A2": "WINTER_FRAGMENT:1",
+        "A3": "WINTER_FRAGMENT:1",
+        "B1": "WINTER_FRAGMENT:1",
+        "B2": "YETI_SWORD:1",
+        "B3": "WINTER_FRAGMENT:1",
+        "C1": "WINTER_FRAGMENT:1",
+        "C2": "WINTER_FRAGMENT:1",
+        "C3": "WINTER_FRAGMENT:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STARRED_YETI_SWORD"
+      }
+    ]
   },
   "STEAK_STAKE": {
     "itemid": "minecraft:cooked_mutton",
@@ -94507,6 +94674,54 @@
       "C2": "WILTED_BERBERIS_BUNCH:1",
       "C3": "COVEN_SEAL:3"
     }
+  },
+  "STEALTH;1": {
+    "itemid": "minecraft:enchanted_book",
+    "displayname": "§fEnchanted Book",
+    "nbttag": "{ExtraAttributes:{enchantments:{stealth:1},id:\"STEALTH;1\"},HideFlags:254,ItemModel:\"minecraft:enchanted_book\",display:{Lore:[0:\"§8Combinable in Anvil\",1:\"\",2:\"§9Stealth I\",3:\"§e Timid §7mobs have a §a10% §7chance to\",4:\"§7remain still instead of fleeing.\",5:\"\",6:\"§6Sources:\",7:\" §7- Chillblade and Chillshot (§aI§7)\",8:\" §7- Bazaar (§aI-V§7)\",9:\" §7- Distant Echo (§aVI§7)\",10:\"\",11:\"§6Applied To:\",12:\" §7- §fBoots\",13:\"\",14:\"§f§lCOMMON\"],Name:\"§fEnchanted Book\"}}",
+    "damage": 0,
+    "lore": [
+      "§8Combinable in Anvil",
+      "",
+      "§9Stealth I",
+      "§e Timid §7mobs have a §a10% §7chance to",
+      "§7remain still instead of fleeing.",
+      "",
+      "§6Sources:",
+      " §7- Chillblade and Chillshot (§aI§7)",
+      " §7- Bazaar (§aI-V§7)",
+      " §7- Distant Echo (§aVI§7)",
+      "",
+      "§6Applied To:",
+      " §7- §fBoots",
+      "",
+      "§f§lCOMMON"
+    ],
+    "internalname": "STEALTH;1",
+    "clickcommand": "",
+    "crafttext": "",
+    "modver": "Firmament nogitversion+mc26.2",
+    "infoType": "WIKI_URL",
+    "info": [
+      "https://hypixelskyblock.minecraft.wiki/w/Stealth"
+    ],
+    "recipes": [
+      {
+        "A1": "",
+        "A2": "",
+        "A3": "",
+        "B1": "",
+        "B2": "PAPER:1",
+        "B3": "PAPER:1",
+        "C1": "",
+        "C2": "PAPER:1",
+        "C3": "MANGCORE:1",
+        "type": "crafting",
+        "count": 1,
+        "overrideOutputId": "STEALTH;1",
+        "overrideRecipeId": "ENCHANTED_BOOK_STEALTH"
+      }
+    ]
   },
   "STEP-1": {
     "itemid": "minecraft:stone_slab",
@@ -100378,7 +100593,7 @@
   "TITANIUM_BELT": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Belt",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE BELT\"],Name:\"§9Titanium Belt\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_BELT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_belt\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE BELT\"],Name:\"§9Titanium Belt\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -100389,8 +100604,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -100401,7 +100616,7 @@
     "internalname": "TITANIUM_BELT",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Belt"
@@ -100423,7 +100638,7 @@
   "TITANIUM_CLOAK": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Cloak",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_cloak\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE CLOAK\"],Name:\"§9Titanium Cloak\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_CLOAK\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_cloak\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE CLOAK\"],Name:\"§9Titanium Cloak\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -100434,8 +100649,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -100446,7 +100661,7 @@
     "internalname": "TITANIUM_CLOAK",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Cloak"
@@ -100780,7 +100995,7 @@
   "TITANIUM_GAUNTLET": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Gauntlet",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE GLOVES\"],Name:\"§9Titanium Gauntlet\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_GAUNTLET\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_gauntlet\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE GLOVES\"],Name:\"§9Titanium Gauntlet\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -100791,8 +101006,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -100803,7 +101018,7 @@
     "internalname": "TITANIUM_GAUNTLET",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Gauntlet"
@@ -100870,7 +101085,7 @@
   "TITANIUM_NECKLACE": {
     "itemid": "minecraft:paper",
     "displayname": "§9Titanium Necklace",
-    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_necklace\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the §2Dwarven\",9:\"§2Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE NECKLACE\"],Name:\"§9Titanium Necklace\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITANIUM_NECKLACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/titanium_necklace\",display:{Lore:[0:\"§7Mining Speed: §6+30\",1:\"§7Mining Fortune: §6+10\",2:\"\",3:\"§7Grants §6+10 Mining Fortune §7while\",4:\"§7mining §2Mithril §7and §fTitanium§7.\",5:\"\",6:\"§6Full Set Bonus: True Dwarf §7(0/4)\",7:\"§7Grants §6+50 Mining Speed §7and §6+40\",8:\"§6Mining Fortune §7while in the \",9:\"§2Dwarven Mines§7.\",10:\"\",11:\"§eRight-click to equip!\",12:\"\",13:\"§8This item can be reforged!\",14:\"§4❣ §cRequires §5Heart of the Mountain Tier 3§c.\",15:\"§9§lRARE NECKLACE\"],Name:\"§9Titanium Necklace\"}}",
     "damage": 0,
     "lore": [
       "§7Mining Speed: §6+30",
@@ -100881,8 +101096,8 @@
       "",
       "§6Full Set Bonus: True Dwarf §7(0/4)",
       "§7Grants §6+50 Mining Speed §7and §6+40",
-      "§6Mining Fortune §7while in the §2Dwarven",
-      "§2Mines§7.",
+      "§6Mining Fortune §7while in the ",
+      "§2Dwarven Mines§7.",
       "",
       "§eRight-click to equip!",
       "",
@@ -100893,7 +101108,7 @@
     "internalname": "TITANIUM_NECKLACE",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 3",
-    "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanium_Necklace"
@@ -101064,7 +101279,7 @@
   "TITAN_LINE": {
     "itemid": "minecraft:paper",
     "displayname": "§6Titan Line",
-    "nbttag": "{ExtraAttributes:{id:\"TITAN_LINE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/rod_part/line/titan_line\",display:{Lore:[0:\"§7Grants §9+2 Double Hook Chance§7.\",1:\"\",2:\"§7Talk to §2Roddy §7in the  §2Backwater\",3:\"§2Bayou §7to apply this §9Line §7to a Fishing\",4:\"§7Rod.\",5:\"\",6:\"§6§lLEGENDARY ROD PART\"],Name:\"§6Titan Line\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"TITAN_LINE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/rod_part/line/titan_line\",display:{Lore:[0:\"§7Grants §9+2 Double Hook Chance§7.\",1:\"\",2:\"§7Talk to §2Roddy §7in the  §2Backwater\",3:\"§2Bayou §7to apply this §9Line §7to a Fishing\",4:\"§7Rod.\",5:\"\",6:\"§4❣ §cRequires §aFishing Skill 30§c.\",7:\"§6§lLEGENDARY ROD PART\"],Name:\"§6Titan Line\"}}",
     "damage": 0,
     "lore": [
       "§7Grants §9+2 Double Hook Chance§7.",
@@ -101073,12 +101288,13 @@
       "§2Bayou §7to apply this §9Line §7to a Fishing",
       "§7Rod.",
       "",
+      "§4❣ §cRequires §aFishing Skill 30§c.",
       "§6§lLEGENDARY ROD PART"
     ],
     "internalname": "TITAN_LINE",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: Fishing XXXV",
-    "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Titan_Line"
@@ -105438,7 +105654,7 @@
     "internalname": "WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Water_Orb"
@@ -105446,7 +105662,7 @@
     "recipes": [
       {
         "A1": "ENCHANTED_COOKED_FISH:1",
-        "A2": "ENCHANTED_SPONGE:8",
+        "A2": "ENCHANTED_SPONGE:16",
         "A3": "ENCHANTED_RAW_SALMON:16",
         "B1": "ENCHANTED_PRISMARINE_SHARD:16",
         "B2": "ENCHANTED_WATER_LILY:16",
@@ -106407,7 +106623,7 @@
     "internalname": "WINTER_WATER_ORB",
     "clickcommand": "viewrecipe",
     "crafttext": "",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+    "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Winter_Water_Orb"
