@@ -35,10 +35,7 @@ export async function GET(request: Request) {
     if (response.status === 429)
       return error("Hypixel is busy. Try again in a minute.", 429);
     if (response.status === 403)
-      return error(
-        "Profile lookup is waiting for Hypixel to approve our API key.",
-        503,
-      );
+      return error("Profile lookup is temporarily unavailable.", 503);
     if (!response.ok)
       return error("Hypixel could not load profiles. Try again later.", 503);
     const { profiles }: { profiles: Profile[] | null } = await response.json();

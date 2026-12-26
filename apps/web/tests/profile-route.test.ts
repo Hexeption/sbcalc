@@ -11,7 +11,7 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-it("explains when Hypixel has not approved the key", async () => {
+it("says lookup is unavailable when Hypixel rejects the key", async () => {
   vi.stubGlobal(
     "fetch",
     vi
@@ -21,7 +21,7 @@ it("explains when Hypixel has not approved the key", async () => {
   );
   const response = await lookup();
   expect(response.status).toBe(503);
-  expect((await response.json()).message).toMatch(/waiting for Hypixel/);
+  expect((await response.json()).message).toMatch(/temporarily unavailable/);
 });
 
 // Cloudflare replaces the body of 502 and 504 responses with its own page.
