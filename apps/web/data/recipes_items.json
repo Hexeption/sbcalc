@@ -1770,7 +1770,7 @@
   "AMMONITE;4": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §6Ammonite",
-    "nbttag": "{ExtraAttributes:{id:\"AMMONITE;4\",petInfo:\"{\\\"type\\\":\\\"AMMONITE\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"d05d927e-f686-323e-9c21-a99d0e0cc2ca\",Properties:{textures:[0:{Name:\"textures\",Signature:\"enb/V0ziWjq/jeAfp3Ia4aAbGp6eBvyy3y/JViIygHWMRMEnG3xsHiQAaSdgeFqjBIuF5PvA7KrRLrRkD7cGxkGchfYmV6JL+RhOzYBeCEAazQsaSHPrdfp3WTbv4xcHjg1p8aRqpeBcEUUmP1+RniWpVNnyYiP3z5vun0o59dAa9eBsb5Ub3AlbtJhswp3ywPDjxnXMokEXOrx+OAvy/C+DQGkrF9TF0c8GTggBPHUxNTaaUy2ET/sXUsYIq3L1D9Ms5txxmqwHTBRRwcac947PFplELapqU4/Yptf3bhcWMS0daVbubtdiFX5WRF4Tt1QAZsJiIPIf+QdHLwzgXdn3YBs1gzEY5P0tVk1PzqWAB5nWBerGEQUHa9z5jcBl7unbJlKLc/lIUMb3lDsBblrfujObuqsRb3YPYI8gUZjG+ilrK6gmXpGsO4u8oxBUvYnKgHLT2vnmx54V9VCiOOOdl9y1weoVXl20dLLM63ET52E0j139Hzo2eu9K2h1tKS64Di7wryWKGoa61tBfes5LMejyxre5OPMtni39uvqIGjrcsuruMad1hTtkmw/A3Gs1b/t3QiJUQ0h9IqRH8YXAlPfwvEjYsVvw83SVoaUNiUMQazmWT4lL9WaMxE6xc8s028Rvkj834eaWDNzRQkjFPXIyhd3/lCl5I8I7eQg=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTYyMDExNTI5NDE1NiwKICAicHJvZmlsZUlkIiA6ICI0NWY3YTJlNjE3ODE0YjJjODAwODM5MmRmN2IzNWY0ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJfSnVzdERvSXQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTA3NGE3YmQ5NzZmZTZhYmExNjI0MTYxNzkzYmU1NDdkNTRjODM1Y2Y0MjIyNDNhODUxYmEwOWQxZTY1MDU1MyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Fishing Pet\",1:\"\",2:\"§7Sea Creature Chance: §3+{SEA_CREATURE_CHANCE}\",3:\"\",4:\"§6Heart of the Sea\",5:\"§7Grants §3+{0} Sea Creature Chance\",6:\"§7to your pet for each §5Heart of the\",7:\"§5Mountain §7level.\",8:\"\",9:\"§6Expert Cave Fisher\",10:\"§7Grants §9+{1} Double Hook Chance\",11:\"§7for each §5Heart of the Mountain §7level\",12:\"§7while in the §5Crystal Hollows§7.\",13:\"\",14:\"§6Gift of the Ammonite\",15:\"§7Each Mining and Fishing level grants\",16:\"§b+{2} Fishing Speed§7, §f+{3} Speed\",17:\"§7and §a+{4} Defense§7.\",18:\"\",19:\"§eRight-click to add this pet to your pet menu!\",20:\"\",21:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Ammonite\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"AMMONITE;4\",petInfo:\"{\\\"type\\\":\\\"AMMONITE\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"d05d927e-f686-323e-9c21-a99d0e0cc2ca\",Properties:{textures:[0:{Name:\"textures\",Signature:\"enb/V0ziWjq/jeAfp3Ia4aAbGp6eBvyy3y/JViIygHWMRMEnG3xsHiQAaSdgeFqjBIuF5PvA7KrRLrRkD7cGxkGchfYmV6JL+RhOzYBeCEAazQsaSHPrdfp3WTbv4xcHjg1p8aRqpeBcEUUmP1+RniWpVNnyYiP3z5vun0o59dAa9eBsb5Ub3AlbtJhswp3ywPDjxnXMokEXOrx+OAvy/C+DQGkrF9TF0c8GTggBPHUxNTaaUy2ET/sXUsYIq3L1D9Ms5txxmqwHTBRRwcac947PFplELapqU4/Yptf3bhcWMS0daVbubtdiFX5WRF4Tt1QAZsJiIPIf+QdHLwzgXdn3YBs1gzEY5P0tVk1PzqWAB5nWBerGEQUHa9z5jcBl7unbJlKLc/lIUMb3lDsBblrfujObuqsRb3YPYI8gUZjG+ilrK6gmXpGsO4u8oxBUvYnKgHLT2vnmx54V9VCiOOOdl9y1weoVXl20dLLM63ET52E0j139Hzo2eu9K2h1tKS64Di7wryWKGoa61tBfes5LMejyxre5OPMtni39uvqIGjrcsuruMad1hTtkmw/A3Gs1b/t3QiJUQ0h9IqRH8YXAlPfwvEjYsVvw83SVoaUNiUMQazmWT4lL9WaMxE6xc8s028Rvkj834eaWDNzRQkjFPXIyhd3/lCl5I8I7eQg=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTYyMDExNTI5NDE1NiwKICAicHJvZmlsZUlkIiA6ICI0NWY3YTJlNjE3ODE0YjJjODAwODM5MmRmN2IzNWY0ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJfSnVzdERvSXQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTA3NGE3YmQ5NzZmZTZhYmExNjI0MTYxNzkzYmU1NDdkNTRjODM1Y2Y0MjIyNDNhODUxYmEwOWQxZTY1MDU1MyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Fishing Pet\",1:\"\",2:\"§7Sea Creature Chance: §3+{SEA_CREATURE_CHANCE}\",3:\"\",4:\"§6Heart of the Sea\",5:\"§7Grants §3+{0} Sea Creature Chance\",6:\"§7to your pet for each §5Heart of the\",7:\"§5Mountain §7level.\",8:\"\",9:\"§6Expert Cave Fisher\",10:\"§7Grants §9+{1} Double Hook Chance\",11:\"§7for each §5Heart of the Mountain §7level\",12:\"§7while in the  §5Crystal Hollows§7.\",13:\"\",14:\"§6Gift of the Ammonite\",15:\"§7Each Mining and Fishing level grants\",16:\"§b+{2} Fishing Speed§7, §f+{3} Speed\",17:\"§7and §a+{4} Defense§7.\",18:\"\",19:\"§eRight-click to add this pet to your pet menu!\",20:\"\",21:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Ammonite\"}}",
     "damage": 3,
     "lore": [
       "§8Fishing Pet",
@@ -1785,7 +1785,7 @@
       "§6Expert Cave Fisher",
       "§7Grants §9+{1} Double Hook Chance",
       "§7for each §5Heart of the Mountain §7level",
-      "§7while in the §5Crystal Hollows§7.",
+      "§7while in the  §5Crystal Hollows§7.",
       "",
       "§6Gift of the Ammonite",
       "§7Each Mining and Fishing level grants",
@@ -1799,7 +1799,7 @@
     "internalname": "AMMONITE;4",
     "clickcommand": "",
     "crafttext": "Requires: HotM 4",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
+    "modver": "Firmament 44.2.0-dev+mc26.3+g6f15fb1c",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Ammonite_Pet"
@@ -6305,7 +6305,7 @@
   "BLAZE;0": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §fBlaze",
-    "nbttag": "{ExtraAttributes:{id:\"BLAZE;0\",petInfo:\"{\\\"type\\\":\\\"BLAZE\\\",\\\"tier\\\":\\\"COMMON\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"a1cb36be-3eb3-3c29-954f-83326d198fc9\",Properties:{textures:[0:{Name:\"textures\",Signature:\"Iiptuh1HyBCCs4NKSZcnSgbU3Vo2Qln2yedBoFu5k/cr7XHX8ekTKDBKPVJOE2CcXGPNm9075uKj8GMC9j7BTCZ5AE2qAAIYJqOPn1Z+mNYlIbSxvVIJDmweilk7UtHaTZWvP53/m3qt+TKdkSFNQYi7stHZ6y6xrNfCgled2vkTI5qlLCH8NNqayGaejiGX2yuIr2blFZJGGBn8AtLqlFPQ2PMjuV80SKWPnJ5kMJPcIat25fvBEHj1VMZRmp/BMPWJ0vkjpSGnxf8EbWaNmD9KMLLRHpyEaFdxWWfb0WL9fteo7oc0f1k17CQjO3WixEa1mq9/SnekfxHl2ocxYSUzyRa9tzRXit7yVicZLk/1cVGsQ/fRKcCpDRvJTQXCDOciMUKiHfQOE+DiLJfi3p7sLZTiuPpv9f/2MsBUTnaz/oE5HtnNiDlIttzDvc36MVw8E53fZzHo8ZclEGjQzeuJAX8484XoEFZx6Og5ebXd6LAcjjKAMJMBDZlZrRe1bA8QnOR28+LW3GFWPm8goJZJuLpl83xZhDwTm4x5fMakNdCS/1uJR6iX+eeXPlrtBWfraZLl/26PCOOjZkUAafd/vDbsbwXfjzNi6o0NJsSh52TsmC5wg1C8FUjYdZ8Ah08GGdLzBOj0DBrD6l1Dps2KRdiShQUZIu0q5xu53no=\",Value:\"eyJ0aW1lc3RhbXAiOjE0OTk3MTAzNjk1MTEsInByb2ZpbGVJZCI6IjRjMzhlZDExNTk2YTRmZDRhYjFkMjZmMzg2YzFjYmFjIiwicHJvZmlsZU5hbWUiOiJNSEZfQmxhemUiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2I3OGVmMmU0Y2YyYzQxYTJkMTRiZmRlOWNhZmYxMDIxOWY1YjFiZjViMzVhNDllYjUxYzY0Njc4ODJjYjVmMCJ9fX0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combat Pet\",1:\"\",2:\"§7Defense: §a+{DEFENSE}\",3:\"§7Intelligence: §b+{INTELLIGENCE}\",4:\"\",5:\"§6Nether Embodiment\",6:\"§7Increases §cCombat §7stats by §a{0}% §7while\",7:\"§7on the §cCrimson Isle§7.\",8:\"\",9:\"§eRight-click to add this pet to your pet menu!\",10:\"\",11:\"§8Can be upgraded at Kat in The Hub!\",12:\"§f§lCOMMON PET\"],Name:\"§7[Lvl {LVL}] §fBlaze\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"BLAZE;0\",petInfo:\"{\\\"type\\\":\\\"BLAZE\\\",\\\"tier\\\":\\\"COMMON\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"a1cb36be-3eb3-3c29-954f-83326d198fc9\",Properties:{textures:[0:{Name:\"textures\",Signature:\"Iiptuh1HyBCCs4NKSZcnSgbU3Vo2Qln2yedBoFu5k/cr7XHX8ekTKDBKPVJOE2CcXGPNm9075uKj8GMC9j7BTCZ5AE2qAAIYJqOPn1Z+mNYlIbSxvVIJDmweilk7UtHaTZWvP53/m3qt+TKdkSFNQYi7stHZ6y6xrNfCgled2vkTI5qlLCH8NNqayGaejiGX2yuIr2blFZJGGBn8AtLqlFPQ2PMjuV80SKWPnJ5kMJPcIat25fvBEHj1VMZRmp/BMPWJ0vkjpSGnxf8EbWaNmD9KMLLRHpyEaFdxWWfb0WL9fteo7oc0f1k17CQjO3WixEa1mq9/SnekfxHl2ocxYSUzyRa9tzRXit7yVicZLk/1cVGsQ/fRKcCpDRvJTQXCDOciMUKiHfQOE+DiLJfi3p7sLZTiuPpv9f/2MsBUTnaz/oE5HtnNiDlIttzDvc36MVw8E53fZzHo8ZclEGjQzeuJAX8484XoEFZx6Og5ebXd6LAcjjKAMJMBDZlZrRe1bA8QnOR28+LW3GFWPm8goJZJuLpl83xZhDwTm4x5fMakNdCS/1uJR6iX+eeXPlrtBWfraZLl/26PCOOjZkUAafd/vDbsbwXfjzNi6o0NJsSh52TsmC5wg1C8FUjYdZ8Ah08GGdLzBOj0DBrD6l1Dps2KRdiShQUZIu0q5xu53no=\",Value:\"eyJ0aW1lc3RhbXAiOjE0OTk3MTAzNjk1MTEsInByb2ZpbGVJZCI6IjRjMzhlZDExNTk2YTRmZDRhYjFkMjZmMzg2YzFjYmFjIiwicHJvZmlsZU5hbWUiOiJNSEZfQmxhemUiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2I3OGVmMmU0Y2YyYzQxYTJkMTRiZmRlOWNhZmYxMDIxOWY1YjFiZjViMzVhNDllYjUxYzY0Njc4ODJjYjVmMCJ9fX0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combat Pet\",1:\"\",2:\"§7Defense: §a+{DEFENSE}\",3:\"§7Intelligence: §b+{INTELLIGENCE}\",4:\"\",5:\"§6Nether Embodiment\",6:\"§7Increases §cCombat §7stats by §a{0}% §7while\",7:\"§7on the  §cCrimson Isle§7.\",8:\"\",9:\"§eRight-click to add this pet to your pet menu!\",10:\"\",11:\"§8Can be upgraded at Kat in The Hub!\",12:\"§f§lCOMMON PET\"],Name:\"§7[Lvl {LVL}] §fBlaze\"}}",
     "damage": 3,
     "lore": [
       "§8Combat Pet",
@@ -6315,7 +6315,7 @@
       "",
       "§6Nether Embodiment",
       "§7Increases §cCombat §7stats by §a{0}% §7while",
-      "§7on the §cCrimson Isle§7.",
+      "§7on the  §cCrimson Isle§7.",
       "",
       "§eRight-click to add this pet to your pet menu!",
       "",
@@ -6325,7 +6325,7 @@
     "internalname": "BLAZE;0",
     "clickcommand": "",
     "crafttext": "",
-    "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
+    "modver": "Firmament 44.2.0-dev+mc26.3+g6f15fb1c",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Blaze_Pet"
@@ -39111,7 +39111,7 @@
     "internalname": "GLACITE_GOLEM;0",
     "clickcommand": "",
     "crafttext": "Requires Glacite IV",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
+    "modver": "Firmament 44.2.0-dev+mc26.3+g6f15fb1c",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Glacite_Golem_Pet"
@@ -39971,7 +39971,7 @@
   "GOBLIN;4": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §6Goblin",
-    "nbttag": "{ExtraAttributes:{id:\"GOBLIN;4\",petInfo:\"{\\\"type\\\":\\\"GOBLIN\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"38627568-11ba-32cc-91a4-93ac97e2c9da\",Properties:{textures:[0:{Name:\"textures\",Signature:\"t2lmEPx8dCAQbMt2TkMI1n8PPjrQVtuHXcjAZb9W7zt9JTfQCgSmy0JuX7v+6m4PAr8OT01v04RXdr7kQ3GRPcugomh7aEb889WRRrKU+Dab4jO+0rto+XUqciSLFe3/kucRJN5pHLjwMIfhLpgTK2y7xJGb/gmJY5bK4FuuFE0Mf9yhTiXvlawKACdZWzTMWhnFdr/NEnaA3Lf8kIjYRBDr9ONc1B395BVzGrddrRoNo1aSkQZIu2z+DmrQJgkJrp8Th9Jd9sbb+hkplJzo+5UGBPjCTUaoGgiIjEO1GgczJlnEmjF+WW/4JlPcaS+H13mqYJuYnCPWiAEddo8aE1hXBF6NryIiTA6KA43mpME6Afqj1dQFLAyxq4mwwZIWHluVpKcwnfuMJRocKqO9dLTH55CkRVD4r+keN4aQWGkhn6b6yGrq930POYizZAvMXPmw4HMp4+LOB0XDCAR4m2FXwKEv6DO2wQZk2iV4aFJ8q4u+v+fQg9ttpNegHEXhBZrq5IXsI9WMe7SlJhcMZCLmBX6As/Ex1JW3ILkZ/lZttijKrJIVEHqFVCBLE4OAP/B7cFS94DKbY55kXI/xi+PIzPMoEtJ4CEBpP4kEKee0xOkRL1slRmZf/Jz9kY0nFCNNE/zcpBR0hkqE5iw3pKxoV0fhWZHF2/WU257WPhA=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwNzg1NDE1MTM1NSwKICAicHJvZmlsZUlkIiA6ICI2OGQyMTg3MDBlYmU0YTliYWU0OTcyNTg3ZDIzNzA4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzbGVlcG5vdGZvcm1lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzczMDlkOGRjMzVhNjM4YTA0YjkxNWEzYjE1YTE0NTJjZWVhZTBkN2VhNDJiY2RhZGIyMWIwMzA0Njk4NzUxNWMiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Mining Pet\",1:\"\",2:\"§7Ore Fortune: §6+{ORE_FORTUNE}\",3:\"\",4:\"§6Grunt Work\",5:\"§7Gain §6+{0} Mining Speed §7when mining\",6:\"§6Ores§7.\",7:\"\",8:\"§6Fetid Thief\",9:\"§7Gain §e+{1} Mining Spread §7while in the\",10:\"§2Mines of Divan§7.\",11:\"\",12:\"§6Free-range Eggs\",13:\"§7Increases the chance of finding\",14:\"§7rare goblin eggs by §a{2}%§7.\",15:\"\",16:\"§eRight-click to add this pet to your pet menu!\",17:\"\",18:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Goblin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"GOBLIN;4\",petInfo:\"{\\\"type\\\":\\\"GOBLIN\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"38627568-11ba-32cc-91a4-93ac97e2c9da\",Properties:{textures:[0:{Name:\"textures\",Signature:\"t2lmEPx8dCAQbMt2TkMI1n8PPjrQVtuHXcjAZb9W7zt9JTfQCgSmy0JuX7v+6m4PAr8OT01v04RXdr7kQ3GRPcugomh7aEb889WRRrKU+Dab4jO+0rto+XUqciSLFe3/kucRJN5pHLjwMIfhLpgTK2y7xJGb/gmJY5bK4FuuFE0Mf9yhTiXvlawKACdZWzTMWhnFdr/NEnaA3Lf8kIjYRBDr9ONc1B395BVzGrddrRoNo1aSkQZIu2z+DmrQJgkJrp8Th9Jd9sbb+hkplJzo+5UGBPjCTUaoGgiIjEO1GgczJlnEmjF+WW/4JlPcaS+H13mqYJuYnCPWiAEddo8aE1hXBF6NryIiTA6KA43mpME6Afqj1dQFLAyxq4mwwZIWHluVpKcwnfuMJRocKqO9dLTH55CkRVD4r+keN4aQWGkhn6b6yGrq930POYizZAvMXPmw4HMp4+LOB0XDCAR4m2FXwKEv6DO2wQZk2iV4aFJ8q4u+v+fQg9ttpNegHEXhBZrq5IXsI9WMe7SlJhcMZCLmBX6As/Ex1JW3ILkZ/lZttijKrJIVEHqFVCBLE4OAP/B7cFS94DKbY55kXI/xi+PIzPMoEtJ4CEBpP4kEKee0xOkRL1slRmZf/Jz9kY0nFCNNE/zcpBR0hkqE5iw3pKxoV0fhWZHF2/WU257WPhA=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwNzg1NDE1MTM1NSwKICAicHJvZmlsZUlkIiA6ICI2OGQyMTg3MDBlYmU0YTliYWU0OTcyNTg3ZDIzNzA4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzbGVlcG5vdGZvcm1lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzczMDlkOGRjMzVhNjM4YTA0YjkxNWEzYjE1YTE0NTJjZWVhZTBkN2VhNDJiY2RhZGIyMWIwMzA0Njk4NzUxNWMiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Mining Pet\",1:\"\",2:\"§7Ore Fortune: §6+{ORE_FORTUNE}\",3:\"\",4:\"§6Grunt Work\",5:\"§7Gain §6+{0} Mining Speed §7when mining\",6:\"§6Ores§7.\",7:\"\",8:\"§6Fetid Thief\",9:\"§7Gain §e+{1} Mining Spread §7while in the\",10:\"§7 §2Mines of Divan§7.\",11:\"\",12:\"§6Free-range Eggs\",13:\"§7Increases the chance of finding\",14:\"§7rare goblin eggs by §a{2}%§7.\",15:\"\",16:\"§eRight-click to add this pet to your pet menu!\",17:\"\",18:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Goblin\"}}",
     "damage": 3,
     "lore": [
       "§8Mining Pet",
@@ -39984,7 +39984,7 @@
       "",
       "§6Fetid Thief",
       "§7Gain §e+{1} Mining Spread §7while in the",
-      "§2Mines of Divan§7.",
+      "§7 §2Mines of Divan§7.",
       "",
       "§6Free-range Eggs",
       "§7Increases the chance of finding",
@@ -39997,7 +39997,7 @@
     "internalname": "GOBLIN;4",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 7",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
+    "modver": "Firmament 44.2.0-dev+mc26.3+g05ea11a8",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Goblin_Pet"
@@ -56502,7 +56502,7 @@
   "MAMMOTH;4": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §6Mammoth",
-    "nbttag": "{ExtraAttributes:{id:\"MAMMOTH;4\",petInfo:\"{\\\"type\\\":\\\"MAMMOTH\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"dcd141b6-82b7-3abe-b215-c211e6ecc146\",Properties:{textures:[0:{Name:\"textures\",Signature:\"WYao9amITmyP8qOB8Y77GRzVjcb7ahOUhJZtrCG+xOFQzvsk3xxCYWS9xTfwBHNBYR/5iI4r4eaOSdt1umgGcodRY3wkgkTmGm/DQAz7wAgCx0+iP6esXEteBk9NIXFPGrviZRYAn3zGweZjgagVGD3sauBEs+L/3A/jeDT2vD6UT2NKG/1L4dmESwVXRRt28VqJ6v74bV6CLqYEO4HmGuD1s4deQSpgEEe6tKKQOB1Nlke7p4Y/fUevMH+GEsOoESPPTUYFFs3Xd4EZBcYKqAdN7DN9kCZw8hqClde2VygJPmA8L2itI2pbUncvlpyRJHXndhH5UgaNmXBLa7Xa0KoUVxAkQyHFIeWppEY5SolyMaqvcrOdnJWS77Z0zz/7dZ3/3+buIEF3dyRqfnojKG6BlYs6lfv971ahm/owsFMFTG/oyTmta7lmlZs5dV8G30Zz1I9B4y0Tmz/a7Xf8pvW7+yqj28fbSseOh7Zy1P9Sbk4C2d63M8f5dTJIBj/0gIJTSFMdzrgmZCooUb64OAjb4/mXK1sNGlQcIXTNSEOit1yHHP+l1yPgz/cwcPDkqbEA5wQU3bkWaoD4fuEqoELjoySXdjqpOZZBcjL3hXbcwCyWjPlRT+kx+epoC6PvMpJ6afgIDlRLsswn1FwYBqpEUgYE0M2+oCkZbc96Yj4=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwNzg1NDE2NzQ4OCwKICAicHJvZmlsZUlkIiA6ICJkMDQ3ZGY3ZjMzMzk0MmM1OTA3ODY5ZjIwYmI0YzlkMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJleHBsaXloIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzZiMTA3MTU3MzJjZDFmZDQ5ZmExYjYxODc5NDdjMzA3ZGQ0Njg3MTA1Y2YwMzM4NDA2MDdmOWQ2MjM0NzQzYWQiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combat Pet\",1:\"\",2:\"§7Defense: §a+{DEFENSE}\",3:\"§7Cold Resistance: §b+{COLD_RESISTANCE}\",4:\"\",5:\"§6Wooly Coat\",6:\"§7Gain a §a{0}% §7chance for mobs to not\",7:\"§7inflict §b❄ Cold §7when damaging you.\",8:\"\",9:\"§6Tusk Luck\",10:\"§7Increases §cCombat Stats §7by §a{1}% §7while\",11:\"§7in the §bGlacite Mineshafts§7.\",12:\"\",13:\"§6Corpse Crusher\",14:\"§7Grants §a+{2} §7bonus §bGlacite Powder\",15:\"§7when looting a §bFrozen Corpse§7.\",16:\"\",17:\"§eRight-click to add this pet to your pet menu!\",18:\"\",19:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Mammoth\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MAMMOTH;4\",petInfo:\"{\\\"type\\\":\\\"MAMMOTH\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"dcd141b6-82b7-3abe-b215-c211e6ecc146\",Properties:{textures:[0:{Name:\"textures\",Signature:\"WYao9amITmyP8qOB8Y77GRzVjcb7ahOUhJZtrCG+xOFQzvsk3xxCYWS9xTfwBHNBYR/5iI4r4eaOSdt1umgGcodRY3wkgkTmGm/DQAz7wAgCx0+iP6esXEteBk9NIXFPGrviZRYAn3zGweZjgagVGD3sauBEs+L/3A/jeDT2vD6UT2NKG/1L4dmESwVXRRt28VqJ6v74bV6CLqYEO4HmGuD1s4deQSpgEEe6tKKQOB1Nlke7p4Y/fUevMH+GEsOoESPPTUYFFs3Xd4EZBcYKqAdN7DN9kCZw8hqClde2VygJPmA8L2itI2pbUncvlpyRJHXndhH5UgaNmXBLa7Xa0KoUVxAkQyHFIeWppEY5SolyMaqvcrOdnJWS77Z0zz/7dZ3/3+buIEF3dyRqfnojKG6BlYs6lfv971ahm/owsFMFTG/oyTmta7lmlZs5dV8G30Zz1I9B4y0Tmz/a7Xf8pvW7+yqj28fbSseOh7Zy1P9Sbk4C2d63M8f5dTJIBj/0gIJTSFMdzrgmZCooUb64OAjb4/mXK1sNGlQcIXTNSEOit1yHHP+l1yPgz/cwcPDkqbEA5wQU3bkWaoD4fuEqoELjoySXdjqpOZZBcjL3hXbcwCyWjPlRT+kx+epoC6PvMpJ6afgIDlRLsswn1FwYBqpEUgYE0M2+oCkZbc96Yj4=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwNzg1NDE2NzQ4OCwKICAicHJvZmlsZUlkIiA6ICJkMDQ3ZGY3ZjMzMzk0MmM1OTA3ODY5ZjIwYmI0YzlkMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJleHBsaXloIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzZiMTA3MTU3MzJjZDFmZDQ5ZmExYjYxODc5NDdjMzA3ZGQ0Njg3MTA1Y2YwMzM4NDA2MDdmOWQ2MjM0NzQzYWQiCiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Combat Pet\",1:\"\",2:\"§7Defense: §a+{DEFENSE}\",3:\"§7Cold Resistance: §b+{COLD_RESISTANCE}\",4:\"\",5:\"§6Wooly Coat\",6:\"§7Gain a §a{0}% §7chance for mobs to not\",7:\"§7inflict §b❄ Cold §7when damaging you.\",8:\"\",9:\"§6Tusk Luck\",10:\"§7Increases §cCombat Stats §7by §a{1}% §7while\",11:\"§7in the  §bGlacite Mineshafts§7.\",12:\"\",13:\"§6Corpse Crusher\",14:\"§7Grants §a+{2} §7bonus §bGlacite Powder\",15:\"§7when looting a §bFrozen Corpse§7.\",16:\"\",17:\"§eRight-click to add this pet to your pet menu!\",18:\"\",19:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Mammoth\"}}",
     "damage": 3,
     "lore": [
       "§8Combat Pet",
@@ -56516,7 +56516,7 @@
       "",
       "§6Tusk Luck",
       "§7Increases §cCombat Stats §7by §a{1}% §7while",
-      "§7in the §bGlacite Mineshafts§7.",
+      "§7in the  §bGlacite Mineshafts§7.",
       "",
       "§6Corpse Crusher",
       "§7Grants §a+{2} §7bonus §bGlacite Powder",
@@ -56529,7 +56529,7 @@
     "internalname": "MAMMOTH;4",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 7",
-    "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
+    "modver": "Firmament 44.2.0-dev+mc26.3+g05ea11a8",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Mammoth_Pet"
@@ -59674,7 +59674,8 @@
       {
         "type": "forge",
         "inputs": [
-          "ENCHANTED_MITHRIL:3.0"
+          "ENCHANTED_MITHRIL:3.0",
+          "SPECKLED_BELT:1.0"
         ],
         "count": 1,
         "overrideOutputId": "MITHRIL_BELT",
@@ -59717,7 +59718,8 @@
       {
         "type": "forge",
         "inputs": [
-          "ENCHANTED_MITHRIL:3.0"
+          "ENCHANTED_MITHRIL:3.0",
+          "SPECKLED_CLOAK:1.0"
         ],
         "count": 1,
         "overrideOutputId": "MITHRIL_CLOAK",
@@ -60021,7 +60023,8 @@
       {
         "type": "forge",
         "inputs": [
-          "ENCHANTED_MITHRIL:3.0"
+          "ENCHANTED_MITHRIL:3.0",
+          "SPECKLED_GAUNTLET:1.0"
         ],
         "count": 1,
         "overrideOutputId": "MITHRIL_GAUNTLET",
@@ -60604,7 +60607,8 @@
       {
         "type": "forge",
         "inputs": [
-          "ENCHANTED_MITHRIL:3.0"
+          "ENCHANTED_MITHRIL:3.0",
+          "SPECKLED_NECKLACE:1.0"
         ],
         "count": 1,
         "overrideOutputId": "MITHRIL_NECKLACE",
@@ -60728,7 +60732,7 @@
   "MOLE;4": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §6Mole",
-    "nbttag": "{ExtraAttributes:{id:\"MOLE;4\",petInfo:\"{\\\"type\\\":\\\"MOLE\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"1e817b17-9e83-310b-b770-795b861f057f\",Properties:{textures:[0:{Name:\"textures\",Signature:\"RrCvQJZ3JYPET+lwHOXZSiG5ivvKjPKQjQgSVjbU95kHysmHy1mdoRP8NXor62Mscm1kw8Em+SmAAnVPrQDER3iLuAT1EFu4222ymxne8RNbbqF3lPay3YrbxjcRPErkbNEBK9cMfWhSwFpTd80B93qMd65hcyXTPOotD4ctzBJB1tyr4GdygHnX+aKyyh/TyK1YbwRSTG2JX0wE68HMDNMBskmevHQ4mG13fNvhQ7/6ijxRUU4VMRSdK70FwgvmPaTyxfHiNxcpDxljHvzMG/oUJlCD9rgla3VNXoG0bp12zHZwGilWHnqksueJFKWy/eWAKfZKFioWiL20KllVeJLTrfiwu+i9EevB54V8DfdQplt65xHWYYuFz+9jJSemdf4xdXpHG4PVT5YCMysNeipiwihFUqiiiNyRxQT9Gy0w/sv+4F36e30OtlvfUhxEn18niKTsldxegHgefNXe/SXbanUoa/Jlw52WPKV4/21mGMr6rQGdj+DV+ENItyMGwm9CUrQUl32l++HTLeduA4xJtptfpGDsTyNYyvJaAsBxwNVEvFTi3wlvHmGbFQ4N8beDHv0qLagzb8+oElZ5cW0MFj1tUKzbutBiuIE/9bbWFxSt53hLv9XJ0Hgkg6bLxL+QWSQI9tZldpHO6M3bDIy79AXFRaOIb4quU3uY3L0=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwNzg1NDE4MzUyNiwKICAicHJvZmlsZUlkIiA6ICIxMTM1Njg1ZTk3ZGE0ZjYyYTliNDQ3MzA0NGFiZjQ0MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYXJpb1dsZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzI3YmFhYWZjMDk5NzhkNGJkYTczZTE2YWZkZGU4NWVjMTNiMGY5NWFkOTg5NTI0YzVmY2FhNzE3Y2YwNmI0YSIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Mining Pet\",1:\"\",2:\"§7Intelligence: §b+{INTELLIGENCE}\",3:\"§7Mining Speed: §6+{MINING_SPEED}\",4:\"\",5:\"§6Archaeologist\",6:\"§cScavenged Items §7appear §a{0}% §7more\",7:\"§7often while in the §2Mines of Divan§7.\",8:\"\",9:\"§6Magnetic Nose\",10:\"§7Grants §b+{1} Magic Find §7on\",11:\"§9Automatons§7.\",12:\"\",13:\"§6Nucleic Veins\",14:\"§7The §5Crystal Nucleus §7has a §a{2}%\",15:\"§7chance to drop an additional item.\",16:\"\",17:\"§eRight-click to add this pet to your pet menu!\",18:\"\",19:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Mole\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"MOLE;4\",petInfo:\"{\\\"type\\\":\\\"MOLE\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"1e817b17-9e83-310b-b770-795b861f057f\",Properties:{textures:[0:{Name:\"textures\",Signature:\"RrCvQJZ3JYPET+lwHOXZSiG5ivvKjPKQjQgSVjbU95kHysmHy1mdoRP8NXor62Mscm1kw8Em+SmAAnVPrQDER3iLuAT1EFu4222ymxne8RNbbqF3lPay3YrbxjcRPErkbNEBK9cMfWhSwFpTd80B93qMd65hcyXTPOotD4ctzBJB1tyr4GdygHnX+aKyyh/TyK1YbwRSTG2JX0wE68HMDNMBskmevHQ4mG13fNvhQ7/6ijxRUU4VMRSdK70FwgvmPaTyxfHiNxcpDxljHvzMG/oUJlCD9rgla3VNXoG0bp12zHZwGilWHnqksueJFKWy/eWAKfZKFioWiL20KllVeJLTrfiwu+i9EevB54V8DfdQplt65xHWYYuFz+9jJSemdf4xdXpHG4PVT5YCMysNeipiwihFUqiiiNyRxQT9Gy0w/sv+4F36e30OtlvfUhxEn18niKTsldxegHgefNXe/SXbanUoa/Jlw52WPKV4/21mGMr6rQGdj+DV+ENItyMGwm9CUrQUl32l++HTLeduA4xJtptfpGDsTyNYyvJaAsBxwNVEvFTi3wlvHmGbFQ4N8beDHv0qLagzb8+oElZ5cW0MFj1tUKzbutBiuIE/9bbWFxSt53hLv9XJ0Hgkg6bLxL+QWSQI9tZldpHO6M3bDIy79AXFRaOIb4quU3uY3L0=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwNzg1NDE4MzUyNiwKICAicHJvZmlsZUlkIiA6ICIxMTM1Njg1ZTk3ZGE0ZjYyYTliNDQ3MzA0NGFiZjQ0MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYXJpb1dsZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzI3YmFhYWZjMDk5NzhkNGJkYTczZTE2YWZkZGU4NWVjMTNiMGY5NWFkOTg5NTI0YzVmY2FhNzE3Y2YwNmI0YSIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Mining Pet\",1:\"\",2:\"§7Intelligence: §b+{INTELLIGENCE}\",3:\"§7Mining Speed: §6+{MINING_SPEED}\",4:\"\",5:\"§6Archaeologist\",6:\"§cScavenged Items §7appear §a{0}% §7more\",7:\"§7often while in the  §2Mines of Divan§7.\",8:\"\",9:\"§6Magnetic Nose\",10:\"§7Grants §b+{1} Magic Find §7on\",11:\"§9Automatons§7.\",12:\"\",13:\"§6Nucleic Veins\",14:\"§7The §5Crystal Nucleus §7has a §a{2}%\",15:\"§7chance to drop an additional item.\",16:\"\",17:\"§eRight-click to add this pet to your pet menu!\",18:\"\",19:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Mole\"}}",
     "damage": 3,
     "lore": [
       "§8Mining Pet",
@@ -60738,7 +60742,7 @@
       "",
       "§6Archaeologist",
       "§cScavenged Items §7appear §a{0}% §7more",
-      "§7often while in the §2Mines of Divan§7.",
+      "§7often while in the  §2Mines of Divan§7.",
       "",
       "§6Magnetic Nose",
       "§7Grants §b+{1} Magic Find §7on",
@@ -60755,7 +60759,7 @@
     "internalname": "MOLE;4",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 4",
-    "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
+    "modver": "Firmament 44.2.0-dev+mc26.3+g05ea11a8",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Mole_Pet"
@@ -65949,7 +65953,7 @@
   "PENGUIN;4": {
     "itemid": "minecraft:skull",
     "displayname": "§7[Lvl {LVL}] §6Penguin",
-    "nbttag": "{ExtraAttributes:{id:\"PENGUIN;4\",petInfo:\"{\\\"type\\\":\\\"PENGUIN\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"90ea5139-dc59-33a0-9715-d276ce992432\",Properties:{textures:[0:{Name:\"textures\",Signature:\"jgqadQ4xhuj+0EvQntkC9+zu3NM4BMAsk7EWtfZW9G5TXFf4MTl0gAtT0W+jTIrLifRnGEZMZkzs+DmUKJWeU9aV+WRRFzwB6/cGuTJgjUfYZOH7qTwQZNLQdQ9HyObq4JarcEjU7tFfJhMaoJ/6TsDY7kOcVRCSS4JZr4968+xFLr4iI5FjAFDc58hL43r3xnFXINeFQYO+29aw/LJIylpgJl7+SN4eXAOCzWflDGzW0x1nuSDXNXN8bJkA2KsNWfn9NZFKPLfkRZ4YIFatZyySx1s4NGgDadSS9JLybN/BBwCPOByYnULBFL10Z83QFTFuvYeRsP6Jntq5pJwVzAGd5+2bQg1i85UX9qfmoE8o7s52YYmzJLVmRi3fw3WnURi7zenQbVLMVY42Vu1Ibc/YWO7ke3gXtueKVxCO9aoZHXdfEsN0Ex5mxXD7rE6GlM6jzXj9pUnC5LYJic6TzxLSAM5XLImmBJHKLUlQj7MC2xzR8E4AUNVErYMlDXX5ZcKzFUrCwBaCeUbGrTNN4bOATq8qL5K5tOoMGL3QJPb9KyoCtk0p6A/ypfML4k4kxzeOSaDuFOl4c5EUv30nZgUbsbr0Ub56E89pxS7xy/Gsduhcgt/+dO1f1TDeuTDbWB7hcVgqsvXq7ZiU1Gu7mZaxE2jOLn6btZzpzDXFN6I=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwNzg1NDIwMTk4MywKICAicHJvZmlsZUlkIiA6ICI1NzgzZWMxNDgxMDI0ZDJmOTk4N2JhNGZhNWNlMmFmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJCbHVlUGhlbml4NDMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzc1MzRlOTdmMzZlNWE4MzM1OTI4ZTE3MWVjOTk2MDhiZWU3ZmIxNmUyNjBhZmIzMDEwMjViM2IxN2VlZWZjNCIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Fishing Pet\",1:\"\",2:\"§7Sea Creature Chance: §3+{SEA_CREATURE_CHANCE}\",3:\"§7Cold Resistance: §b+{COLD_RESISTANCE}\",4:\"\",5:\"§6Thick Blubber\",6:\"§7Each time you catch a §3Sea Creature§7,\",7:\"§7reduce your §b❄ Cold §7by §a{0}§7.\",8:\"\",9:\"§6Chilly Reception\",10:\"§7Grants §b+{1} Cold Resistance §7for\",11:\"§7each player within §a30 §7blocks, up to\",12:\"§a10 §7players.\",13:\"\",14:\"§6Subzero Hero\",15:\"§7Grants §b+{2} Fishing Speed §7while in\",16:\"§7the §bGlacite Tunnels§7.\",17:\"\",18:\"§eRight-click to add this pet to your pet menu!\",19:\"\",20:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Penguin\"}}",
+    "nbttag": "{ExtraAttributes:{id:\"PENGUIN;4\",petInfo:\"{\\\"type\\\":\\\"PENGUIN\\\",\\\"tier\\\":\\\"LEGENDARY\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"90ea5139-dc59-33a0-9715-d276ce992432\",Properties:{textures:[0:{Name:\"textures\",Signature:\"jgqadQ4xhuj+0EvQntkC9+zu3NM4BMAsk7EWtfZW9G5TXFf4MTl0gAtT0W+jTIrLifRnGEZMZkzs+DmUKJWeU9aV+WRRFzwB6/cGuTJgjUfYZOH7qTwQZNLQdQ9HyObq4JarcEjU7tFfJhMaoJ/6TsDY7kOcVRCSS4JZr4968+xFLr4iI5FjAFDc58hL43r3xnFXINeFQYO+29aw/LJIylpgJl7+SN4eXAOCzWflDGzW0x1nuSDXNXN8bJkA2KsNWfn9NZFKPLfkRZ4YIFatZyySx1s4NGgDadSS9JLybN/BBwCPOByYnULBFL10Z83QFTFuvYeRsP6Jntq5pJwVzAGd5+2bQg1i85UX9qfmoE8o7s52YYmzJLVmRi3fw3WnURi7zenQbVLMVY42Vu1Ibc/YWO7ke3gXtueKVxCO9aoZHXdfEsN0Ex5mxXD7rE6GlM6jzXj9pUnC5LYJic6TzxLSAM5XLImmBJHKLUlQj7MC2xzR8E4AUNVErYMlDXX5ZcKzFUrCwBaCeUbGrTNN4bOATq8qL5K5tOoMGL3QJPb9KyoCtk0p6A/ypfML4k4kxzeOSaDuFOl4c5EUv30nZgUbsbr0Ub56E89pxS7xy/Gsduhcgt/+dO1f1TDeuTDbWB7hcVgqsvXq7ZiU1Gu7mZaxE2jOLn6btZzpzDXFN6I=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTcwNzg1NDIwMTk4MywKICAicHJvZmlsZUlkIiA6ICI1NzgzZWMxNDgxMDI0ZDJmOTk4N2JhNGZhNWNlMmFmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJCbHVlUGhlbml4NDMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzc1MzRlOTdmMzZlNWE4MzM1OTI4ZTE3MWVjOTk2MDhiZWU3ZmIxNmUyNjBhZmIzMDEwMjViM2IxN2VlZWZjNCIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Fishing Pet\",1:\"\",2:\"§7Sea Creature Chance: §3+{SEA_CREATURE_CHANCE}\",3:\"§7Cold Resistance: §b+{COLD_RESISTANCE}\",4:\"\",5:\"§6Thick Blubber\",6:\"§7Each time you catch a §3Sea Creature§7,\",7:\"§7reduce your §b❄ Cold §7by §a{0}§7.\",8:\"\",9:\"§6Chilly Reception\",10:\"§7Grants §b+{1} Cold Resistance §7for\",11:\"§7each player within §a30 §7blocks, up to\",12:\"§a10 §7players.\",13:\"\",14:\"§6Subzero Hero\",15:\"§7Grants §b+{2} Fishing Speed §7while in\",16:\"§7the  §bGlacite Tunnels§7.\",17:\"\",18:\"§eRight-click to add this pet to your pet menu!\",19:\"\",20:\"§6§lLEGENDARY PET\"],Name:\"§7[Lvl {LVL}] §6Penguin\"}}",
     "damage": 3,
     "lore": [
       "§8Fishing Pet",
@@ -65968,7 +65972,7 @@
       "",
       "§6Subzero Hero",
       "§7Grants §b+{2} Fishing Speed §7while in",
-      "§7the §bGlacite Tunnels§7.",
+      "§7the  §bGlacite Tunnels§7.",
       "",
       "§eRight-click to add this pet to your pet menu!",
       "",
@@ -65977,7 +65981,7 @@
     "internalname": "PENGUIN;4",
     "clickcommand": "viewrecipe",
     "crafttext": "Requires: HotM 7",
-    "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
+    "modver": "Firmament 44.2.0-dev+mc26.3+g05ea11a8",
     "infoType": "WIKI_URL",
     "info": [
       "https://hypixelskyblock.minecraft.wiki/w/Penguin_Pet"
