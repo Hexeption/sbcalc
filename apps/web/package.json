@@ -59,7 +59,7 @@
     "@workspace/typescript-config": "workspace:*",
     "jsdom": "29.1.1",
     "typescript": "^6.0.2",
-    "vite": "7.3.8",
+    "vite": "8.4.6",
     "vitest": "4.1.12"
   }
 }
